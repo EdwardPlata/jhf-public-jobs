@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: analytics engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching analytics engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/analytics-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>GTM Data Analytics Engineer at Together AI</title>
+<link>https://job-boards.greenhouse.io/togetherai/jobs/5309022007</link>
+<guid isPermaLink="false">51207318ae62d462</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 150,000, via greenhouse</description>
+</item>
+<item>
+<title>Analytics Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a</link>
+<guid isPermaLink="false">35bdb87cd16120ef</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>US-CA-Dublin, onsite, unknown, USD 157,000-236,000, via ashby</description>
+</item>
+<item>
+<title>Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8228477003</link>
+<guid isPermaLink="false">c9b448d7ade42a0d</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Poland, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8228475003</link>
+<guid isPermaLink="false">101ebb868244a4f8</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Spain, remote, senior, via greenhouse</description>
+</item>
+</channel>
+</rss>
