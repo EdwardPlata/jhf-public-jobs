@@ -1,0 +1,986 @@
+{
+ "generated_at": "2026-12-19T02:22:56+00:00",
+ "keywords": [
+  "analytics engineer",
+  "data engineer",
+  "forward deployed engineer",
+  "machine learning engineer"
+ ],
+ "counts": {
+  "jobs": 56,
+  "companies": 13,
+  "posted_last_7_days": 20
+ },
+ "by_keyword": [
+  {
+   "keyword": "forward deployed engineer",
+   "jobs": 37
+  },
+  {
+   "keyword": "data engineer",
+   "jobs": 9
+  },
+  {
+   "keyword": "machine learning engineer",
+   "jobs": 7
+  },
+  {
+   "keyword": "analytics engineer",
+   "jobs": 3
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Sr. Forward Deployed Engineer",
+   "company": "Databricks",
+   "location": "Toronto, Canada",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19T00:04:36.299656+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002"
+  },
+  {
+   "title": "Machine Learning Engineer, Growth",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 381000,
+   "salary_max": 423000,
+   "currency": "USD",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19T00:04:36.299656+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917"
+  },
+  {
+   "title": "Specialist Solutions Architect - Data Engineering & Warehousing",
+   "company": "Databricks",
+   "location": "United States",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002"
+  },
+  {
+   "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
+   "company": "Databricks",
+   "location": "Dubai, United Arab Emirates",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002"
+  },
+  {
+   "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+   "company": "Snowflake",
+   "location": "AU-Sydney",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/314b4b3a-6a24-4b78-a9bb-2f8d8ced45fb"
+  },
+  {
+   "title": "Senior Forward Deployed Engineer, Frontier Engineering - Applied AI",
+   "company": "Snowflake",
+   "location": "AU-Sydney",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/3413667b-29e0-40d5-846e-d35f8503222d"
+  },
+  {
+   "title": "Sr. Forward Deployed Engineer",
+   "company": "Databricks",
+   "location": "Stockholm, Sweden",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987076002"
+  },
+  {
+   "title": "Lead Forward Deployed Engineer",
+   "company": "Snowflake",
+   "location": "IN-Bangalore-MSO",
+   "workplace": "hybrid",
+   "seniority": "lead",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754"
+  },
+  {
+   "title": "Manager, Forward Deployed Engineering - UAE",
+   "company": "Openai",
+   "location": "Abu Dhabi, UAE",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
+  },
+  {
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "company": "Affirm",
+   "location": "Remote Poland",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "analytics engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003"
+  },
+  {
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "company": "Affirm",
+   "location": "Remote Spain",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "analytics engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003"
+  },
+  {
+   "title": "Senior Manager, Data Engineering",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": 250000,
+   "salary_max": 359300,
+   "currency": "USD",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386"
+  },
+  {
+   "title": "Sr. Forward Deployed Engineer (Industries)",
+   "company": "Databricks",
+   "location": "United States",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
+  },
+  {
+   "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "lead",
+   "salary_min": 347000,
+   "salary_max": 445000,
+   "currency": "USD",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T20:03:27.125367+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c"
+  },
+  {
+   "title": "Data Engineer, Capacity Analysis & Tooling",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 266000,
+   "salary_max": 385000,
+   "currency": "USD",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a"
+  },
+  {
+   "title": "Forward Deployed Engineer- Montreal, CA",
+   "company": "Databricks",
+   "location": "Montréal, Canada",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002"
+  },
+  {
+   "title": "Forward Deployed Engineer- Toronto, CA",
+   "company": "Databricks",
+   "location": "Toronto, Canada",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 302000,
+   "salary_max": 335000,
+   "currency": "USD",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 302000,
+   "salary_max": 335000,
+   "currency": "USD",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149"
+  },
+  {
+   "title": "Data Engineer, People Innovation Labs",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 266000,
+   "salary_max": 385000,
+   "currency": "USD",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"
+  },
+  {
+   "title": "Async-first Python / Data Engineer &amp; Technical DACH Localization / AI QA Specialist (10+ yrs).",
+   "company": "SEEKING WORK",
+   "location": "Remote (CET / UTC+1)",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50828528"
+  },
+  {
+   "title": "Senior Machine Learning Engineer",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&gh_jid=8469457"
+  },
+  {
+   "title": "Analytics Engineer",
+   "company": "Snowflake",
+   "location": "US-CA-Dublin",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 157000,
+   "salary_max": 236000,
+   "currency": "USD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "analytics engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "DataSF (City &amp; County of San Francisco",
+   "location": "Hybrid (in San Francisco)",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50812696"
+  },
+  {
+   "title": "Senior Forward Deployed Engineer - AI/ML",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": 200000,
+   "salary_max": 287500,
+   "currency": "USD",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1"
+  },
+  {
+   "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": 236000,
+   "salary_max": 339250,
+   "currency": "USD",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7"
+  },
+  {
+   "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+   "company": "Databricks",
+   "location": "United States",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Legal-SF",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18"
+  },
+  {
+   "title": "Data Engineer + Database Management Administrator",
+   "company": "GovStar",
+   "location": "https://govstar.us",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50760453"
+  },
+  {
+   "title": "AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager",
+   "company": "Taskade",
+   "location": "AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50746187"
+  },
+  {
+   "title": "Forward Deployed Engineer, Frontier Engineering",
+   "company": "Snowflake",
+   "location": "IN-Bangalore-MSO",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6"
+  },
+  {
+   "title": "Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics",
+   "company": "Artificial Analysis",
+   "location": "Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50740289"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce"
+  },
+  {
+   "title": "Senior Software Engineer (Backend) &amp; Senior Machine Learning Engineer",
+   "company": "WireScreen (Series A",
+   "location": "NYC - hybrid",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50716658"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "Snowflake",
+   "location": "AU-Sydney",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Life Sciences - London",
+   "company": "Openai",
+   "location": "London, UK",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-24",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023"
+  },
+  {
+   "title": "Forward Deployed Engineer - Dublin",
+   "company": "Openai",
+   "location": "Dublin, Ireland",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488"
+  },
+  {
+   "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
+   "company": "Datadog",
+   "location": "New York, New York, USA",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://careers.datadoghq.com/detail/8380309/?gh_jid=8380309"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Cyber - London",
+   "company": "Openai",
+   "location": "London, UK",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Cyber - Tokyo",
+   "company": "Openai",
+   "location": "Tokyo, Japan",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856"
+  },
+  {
+   "title": "Manager, Forward Deployed Engineering - London",
+   "company": "Openai",
+   "location": "London, UK",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-19",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560"
+  },
+  {
+   "title": "Staff Machine Learning Engineer - Fraud",
+   "company": "Plaid",
+   "location": "San Francisco HQ",
+   "workplace": "hybrid",
+   "seniority": "staff",
+   "salary_min": 249120,
+   "salary_max": 367920,
+   "currency": "USD",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b"
+  },
+  {
+   "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
+   "company": "Plaid",
+   "location": "New York City Office",
+   "workplace": "hybrid",
+   "seniority": "staff",
+   "salary_min": 249120,
+   "salary_max": 367920,
+   "currency": "USD",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32"
+  },
+  {
+   "title": "Senior Machine Learning Engineer - Fraud",
+   "company": "Plaid",
+   "location": "New York City Office",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": 228960,
+   "salary_max": 315360,
+   "currency": "USD",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777"
+  },
+  {
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Datadog",
+   "location": "Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224"
+  },
+  {
+   "title": "Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore",
+   "company": "Openai",
+   "location": "Singapore",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15"
+  },
+  {
+   "title": "Manager, Forward Deployed Engineering - Munich",
+   "company": "Openai",
+   "location": "Munich, Germany",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/5d5b2256-ee0f-4ba6-a983-d62d0d70515d"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Life Sciences - SF",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-06",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Life Sciences - NYC",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-06",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/a12c3c93-51df-437d-862f-4892367fea32"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Cyber - SF",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/a84e6109-142f-45ae-80e1-05811732cca1"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Cyber - NYC",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE), Financial Services- NYC",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/c90cfa58-7513-4998-a1ce-f6168dd8fc95"
+  },
+  {
+   "title": "Forward Deployed Engineer (FDE) - NYC",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 185000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d"
+  },
+  {
+   "title": "Manager, Machine Learning Engineer - Credit",
+   "company": "Plaid",
+   "location": "New York City Office",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": 259200,
+   "salary_max": 395280,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "machine learning engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/plaid/77571da7-404a-49dc-9f98-b9b24df1dba2"
+  },
+  {
+   "title": "Forward Deployed Engineering Manager, Financial Services",
+   "company": "Openai",
+   "location": "New York City",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": 302000,
+   "salary_max": 385000,
+   "currency": "USD",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/8e7ba2dd-d632-4a8b-b95b-e2592f77a679"
+  },
+  {
+   "title": "AI Forward Deployed Engineer (AI FDE - All levels)",
+   "company": "Databricks",
+   "location": "London, United Kingdom",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002"
+  }
+ ]
+}
