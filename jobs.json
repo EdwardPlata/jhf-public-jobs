@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:01:57+00:00",
+ "generated_at": "2026-12-19T19:42:51+00:00",
  "keywords": [
   "analytics engineer",
   "data engineer",
@@ -7,14 +7,14 @@
   "machine learning engineer"
  ],
  "counts": {
-  "jobs": 81,
+  "jobs": 75,
   "companies": 17,
   "posted_last_7_days": 25
  },
  "by_keyword": [
   {
    "keyword": "forward deployed engineer",
-   "jobs": 57
+   "jobs": 51
   },
   {
    "keyword": "data engineer",
@@ -1304,108 +1304,6 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002"
-  },
-  {
-   "title": "AI Forward Deployed Engineer - France",
-   "company": "Databricks",
-   "location": "Paris, France",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002"
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Germany",
-   "company": "Databricks",
-   "location": "Munich, Germany",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002"
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Netherlands",
-   "company": "Databricks",
-   "location": "Amsterdam, Netherlands",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002"
-  },
-  {
-   "title": "AI Forward Deployed Engineer - Sweden",
-   "company": "Databricks",
-   "location": "Stockholm, Sweden",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002"
-  },
-  {
-   "title": "AI Forward Deployed Engineer (AI FDE - All levels)",
-   "company": "Databricks",
-   "location": "London, United Kingdom",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002"
-  },
-  {
-   "title": "Manager, Forward Deployed Engineering",
-   "company": "Anthropic",
-   "location": "Paris, France",
-   "workplace": "onsite",
-   "seniority": "manager",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008"
   }
  ]
 }
