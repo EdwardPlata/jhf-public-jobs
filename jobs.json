@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:42:51+00:00",
+ "generated_at": "2026-12-19T20:07:04+00:00",
  "keywords": [
   "analytics engineer",
   "data engineer",
@@ -7,7 +7,7 @@
   "machine learning engineer"
  ],
  "counts": {
-  "jobs": 75,
+  "jobs": 74,
   "companies": 17,
   "posted_last_7_days": 25
  },
@@ -22,7 +22,7 @@
   },
   {
    "keyword": "machine learning engineer",
-   "jobs": 10
+   "jobs": 9
   },
   {
    "keyword": "analytics engineer",
@@ -1287,23 +1287,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/8e7ba2dd-d632-4a8b-b95b-e2592f77a679"
-  },
-  {
-   "title": "Senior Machine Learning Engineer (Growth)",
-   "company": "Discord",
-   "location": "San Francisco Bay Area",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-04",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "machine learning engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002"
   }
  ]
 }
