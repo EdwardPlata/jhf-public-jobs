@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: data engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching data engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/data-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Data Engineer at Discord</title>
+<link>https://job-boards.greenhouse.io/discord/jobs/8942144002</link>
+<guid isPermaLink="false">a1c49ff9fe73175c</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco Bay Area, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Async-first Python / Data Engineer &amp; Technical DACH Localization / AI QA Specialist (10+ yrs). at SEEKING WORK</title>
+<link>https://news.ycombinator.com/item?id=50828528</link>
+<guid isPermaLink="false">df1235c567ce674c</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote (CET / UTC+1), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Data Engineer at DataSF (City &amp; County of San Francisco</title>
+<link>https://news.ycombinator.com/item?id=50812696</link>
+<guid isPermaLink="false">e6813d9d91edda1a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Hybrid (in San Francisco), hybrid, unknown, via hackernews</description>
+</item>
+<item>
+<title>Data Engineer + Database Management Administrator at GovStar</title>
+<link>https://news.ycombinator.com/item?id=50760453</link>
+<guid isPermaLink="false">2d6345ff2f73d5f7</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>https://govstar.us, remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior Manager, Data Engineering at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386</link>
+<guid isPermaLink="false">fc1ac34d40989dea</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>US-CA-Menlo Park, hybrid, manager, USD 250,000-359,300, via ashby</description>
+</item>
+<item>
+<title>Data Engineer, Capacity Analysis &amp; Tooling at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a</link>
+<guid isPermaLink="false">b2b8b1d432360fa6</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, hybrid, unknown, USD 266,000-385,000, via ashby</description>
+</item>
+<item>
+<title>Data Engineer, People Innovation Labs at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62</link>
+<guid isPermaLink="false">da3f0bb7a691e8ec</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, hybrid, unknown, USD 266,000-385,000, via ashby</description>
+</item>
+<item>
+<title>Specialist Solutions Architect - Data Engineering (Digital Native Business) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002</link>
+<guid isPermaLink="false">78c68a1e27e111f5</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>United States, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002</link>
+<guid isPermaLink="false">64bf49f3861962bf</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Dubai, United Arab Emirates, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Specialist Solutions Architect - Data Engineering &amp; Warehousing at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002</link>
+<guid isPermaLink="false">537739098ec712e4</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>United States, onsite, unknown, via greenhouse</description>
+</item>
+</channel>
+</rss>
