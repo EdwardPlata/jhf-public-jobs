@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:07:04+00:00",
+ "generated_at": "2026-12-20T16:04:57+00:00",
  "keywords": [
   "analytics engineer",
   "data engineer",
@@ -7,14 +7,14 @@
   "machine learning engineer"
  ],
  "counts": {
-  "jobs": 74,
+  "jobs": 73,
   "companies": 17,
   "posted_last_7_days": 25
  },
  "by_keyword": [
   {
    "keyword": "forward deployed engineer",
-   "jobs": 51
+   "jobs": 50
   },
   {
    "keyword": "data engineer",
@@ -1270,23 +1270,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/plaid/77571da7-404a-49dc-9f98-b9b24df1dba2"
-  },
-  {
-   "title": "Forward Deployed Engineering Manager, Financial Services",
-   "company": "Openai",
-   "location": "New York City",
-   "workplace": "hybrid",
-   "seniority": "manager",
-   "salary_min": 302000,
-   "salary_max": 385000,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/8e7ba2dd-d632-4a8b-b95b-e2592f77a679"
   }
  ]
 }
