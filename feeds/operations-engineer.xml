@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: operations engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching operations engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/operations-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Technical Operations Engineer, Revenue at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8379544</link>
+<guid isPermaLink="false">95936781cea71cda</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Legal Operations Engineer at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5510279008</link>
+<guid isPermaLink="false">34f01a40e7805865</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Data Center Operations Engineering Lead at Jane Street</title>
+<link>https://www.janestreet.com/join-jane-street/apply/8972173002?gh_jid=8972173002</link>
+<guid isPermaLink="false">8b2ac63f828294c1</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Oklahoma, onsite, lead, via greenhouse</description>
+</item>
+<item>
+<title>Data Center Operations Engineer at qSpark</title>
+<link>https://news.ycombinator.com/item?id=50721524</link>
+<guid isPermaLink="false">cf1e9ef5205b0b8d</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>ONSITE, onsite, unknown, via hackernews</description>
+</item>
+<item>
+<title>Executive Operations, Engineering at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/ba8e32e5-7771-4910-a30e-ded8fef91948</link>
+<guid isPermaLink="false">b647d3db09e2df6a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>US-CA-Menlo Park, hybrid, unknown, USD 120,000-157,500, via ashby</description>
+</item>
+<item>
+<title>Integrations Operations Engineer at Plaid</title>
+<link>https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07</link>
+<guid isPermaLink="false">d92bc497cd9161f5</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco HQ, hybrid, unknown, USD 114,000-146,400, via ashby</description>
+</item>
+<item>
+<title>IT Operations Engineer, Application Support at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/8923861002?gh_jid=8923861002</link>
+<guid isPermaLink="false">19bd67dd093790bd</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>London, UK, onsite, unknown, via greenhouse</description>
+</item>
+</channel>
+</rss>
