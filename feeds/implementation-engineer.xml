@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: implementation engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching implementation engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/implementation-engineer.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>
