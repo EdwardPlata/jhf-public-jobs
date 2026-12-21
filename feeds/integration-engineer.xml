@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: integration engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching integration engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/integration-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sun, 20 Dec 2026 00:03:50 +0000</lastBuildDate>
+<item>
+<title>Finance Systems Integration Engineer at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5515771008</link>
+<guid isPermaLink="false">f683c1e498298403</guid>
+<pubDate>Sun, 20 Dec 2026 00:03:50 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Engineer (Client-Facing) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8405596</link>
+<guid isPermaLink="false">b15d898ed592301d</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Amsterdam, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Engineer at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8337955</link>
+<guid isPermaLink="false">56271b71312ae9fd</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>London, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office</title>
+<link>https://news.ycombinator.com/item?id=50802916</link>
+<guid isPermaLink="false">6381bb17a5c43a29</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>onsite, unknown, via hackernews</description>
+</item>
+</channel>
+</rss>
