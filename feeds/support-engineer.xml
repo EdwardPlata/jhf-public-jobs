@@ -6,7 +6,49 @@
 <description>Newly seen roles matching support engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/support-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 00:04:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Support Engineer at Palantir</title>
+<link>https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634</link>
+<guid isPermaLink="false">a6026f016d689ac2</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Washington, D.C., onsite, unknown, via lever</description>
+</item>
+<item>
+<title>Support Engineer at Palantir</title>
+<link>https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a</link>
+<guid isPermaLink="false">a542fde21f324ec2</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Miami, FL, onsite, unknown, via lever</description>
+</item>
+<item>
+<title>Technical Support Engineer (Inference) at Together AI</title>
+<link>https://job-boards.greenhouse.io/togetherai/jobs/5311305007</link>
+<guid isPermaLink="false">bb63b3dfdb7b8946</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 160,000-230,000, via greenhouse</description>
+</item>
+<item>
+<title>Technical Support Engineer (Inference) at Together AI</title>
+<link>https://job-boards.greenhouse.io/togetherai/jobs/5311304007</link>
+<guid isPermaLink="false">5d2ce0cb4bb5a095</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York, NY, onsite, unknown, USD 160,000-230,000, via greenhouse</description>
+</item>
+<item>
+<title>Technical Support Engineer (Inference), India at Together AI</title>
+<link>https://job-boards.greenhouse.io/togetherai/jobs/5302660007</link>
+<guid isPermaLink="false">d45f7df66cebc2dc</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Pune or Bangalore, India, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>IT Support Engineer at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5487287008</link>
+<guid isPermaLink="false">d9908efe8fcd8b55</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Sydney, Australia, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>AI Support Engineer, Ads - Singapore at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e</link>
@@ -71,11 +113,102 @@
 <description>Asia, remote, principal, via remoteok</description>
 </item>
 <item>
+<title>Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Technical Product Owner at NetBird</title>
+<link>https://news.ycombinator.com/item?id=50827860</link>
+<guid isPermaLink="false">37a4df45a48d623f</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Technical Product Owner, hybrid, staff, via hackernews</description>
+</item>
+<item>
+<title>Support Engineer at Phaselaw</title>
+<link>https://news.ycombinator.com/item?id=50741856</link>
+<guid isPermaLink="false">5782ae8350a2ef12</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote (UK), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at PostHog</title>
+<link>https://news.ycombinator.com/item?id=50720459</link>
+<guid isPermaLink="false">4018cc2c4a392905</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer, remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior Cloud Support Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/cae8f27a-6ba8-402c-9032-e002f990dc5f</link>
+<guid isPermaLink="false">63cb64f23268b9c0</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>JP-Tokyo, onsite, senior, via ashby</description>
+</item>
+<item>
+<title>Senior Designated Support Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/bb25fd01-e979-492a-89c0-ed99cc008e36</link>
+<guid isPermaLink="false">634e06b5c50514c0</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>AU-Melbourne, onsite, senior, via ashby</description>
+</item>
+<item>
+<title>Cloud Support Engineer (Night Shift) at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/86da04ed-74b3-4cde-aa86-98cb580f63a6</link>
+<guid isPermaLink="false">43c771d0ad18f30a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>IN-Pune, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Senior Designated Support Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/7417e7ab-8ad2-4968-ad4b-fac7406b5d5f</link>
+<guid isPermaLink="false">ebac30c5cd6091e1</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>US-WA-Bellevue, onsite, senior, USD 169,770-188,000, via ashby</description>
+</item>
+<item>
+<title>Staff Cloud Support Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/4799038a-dfcc-42e8-9595-abcbc91823be</link>
+<guid isPermaLink="false">7dabc43cc3b0e6cd</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>CN-Shanghai-WW, onsite, staff, via ashby</description>
+</item>
+<item>
+<title>Staff Cloud Support Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/22d479f0-d6ed-488f-bc54-cb28b31d3643</link>
+<guid isPermaLink="false">28acb1284fa410eb</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>US-CA-Menlo Park, onsite, staff, USD 162,594-215,000, via ashby</description>
+</item>
+<item>
+<title>Technical Support Engineer at Plaid</title>
+<link>https://jobs.ashbyhq.com/plaid/ba9d3d9d-7df9-4cbe-98e8-0f33f3ccc847</link>
+<guid isPermaLink="false">3b8be31140e33062</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>London Office, remote, unknown, GBP 55,355-65,524, via ashby</description>
+</item>
+<item>
+<title>Dedicated Support Engineering Lead at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/e0e05de8-e313-4249-bb84-2a44b2ed6d8e</link>
+<guid isPermaLink="false">db6c84715c86436e</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, hybrid, lead, USD 284,000-315,000, via ashby</description>
+</item>
+<item>
 <title>AI Support Engineer, Ads - San Francisco at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819</link>
 <guid isPermaLink="false">4dc199ae85c1858e</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, onsite, unknown, USD 180,000-260,000, via ashby</description>
+</item>
+<item>
+<title>Manager I, Technical Support Engineering at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8440033/?gh_jid=8440033</link>
+<guid isPermaLink="false">b5cdec3dba18a6dc</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Seoul, South Korea, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Director, Technical Support Engineering, Premier - EMEA at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8393631/?gh_jid=8393631</link>
+<guid isPermaLink="false">536b96d274dd32aa</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Dublin, Ireland; Paris, France, onsite, director, via greenhouse</description>
 </item>
 <item>
 <title>Database Support Engineer at Point72</title>
