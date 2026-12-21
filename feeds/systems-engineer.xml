@@ -6,7 +6,21 @@
 <description>Newly seen roles matching systems engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/systems-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:03:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Hardware Systems Engineer, Signal Integrity at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5505954008</link>
+<guid isPermaLink="false">0e09f82854c99666</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Hardware Systems Engineer, Thermal at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5505796008</link>
+<guid isPermaLink="false">66ba0e20154a15ea</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Business Systems Engineer, ProServ Operations at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8468513</link>
@@ -20,6 +34,41 @@
 <guid isPermaLink="false">5ac858a951459f4d</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>[Location / Remote Policy], remote, senior, via hackernews</description>
+</item>
+<item>
+<title>IT Infrastructure &amp; Systems Engineer (L2–L3) at Rangeview</title>
+<link>https://news.ycombinator.com/item?id=50734621</link>
+<guid isPermaLink="false">38eb537ca5eb70e8</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>El Segundo, CA, onsite, unknown, via hackernews</description>
+</item>
+<item>
+<title>C++ Systems Engineer at Thunder Compute (YC S24</title>
+<link>https://news.ycombinator.com/item?id=50732431</link>
+<guid isPermaLink="false">4c02188b1599eed1</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco (Onsite), onsite, unknown, via hackernews</description>
+</item>
+<item>
+<title>Founding Systems Engineers at Hand</title>
+<link>https://news.ycombinator.com/item?id=50723179</link>
+<guid isPermaLink="false">51b3d08214098656</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>SYDNEY, AU (In-Person), potentially remote for exceptional candidates, remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior Design Systems Engineer at Ramp</title>
+<link>https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9</link>
+<guid isPermaLink="false">b485db95ae234abd</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote (US), remote, senior, USD 188,000-259,250, via ashby</description>
+</item>
+<item>
+<title>Operating Systems Engineer | Consumer Devices at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/efed424b-e025-400f-8ac3-73e962b85751</link>
+<guid isPermaLink="false">4ae63c3863d510bb</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 230,000-342,000, via ashby</description>
 </item>
 </channel>
 </rss>
