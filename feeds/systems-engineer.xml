@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: systems engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching systems engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/systems-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 12:03:36 +0000</lastBuildDate>
+<item>
+<title>Business Systems Engineer, ProServ Operations at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8468513</link>
+<guid isPermaLink="false">f15eece09dde35e6</guid>
+<pubDate>Fri, 18 Dec 2026 12:03:36 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software &amp; Systems Engineer at aboutGolf</title>
+<link>https://news.ycombinator.com/item?id=50904448</link>
+<guid isPermaLink="false">5ac858a951459f4d</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>[Location / Remote Policy], remote, senior, via hackernews</description>
+</item>
+</channel>
+</rss>
