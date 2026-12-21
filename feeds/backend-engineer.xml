@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: backend engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching backend engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/backend-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Mon, 21 Dec 2026 16:03:58 +0000</lastBuildDate>
+<item>
+<title>Backend Engineer, Datalake at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8318745</link>
+<guid isPermaLink="false">37b528e63d4e5cba</guid>
+<pubDate>Mon, 21 Dec 2026 16:03:58 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Backend Engineer III, User Safety at Reddit</title>
+<link>https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298</link>
+<guid isPermaLink="false">ecf4fcf2c1736bde</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Staff Backend Engineer (Python), AI Platform: Evaluations at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294</link>
+<guid isPermaLink="false">7f27e991ff6de678</guid>
+<pubDate>Mon, 21 Dec 2026 00:04:16 +0000</pubDate>
+<description>North America, remote, staff, via remoteok</description>
+</item>
+<item>
+<title>Senior Backend Engineer (Python), AI Platform: AI Model Services at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129</link>
+<guid isPermaLink="false">4ee1013ad5b5a903</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>EMEA, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Backend Engineer (Postgres &amp; Supabase) at InstaSupply</title>
+<link>https://news.ycombinator.com/item?id=50899659</link>
+<guid isPermaLink="false">44bc90dc7691e5fb</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>REMOTE (India), remote, senior, via hackernews</description>
+</item>
+</channel>
+</rss>
