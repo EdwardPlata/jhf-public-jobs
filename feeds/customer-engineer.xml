@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: customer engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching customer engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/customer-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Mon, 21 Dec 2026 16:03:58 +0000</lastBuildDate>
+<item>
+<title>Customer Engineering Manager at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337</link>
+<guid isPermaLink="false">2dc6aaede8bf1522</guid>
+<pubDate>Mon, 21 Dec 2026 16:03:58 +0000</pubDate>
+<description>Asia, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234</link>
+<guid isPermaLink="false">021f04ae1e95df87</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>Asia, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales | at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002</link>
+<guid isPermaLink="false">22cd975f896e7670</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Asia, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989</link>
+<guid isPermaLink="false">37ae37532a00ff12</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Asia, remote, lead, via remoteok</description>
+</item>
+</channel>
+</rss>
