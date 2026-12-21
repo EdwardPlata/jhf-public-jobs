@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: member of technical staff</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching member of technical staff, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/member-of-technical-staff.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 20:03:27 +0000</lastBuildDate>
+<item>
+<title>Member of Technical Staff (Detection &amp; Response Engineer) at Perplexity</title>
+<link>https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938</link>
+<guid isPermaLink="false">33c9da071ae08cf7</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Remote (United States), remote, staff, USD 220,000-405,000, via ashby</description>
+</item>
+<item>
+<title>Member of Technical Staff (Application Security Engineer) at Perplexity</title>
+<link>https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee</link>
+<guid isPermaLink="false">31fecdf9b9cd14c5</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, onsite, staff, USD 220,000-405,000, via ashby</description>
+</item>
+</channel>
+</rss>
