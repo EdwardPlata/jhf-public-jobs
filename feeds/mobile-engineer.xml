@@ -6,5 +6,13 @@
 <description>Newly seen roles matching mobile engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/mobile-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<item>
+<title>Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) at Serendy</title>
+<link>https://news.ycombinator.com/item?id=50807781</link>
+<guid isPermaLink="false">6bbf3d32b63d7bc8</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds), remote, senior, via hackernews</description>
+</item>
 </channel>
 </rss>
