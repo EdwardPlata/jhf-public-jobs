@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:05:18+00:00",
+ "generated_at": "2026-12-21T04:05:12+00:00",
  "keywords": [
   "analytics engineer",
   "data engineer",
@@ -7,14 +7,14 @@
   "machine learning engineer"
  ],
  "counts": {
-  "jobs": 66,
+  "jobs": 67,
   "companies": 17,
-  "posted_last_7_days": 25
+  "posted_last_7_days": 26
  },
  "by_keyword": [
   {
    "keyword": "forward deployed engineer",
-   "jobs": 44
+   "jobs": 45
   },
   {
    "keyword": "data engineer",
@@ -454,6 +454,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002"
+  },
+  {
+   "title": "Sr Manager - FDE (Forward Deployed Engineering)",
+   "company": "Databricks",
+   "location": "Remote - India",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-21T04:04:08.155437+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
   },
   {
    "title": "Staff Machine Learning Engineer (Credit International ML)",
