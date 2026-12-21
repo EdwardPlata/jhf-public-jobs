@@ -6,7 +6,14 @@
 <description>Newly seen roles matching data analyst, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-analyst.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Finance and Strategy Data Analyst at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8364868</link>
+<guid isPermaLink="false">e88e9805dad60305</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Bengaluru, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Software Engineer &amp; Data Analyst at Affiliate Group</title>
 <link>https://news.ycombinator.com/item?id=50904562</link>
