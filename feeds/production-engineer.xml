@@ -6,5 +6,13 @@
 <description>Newly seen roles matching production engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/production-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<item>
+<title>FinOps Specialist, Production Engineering at Ramp</title>
+<link>https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49</link>
+<guid isPermaLink="false">ef5679145e80ac30</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>New York, NY (HQ), hybrid, unknown, USD 180,000-247,000, via ashby</description>
+</item>
 </channel>
 </rss>
