@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: product engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching product engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/product-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Product Engineer, Finetuning at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5503755008</link>
+<guid isPermaLink="false">5aa15f6db7d47516</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) at AI Sound Lab (4M music producers</title>
+<link>https://news.ycombinator.com/item?id=50785111</link>
+<guid isPermaLink="false">967899fda448cd66</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres), remote, lead, via hackernews</description>
+</item>
+<item>
+<title>Staff Engineer, Software Engineer, Product Engineer, Business Operations Lead at CORTEX</title>
+<link>https://news.ycombinator.com/item?id=50759507</link>
+<guid isPermaLink="false">228d754e69baec9a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (UK), remote, staff, via hackernews</description>
+</item>
+<item>
+<title>Founding Product Engineer at Axion Lab</title>
+<link>https://news.ycombinator.com/item?id=50757835</link>
+<guid isPermaLink="false">0153788119a81984</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (Europe), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior AI Product Engineer at Sluicebox</title>
+<link>https://news.ycombinator.com/item?id=50722965</link>
+<guid isPermaLink="false">4be732d0cfe3a78e</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (US), remote, senior, via hackernews</description>
+</item>
+<item>
+<title>AI Product Engineer at Distru</title>
+<link>https://news.ycombinator.com/item?id=50718897</link>
+<guid isPermaLink="false">3b4a6b53f51479c6</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (Americas &amp; Europe), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Product Engineer at ClearWatt</title>
+<link>https://news.ycombinator.com/item?id=50717068</link>
+<guid isPermaLink="false">b3dd2adb087176cb</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>London, UK, remote, unknown, via hackernews</description>
+</item>
+</channel>
+</rss>
