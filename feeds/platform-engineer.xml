@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: platform engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching platform engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/platform-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Platform Engineer at Kagi</title>
+<link>https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937</link>
+<guid isPermaLink="false">d04fbc2e73b5d854</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>remote, unknown, USD 90,000-140,000, via remoteok</description>
+</item>
+<item>
+<title>Staff Platform Engineer at Ojin</title>
+<link>https://news.ycombinator.com/item?id=50919474</link>
+<guid isPermaLink="false">311ab66c062bd17a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>HYBRID (Berlin) or REMOTE (CET ±2h), hybrid, staff, via hackernews</description>
+</item>
+<item>
+<title>Infrastructure / Platform Engineer at New Lantern</title>
+<link>https://news.ycombinator.com/item?id=50911461</link>
+<guid isPermaLink="false">1e278fa86d05e916</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via hackernews</description>
+</item>
+</channel>
+</rss>
