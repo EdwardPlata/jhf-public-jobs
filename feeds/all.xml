@@ -6,7 +6,14 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 20:03:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:33:58 +0000</lastBuildDate>
+<item>
+<title>Manager of Applied AI Architecture, FSI at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5468890008</link>
+<guid isPermaLink="false">be4478fb6f248fd1</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:58 +0000</pubDate>
+<description>San Francisco, CA | New York City, NY, onsite, manager, via greenhouse</description>
+</item>
 <item>
 <title>Enterprise Sales Engineer - TOLA at Datadog</title>
 <link>https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418</link>
@@ -27,6 +34,13 @@
 <guid isPermaLink="false">bb482939713fea28</guid>
 <pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
 <description>Madrid, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Applied AI Architect, Public Sector (National Laboratories) at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5515594008</link>
+<guid isPermaLink="false">67dba862635ea95b</guid>
+<pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
+<description>New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Senior Data Scientist, Brokerage at Robinhood</title>
@@ -106,6 +120,13 @@
 <description>US Only, remote, unknown, via remoteok</description>
 </item>
 <item>
+<title>Senior Solution Engineer - GCC at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1</link>
+<guid isPermaLink="false">b9794f15318919f3</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>IN-Bangalore-MSO, hybrid, senior, via ashby</description>
+</item>
+<item>
 <title>Technical Program Manager at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002</link>
 <guid isPermaLink="false">8c3462a1adfc591e</guid>
@@ -146,6 +167,13 @@
 <guid isPermaLink="false">72d3bbecd3110fc1</guid>
 <pubDate>Sun, 20 Dec 2026 12:04:47 +0000</pubDate>
 <description>Asia, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Finance Systems Integration Engineer at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5515771008</link>
+<guid isPermaLink="false">f683c1e498298403</guid>
+<pubDate>Sun, 20 Dec 2026 00:03:50 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Solutions Architect - United Kingdom at ClickHouse</title>
@@ -274,6 +302,27 @@
 <description>New York, New York, United States, onsite, senior, USD 192,552-240,690, via greenhouse</description>
 </item>
 <item>
+<title>Staff Design Engineer, Design Infrastructure at Brex</title>
+<link>https://www.brex.com/careers/8966312002?gh_jid=8966312002</link>
+<guid isPermaLink="false">e5b243733f0706b9</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Seattle, Washington, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
+</item>
+<item>
+<title>Staff Design Engineer, Design Infrastructure at Brex</title>
+<link>https://www.brex.com/careers/8966308002?gh_jid=8966308002</link>
+<guid isPermaLink="false">56401b7f2f6f762e</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York, New York, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
+</item>
+<item>
+<title>Staff Design Engineer, Design Infrastructure at Brex</title>
+<link>https://www.brex.com/careers/8965883002?gh_jid=8965883002</link>
+<guid isPermaLink="false">7ccf81896cb1383d</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, California, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
+</item>
+<item>
 <title>Software Engineer II, Frontend (Banking) at Brex</title>
 <link>https://www.brex.com/careers/8939939002?gh_jid=8939939002</link>
 <guid isPermaLink="false">0497eb86b2ad1ba3</guid>
@@ -344,6 +393,13 @@
 <description>USA, onsite, manager, via greenhouse</description>
 </item>
 <item>
+<title>Design Engineer, Design AI at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8464634</link>
+<guid isPermaLink="false">d7b6ebef7a458975</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US / Canada, onsite, unknown, via greenhouse</description>
+</item>
+<item>
 <title>Staff Data Scientist, MaaS Risk at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8443759</link>
 <guid isPermaLink="false">04c2a7a95cefede8</guid>
@@ -356,6 +412,13 @@
 <guid isPermaLink="false">513c0c6ff4fb7164</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>NYC-Privy, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Integration Reliability Engineer, Payment Intelligence at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8429801</link>
+<guid isPermaLink="false">0757527a4f194ee7</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Software Engineer, Differentiated Onboarding at Stripe</title>
@@ -386,11 +449,25 @@
 <description>Dublin, onsite, manager, via greenhouse</description>
 </item>
 <item>
+<title>Integration Reliability Engineer, Payments at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8406660</link>
+<guid isPermaLink="false">42cbe530966b511a</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
 <title>Engineering Manager - Risk Engineering at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8405750</link>
 <guid isPermaLink="false">b56fdbe330fdfdfd</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Dublin, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Integration Engineer (Client-Facing) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8405596</link>
+<guid isPermaLink="false">b15d898ed592301d</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Amsterdam, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer, Mobile Development Productivity at Stripe</title>
@@ -442,6 +519,13 @@
 <description>N/A, onsite, manager, via greenhouse</description>
 </item>
 <item>
+<title>Technical Operations Engineer, Revenue at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8379544</link>
+<guid isPermaLink="false">95936781cea71cda</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US, onsite, unknown, via greenhouse</description>
+</item>
+<item>
 <title>Technical Solutions Engineer at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8368656</link>
 <guid isPermaLink="false">9c3b1dc7b36b8a3b</guid>
@@ -468,6 +552,20 @@
 <guid isPermaLink="false">e88e9805dad60305</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Bengaluru, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Reliability Engineer, Technical Operations at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8360332</link>
+<guid isPermaLink="false">73e5a0a956b8ddb4</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Product Integration Reliability Engineer, Money Management at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8358071</link>
+<guid isPermaLink="false">e48e000c453146e6</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Global Head of Partner Solutions Architecture at Stripe</title>
@@ -524,6 +622,13 @@
 <guid isPermaLink="false">a71bc311d6fad0a6</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Singapore, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Engineer at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8337955</link>
+<guid isPermaLink="false">56271b71312ae9fd</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>London, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Solutions Architect, Platforms (German-Speaking) at Stripe</title>
@@ -601,111 +706,6 @@
 <guid isPermaLink="false">ddb7605609a124d6</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Remote - US, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Technical Account Manager at Paxos</title>
-<link>https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942</link>
-<guid isPermaLink="false">2c0efae2f7bbdb90</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US Only, remote, manager, USD 181,000-207,675, via remoteok</description>
-</item>
-<item>
-<title>Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales | at BrowserStack</title>
-<link>https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002</link>
-<guid isPermaLink="false">22cd975f896e7670</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Asia, remote, senior, via remoteok</description>
-</item>
-<item>
-<title>Senior Sales Engineer - Ohio at Saviynt</title>
-<link>https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021</link>
-<guid isPermaLink="false">701184536e301061</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US Only, remote, senior, USD 180,000-210,000, via remoteok</description>
-</item>
-<item>
-<title>Senior Forward Deployed Engineer, Post-Training at NVIDIA</title>
-<link>https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990</link>
-<guid isPermaLink="false">fce011951cfdfa7a</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>UK Only, remote, senior, via remoteok</description>
-</item>
-<item>
-<title>Senior Applied Research Scientist â Computational Geometry and Meshing at NVIDIA</title>
-<link>https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992</link>
-<guid isPermaLink="false">af2779bf8eff27f9</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US Only, remote, senior, via remoteok</description>
-</item>
-<item>
-<title>Platform Engineer at Kagi</title>
-<link>https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937</link>
-<guid isPermaLink="false">d04fbc2e73b5d854</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>remote, unknown, USD 90,000-140,000, via remoteok</description>
-</item>
-<item>
-<title>Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales at BrowserStack</title>
-<link>https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989</link>
-<guid isPermaLink="false">37ae37532a00ff12</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Asia, remote, lead, via remoteok</description>
-</item>
-<item>
-<title>Full Stack Software Engineer - Sovereign AI Platform at Palantir</title>
-<link>https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878</link>
-<guid isPermaLink="false">bd0efe279113b8bd</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, United Kingdom, hybrid, unknown, via lever</description>
-</item>
-<item>
-<title>Software Engineer, Internship - Connectivity Platform and Product at Palantir</title>
-<link>https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e</link>
-<guid isPermaLink="false">f70e00b33472d49e</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Denver, CO, onsite, intern, via lever</description>
-</item>
-<item>
-<title>Information Systems Security Engineer at Palantir</title>
-<link>https://jobs.lever.co/palantir/e8bfc01c-620c-4b6a-b3f8-cd275228db06</link>
-<guid isPermaLink="false">7c4b39b2be33f53e</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Palo Alto, CA, onsite, unknown, via lever</description>
-</item>
-<item>
-<title>Support Engineer at Palantir</title>
-<link>https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634</link>
-<guid isPermaLink="false">a6026f016d689ac2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Washington, D.C., onsite, unknown, via lever</description>
-</item>
-<item>
-<title>Full Stack Software Engineer - Sovereign AI Platform at Palantir</title>
-<link>https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c</link>
-<guid isPermaLink="false">198ceb4a018ce2a5</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York, NY, hybrid, unknown, via lever</description>
-</item>
-<item>
-<title>Support Engineer at Palantir</title>
-<link>https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a</link>
-<guid isPermaLink="false">a542fde21f324ec2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Miami, FL, onsite, unknown, via lever</description>
-</item>
-<item>
-<title>Information Security Engineer - Infrastructure Security at Palantir</title>
-<link>https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784</link>
-<guid isPermaLink="false">e49b654a0f17d953</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, United Kingdom, hybrid, unknown, via lever</description>
-</item>
-<item>
-<title>Engineering Manager, API Platform at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5312346007</link>
-<guid isPermaLink="false">bcf326bae368e2ee</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, manager, USD 300,000-350,000, via greenhouse</description>
 </item>
 </channel>
 </rss>
