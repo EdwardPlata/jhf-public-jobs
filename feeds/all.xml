@@ -6,13 +6,258 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 04:04:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:28:54 +0000</lastBuildDate>
+<item>
+<title>Solutions Architect, Platforms (Spanish Fluency) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8488438</link>
+<guid isPermaLink="false">bb482939713fea28</guid>
+<pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
+<description>Madrid, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Data Scientist, Brokerage at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&amp;gh_jid=8502577</link>
+<guid isPermaLink="false">00c34b1aa979429c</guid>
+<pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Analytics Engineer, Finance &amp; Strategy at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&amp;gh_jid=8464636</link>
+<guid isPermaLink="false">4334932034ddf00f</guid>
+<pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Backend Engineer, Datalake at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8318745</link>
+<guid isPermaLink="false">37b528e63d4e5cba</guid>
+<pubDate>Mon, 21 Dec 2026 16:03:58 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Customer Engineering Manager at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337</link>
+<guid isPermaLink="false">2dc6aaede8bf1522</guid>
+<pubDate>Mon, 21 Dec 2026 16:03:58 +0000</pubDate>
+<description>Asia, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Senior Solutions Engineer, AI Security (EMEA) at Vanta</title>
+<link>https://jobs.ashbyhq.com/vanta/988bc3ad-5136-4b64-88dc-b3c75029d8f9</link>
+<guid isPermaLink="false">ac50bc56f492f721</guid>
+<pubDate>Mon, 21 Dec 2026 12:04:19 +0000</pubDate>
+<description>London, UK, hybrid, senior, via ashby</description>
+</item>
+<item>
+<title>Senior Solutions Engineer, AI Security (EMEA) at Vanta</title>
+<link>https://jobs.ashbyhq.com/vanta/54f9eeea-6a2f-4998-bc6d-b33abd164307</link>
+<guid isPermaLink="false">cb2489e76b007538</guid>
+<pubDate>Mon, 21 Dec 2026 12:04:19 +0000</pubDate>
+<description>Dublin, Ireland, onsite, senior, via ashby</description>
+</item>
+<item>
+<title>Network Engineer, Security at Jane Street</title>
+<link>https://www.janestreet.com/join-jane-street/apply/8961679002?gh_jid=8961679002</link>
+<guid isPermaLink="false">561cacf8260edb67</guid>
+<pubDate>Mon, 21 Dec 2026 08:03:58 +0000</pubDate>
+<description>Hong Kong, Hong Kong, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306</link>
+<guid isPermaLink="false">8562464a38fae089</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Engineering Manager, GitLab Delivery at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295</link>
+<guid isPermaLink="false">4901af6e60fbb2f7</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>North America, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Engineering Manager - Performance &amp; Reliability at Feedzai</title>
+<link>https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297</link>
+<guid isPermaLink="false">58330926bcaebb3b</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>UK Only, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Backend Engineer III, User Safety at Reddit</title>
+<link>https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298</link>
+<guid isPermaLink="false">ecf4fcf2c1736bde</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Technical Program Manager at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002</link>
+<guid isPermaLink="false">8c3462a1adfc591e</guid>
+<pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
+<description>Brisbane, Australia; Melbourne, Australia; Sydney, Australia, onsite, manager, via greenhouse</description>
+</item>
 <item>
 <title>Sr Manager - FDE (Forward Deployed Engineering) at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002</link>
 <guid isPermaLink="false">3b4dd89ee879d517</guid>
 <pubDate>Mon, 21 Dec 2026 04:04:08 +0000</pubDate>
 <description>Remote - India, remote, manager, via greenhouse</description>
+</item>
+<item>
+<title>Staff Backend Engineer (Python), AI Platform: Evaluations at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294</link>
+<guid isPermaLink="false">7f27e991ff6de678</guid>
+<pubDate>Mon, 21 Dec 2026 00:04:16 +0000</pubDate>
+<description>North America, remote, staff, via remoteok</description>
+</item>
+<item>
+<title>Software Engineer III - AI SDLC Engineer (Remote) at CrowdStrike</title>
+<link>https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276</link>
+<guid isPermaLink="false">07167525d52692f4</guid>
+<pubDate>Sun, 20 Dec 2026 12:04:47 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Principal Security Engineer â Threat Detection &amp; Response at CDW</title>
+<link>https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278</link>
+<guid isPermaLink="false">78d872209491a137</guid>
+<pubDate>Sun, 20 Dec 2026 12:04:47 +0000</pubDate>
+<description>US Only, remote, principal, via remoteok</description>
+</item>
+<item>
+<title>Azure Cloud Engineer I at Rackspace</title>
+<link>https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280</link>
+<guid isPermaLink="false">72d3bbecd3110fc1</guid>
+<pubDate>Sun, 20 Dec 2026 12:04:47 +0000</pubDate>
+<description>Asia, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Solutions Architect - United Kingdom at ClickHouse</title>
+<link>https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156</link>
+<guid isPermaLink="false">0469bdf81bdddf5c</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>UK Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Solutions Architect - Sweden at ClickHouse</title>
+<link>https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138</link>
+<guid isPermaLink="false">37003eae987689cd</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>Europe, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Full Stack Software Engineer (C#/.NET and Angular) at Motorola Solutions</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236</link>
+<guid isPermaLink="false">68ba8e433eac2690</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>Latin America, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Engineering Manager at Nectar</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217</link>
+<guid isPermaLink="false">7c5642021b163bdb</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>Palo Alto, remote, manager, USD 250,000-300,000, via remoteok</description>
+</item>
+<item>
+<title>Senior Backend Engineer (Python), AI Platform: AI Model Services at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129</link>
+<guid isPermaLink="false">4ee1013ad5b5a903</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>EMEA, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234</link>
+<guid isPermaLink="false">021f04ae1e95df87</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>Asia, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Full Stack Engineer III - Infrastructure team (Remote) at CrowdStrike</title>
+<link>https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237</link>
+<guid isPermaLink="false">a4ba8154a05371e7</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Engineering Manager, Architecture Engineering at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128</link>
+<guid isPermaLink="false">c0b2162a07157ce3</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>UK Only, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Developer Relations Manager - WDK at Tether Operations Limited</title>
+<link>https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233</link>
+<guid isPermaLink="false">fc0b8d6aa0543dff</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>UK Only, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Commercial Solutions Architect - United Kingdom at ClickHouse</title>
+<link>https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144</link>
+<guid isPermaLink="false">bc96755faafecbe9</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>UK Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Backend Engineer (Postgres &amp; Supabase) at InstaSupply</title>
+<link>https://news.ycombinator.com/item?id=50899659</link>
+<guid isPermaLink="false">44bc90dc7691e5fb</guid>
+<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
+<description>REMOTE (India), remote, senior, via hackernews</description>
+</item>
+<item>
+<title>Specialist Solutions Architect, Money Management at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8467496</link>
+<guid isPermaLink="false">230d0ee713e024e9</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>NYC, SF, Chi, Remote, remote, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Program Manager, Solutions Architecture (Product Interlock) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8465119</link>
+<guid isPermaLink="false">7142e6371b0d3cd2</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>USA, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Specialist Solutions Architect, Crypto &amp; Stablecoin at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8144172</link>
+<guid isPermaLink="false">4d1abfbbd9636469</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US-NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Global Head of Specialist Solutions Architecture, Money Management at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8024026</link>
+<guid isPermaLink="false">78c0f98295dc5782</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>USA, onsite, executive, via greenhouse</description>
+</item>
+<item>
+<title>Senior Technical Account Manager at Paxos</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942</link>
+<guid isPermaLink="false">2c0efae2f7bbdb90</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US Only, remote, manager, USD 181,000-207,675, via remoteok</description>
+</item>
+<item>
+<title>Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales | at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002</link>
+<guid isPermaLink="false">22cd975f896e7670</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Asia, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Sales Engineer - Ohio at Saviynt</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021</link>
+<guid isPermaLink="false">701184536e301061</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US Only, remote, senior, USD 180,000-210,000, via remoteok</description>
 </item>
 <item>
 <title>Senior Forward Deployed Engineer, Post-Training at NVIDIA</title>
@@ -22,53 +267,102 @@
 <description>UK Only, remote, senior, via remoteok</description>
 </item>
 <item>
-<title>GTM Data Analytics Engineer at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5309022007</link>
-<guid isPermaLink="false">51207318ae62d462</guid>
+<title>Senior Applied Research Scientist â Computational Geometry and Meshing at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992</link>
+<guid isPermaLink="false">af2779bf8eff27f9</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 150,000, via greenhouse</description>
+<description>US Only, remote, senior, via remoteok</description>
 </item>
 <item>
-<title>Forward Deployed Engineer, Applied AI at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5302781007</link>
-<guid isPermaLink="false">46c95f3b58352d1f</guid>
+<title>Platform Engineer at Kagi</title>
+<link>https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937</link>
+<guid isPermaLink="false">d04fbc2e73b5d854</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 270,000-300,000, via greenhouse</description>
+<description>remote, unknown, USD 90,000-140,000, via remoteok</description>
 </item>
 <item>
-<title>Data Engineer at Discord</title>
-<link>https://job-boards.greenhouse.io/discord/jobs/8942144002</link>
-<guid isPermaLink="false">a1c49ff9fe73175c</guid>
+<title>Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales &amp; Post-sales at BrowserStack</title>
+<link>https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989</link>
+<guid isPermaLink="false">37ae37532a00ff12</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco Bay Area, onsite, unknown, via greenhouse</description>
+<description>Asia, remote, lead, via remoteok</description>
 </item>
 <item>
-<title>Forward Deployed Engineer at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5497409008</link>
-<guid isPermaLink="false">af880437a75f9de7</guid>
+<title>Full Stack Software Engineer - Sovereign AI Platform at Palantir</title>
+<link>https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878</link>
+<guid isPermaLink="false">bd0efe279113b8bd</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Tokyo, Japan, onsite, unknown, via greenhouse</description>
+<description>London, United Kingdom, hybrid, unknown, via lever</description>
 </item>
 <item>
-<title>Staff Forward Deployed Engineer, Life Sciences at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5495262008</link>
-<guid isPermaLink="false">db3c7ec91101a0f8</guid>
+<title>Full Stack Software Engineer - Sovereign AI Platform at Palantir</title>
+<link>https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c</link>
+<guid isPermaLink="false">198ceb4a018ce2a5</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, staff, via greenhouse</description>
+<description>New York, NY, hybrid, unknown, via lever</description>
 </item>
 <item>
-<title>Staff Machine Learning Engineer (Credit International ML) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8231491003</link>
-<guid isPermaLink="false">0cba1e937df81cd3</guid>
+<title>Senior Full-Stack Software Engineer (Defense), GPS at Scale AI</title>
+<link>https://job-boards.greenhouse.io/scaleai/jobs/4764342005</link>
+<guid isPermaLink="false">61183814b13951fd</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote UK, remote, staff, via greenhouse</description>
+<description>Doha, Qatar, onsite, senior, via greenhouse</description>
 </item>
 <item>
-<title>Staff Machine Learning Engineer (Credit International ML) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8231488003</link>
-<guid isPermaLink="false">71f726fdfc177dc0</guid>
+<title>Senior Engineering Manager, Security Foundations at Scale AI</title>
+<link>https://job-boards.greenhouse.io/scaleai/jobs/4764248005</link>
+<guid isPermaLink="false">4481adb1d25ddb9c</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Spain, remote, staff, via greenhouse</description>
+<description>San Francisco, CA, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Senior Engineering Manager - Fraud at Mercury</title>
+<link>https://job-boards.greenhouse.io/mercury/jobs/6293627004</link>
+<guid isPermaLink="false">207fc6f702578688</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States, remote, manager, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer - Banking Integration Platform at Mercury</title>
+<link>https://job-boards.greenhouse.io/mercury/jobs/6292158004</link>
+<guid isPermaLink="false">d3f3e675bbcf3e9a</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>QA Automation Engineer, Oracle ERP at Discord</title>
+<link>https://job-boards.greenhouse.io/discord/jobs/8987422002</link>
+<guid isPermaLink="false">da8c30ebc6b75a9f</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco Bay Area or Remote (U.S.), remote, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff+ Software Engineer, Developer Experience at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5510980008</link>
+<guid isPermaLink="false">ead3dff92170812b</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA | New York City, NY | Seattle, WA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Staff+ Research Engineer, RL Data at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5509744008</link>
+<guid isPermaLink="false">c541991913da067f</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Applied AI Engineer Specialists at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5390774008</link>
+<guid isPermaLink="false">d156b26bfc23c5e4</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>London, UK, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Staff Software Engineer, Backend (AI Enablement) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8223487003</link>
+<guid isPermaLink="false">7dc1d93211e8f176</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Remote US, remote, staff, via greenhouse</description>
 </item>
 <item>
 <title>Forward Deployed Engineer at Databricks</title>
@@ -85,46 +379,25 @@
 <description>London, United Kingdom, onsite, manager, via greenhouse</description>
 </item>
 <item>
+<title>Director, Field Engineering – CustomerLake (AMER) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002</link>
+<guid isPermaLink="false">8f44009ba7d43d70</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>United States, onsite, director, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect UAE at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002</link>
+<guid isPermaLink="false">d9e93c5110013cc2</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Dubai, United Arab Emirates, onsite, unknown, via greenhouse</description>
+</item>
+<item>
 <title>Forward Deployed Engineer at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002</link>
 <guid isPermaLink="false">27e6b338c5160ab0</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>London, United Kingdom, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Staff Forward Deployed Engineer at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002</link>
-<guid isPermaLink="false">b651446dad18b084</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote - Washington D.C.; Washington, D.C., remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Forward Deployed Engineer at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002</link>
-<guid isPermaLink="false">a912b1605423d609</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote - Brazil; Sao Paulo, Brazil, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002</link>
-<guid isPermaLink="false">4bf0475a49c3a534</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Maryland; Virginia; Washington, D.C., onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Engagement Manager, Forward Deployed Engineering at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002</link>
-<guid isPermaLink="false">fce942a09b9f22d8</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Amsterdam, Netherlands, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Associate Forward Deployed Engineer at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002</link>
-<guid isPermaLink="false">ea031dbaded80f29</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote - Brazil; Sao Paulo, Brazil, remote, entry, via greenhouse</description>
 </item>
 <item>
 <title>AI Engineer – Forward Deployed Engineering (AI FDE) at Databricks</title>
@@ -134,11 +407,179 @@
 <description>United States, onsite, unknown, via greenhouse</description>
 </item>
 <item>
+<title>Android Engineer II, Government Products at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&amp;gh_jid=8486131</link>
+<guid isPermaLink="false">7efbce90c426ef85</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York, NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Backend at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477909?t=gh_src=&amp;gh_jid=8477909</link>
+<guid isPermaLink="false">88399d00ff911edc</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Software Engineer II, Backend at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&amp;gh_jid=8477890</link>
+<guid isPermaLink="false">cd3bfa97358861aa</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>iOS Engineer II, Government Products at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&amp;gh_jid=8477846</link>
+<guid isPermaLink="false">5e4ada2d1619849e</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Android Engineer, Event Contracts at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477820?t=gh_src=&amp;gh_jid=8477820</link>
+<guid isPermaLink="false">d17d7153f21f5ac1</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York, NY, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Android Engineer, Government Products at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&amp;gh_jid=8477816</link>
+<guid isPermaLink="false">41542e96b97bb5dc</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>New York, NY, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Android Engineer, Crypto Expansion at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477813?t=gh_src=&amp;gh_jid=8477813</link>
+<guid isPermaLink="false">161077231e3252b2</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Android Engineer II, Social at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&amp;gh_jid=8477801</link>
+<guid isPermaLink="false">8ffc74f23d2d11cf</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Android Engineer II, Money Experience at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&amp;gh_jid=8477799</link>
+<guid isPermaLink="false">83b00d4eaec5e315</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Android Engineer, Crypto Core Trading at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&amp;gh_jid=8477674</link>
+<guid isPermaLink="false">0f56758fb312e6fc</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>AI Engineer at Figma</title>
+<link>https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004</link>
+<guid isPermaLink="false">63915abe8496ab9c</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA • New York, NY • United States, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer AI Enablement at NinjaOne</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116</link>
+<guid isPermaLink="false">31d483e357b87de9</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Forward Deployed Software Engineer, New Grad - Commercial at Palantir</title>
+<link>https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d</link>
+<guid isPermaLink="false">2e8c947712a64ef5</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Warsaw, Poland, hybrid, entry, via lever</description>
+</item>
+<item>
+<title>Principal Software Engineer - Data Lake at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672</link>
+<guid isPermaLink="false">4e676d0be2986ecf</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>US-WA-Bellevue, onsite, principal, USD 264,000-379,500, via ashby</description>
+</item>
+<item>
+<title>Engineering Manager - Account Verification at Plaid</title>
+<link>https://jobs.ashbyhq.com/plaid/4ecc8b0c-1e2c-4d25-90ac-5d3a516af078</link>
+<guid isPermaLink="false">3cf5ce0563d4f831</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>New York City Office, hybrid, manager, USD 216,000-329,400, via ashby</description>
+</item>
+<item>
+<title>AI Support Engineer, Ads - Singapore at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e</link>
+<guid isPermaLink="false">c266f8bd43ab51bc</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Singapore, hybrid, unknown, via ashby</description>
+</item>
+<item>
+<title>AI Support Engineer, Ads - Dublin at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/942a1e32-4026-43eb-a802-f4a807a424b5</link>
+<guid isPermaLink="false">d60091b1c567ee80</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Dublin, Ireland, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Sustaining Test Engineer at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5</link>
+<guid isPermaLink="false">1d41420026acd532</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>San Francisco, hybrid, unknown, USD 261,000-290,000, via ashby</description>
+</item>
+<item>
 <title>Machine Learning Engineer, Growth at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917</link>
 <guid isPermaLink="false">088167de3e18f758</guid>
 <pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
 <description>San Francisco, hybrid, unknown, USD 381,000-423,000, via ashby</description>
+</item>
+<item>
+<title>AI Support Engineer, Ads - San Francisco (Weekend Shift) at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd</link>
+<guid isPermaLink="false">8be988d1af51b0cc</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 180,000-260,000, via ashby</description>
+</item>
+<item>
+<title>AI Support Engineer, Ads - Dublin (Weekend Shift) at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/14494e4c-59a1-4d79-a757-2d203bb7e8e1</link>
+<guid isPermaLink="false">a5823ed3f321039b</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Dublin, Ireland, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>AI Support Engineer, Ads - Singapore (Weekend Shift) at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95</link>
+<guid isPermaLink="false">6aef2be2f12465f9</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Singapore, hybrid, unknown, via ashby</description>
+</item>
+<item>
+<title>Engineering Manager, Access Programs at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5480866008</link>
+<guid isPermaLink="false">392b71bb438be635</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Backend (Code Standards) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8230080003</link>
+<guid isPermaLink="false">b69e368f8660e983</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Remote Canada, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Backend (Code Standards) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8230078003</link>
+<guid isPermaLink="false">1265d6bf0931cc79</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Remote US, remote, senior, via greenhouse</description>
 </item>
 <item>
 <title>Sr. Forward Deployed Engineer at Databricks</title>
@@ -148,6 +589,41 @@
 <description>Toronto, Canada, onsite, senior, via greenhouse</description>
 </item>
 <item>
+<title>Staff Software Engineer - Infrastructure Experiences at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791</link>
+<guid isPermaLink="false">47c0f8cfd92ee6e1</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>New York, New York, USA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Support Engineer at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&amp;gh_jid=8498950</link>
+<guid isPermaLink="false">d1a38ef14573f2ef</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>Denver, CO, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff Software Engineer, Transactional Databases at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8501360</link>
+<guid isPermaLink="false">06d7dafec03b0637</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Seattle, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Head of Specialist Solutions Architecture, Revenue Suite (Billing) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8467511</link>
+<guid isPermaLink="false">fdf2c97218373949</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>USA, onsite, executive, via greenhouse</description>
+</item>
+<item>
+<title>Specialist Solutions Architect, Payments (OCS) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8465988</link>
+<guid isPermaLink="false">84747ff3b1ad4c2a</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>USA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
 <title>Founding Data Scientist Lead, Forward Deployed Engineering at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c</link>
 <guid isPermaLink="false">92dddd46407f7546</guid>
@@ -155,326 +631,81 @@
 <description>San Francisco, hybrid, lead, USD 347,000-445,000, via ashby</description>
 </item>
 <item>
-<title>Async-first Python / Data Engineer &amp; Technical DACH Localization / AI QA Specialist (10+ yrs). at SEEKING WORK</title>
-<link>https://news.ycombinator.com/item?id=50828528</link>
-<guid isPermaLink="false">df1235c567ce674c</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Remote (CET / UTC+1), remote, unknown, via hackernews</description>
+<title>Member of Technical Staff (Detection &amp; Response Engineer) at Perplexity</title>
+<link>https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938</link>
+<guid isPermaLink="false">33c9da071ae08cf7</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Remote (United States), remote, staff, USD 220,000-405,000, via ashby</description>
 </item>
 <item>
-<title>Data Engineer at DataSF (City &amp; County of San Francisco</title>
-<link>https://news.ycombinator.com/item?id=50812696</link>
-<guid isPermaLink="false">e6813d9d91edda1a</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Hybrid (in San Francisco), hybrid, unknown, via hackernews</description>
+<title>Staff+ Security Engineer, Public Sector at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5515271008</link>
+<guid isPermaLink="false">3f12f13c5f2f1e09</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Washington, DC, onsite, staff, via greenhouse</description>
 </item>
 <item>
-<title>Data Engineer + Database Management Administrator at GovStar</title>
-<link>https://news.ycombinator.com/item?id=50760453</link>
-<guid isPermaLink="false">2d6345ff2f73d5f7</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>https://govstar.us, remote, unknown, via hackernews</description>
+<title>Senior Software Engineer, Backend (PBA - Core) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8040406003</link>
+<guid isPermaLink="false">23620cabbbb2158f</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Remote Canada, remote, senior, via greenhouse</description>
 </item>
 <item>
-<title>AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager at Taskade</title>
-<link>https://news.ycombinator.com/item?id=50746187</link>
-<guid isPermaLink="false">97d53070f52348a1</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager, remote, manager, via hackernews</description>
+<title>Senior Software Engineer, Backend (PBA - Core) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8040404003</link>
+<guid isPermaLink="false">10b7036b24079ebe</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Remote US, remote, senior, via greenhouse</description>
 </item>
 <item>
-<title>Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics at Artificial Analysis</title>
-<link>https://news.ycombinator.com/item?id=50740289</link>
-<guid isPermaLink="false">109e4fbb416278ac</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics, onsite, staff, via hackernews</description>
+<title>Solutions Architect - Financial Services (Insurance) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002</link>
+<guid isPermaLink="false">1c95bcbb58d469c0</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C., onsite, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Senior Software Engineer (Backend) &amp; Senior Machine Learning Engineer at WireScreen (Series A</title>
-<link>https://news.ycombinator.com/item?id=50716658</link>
-<guid isPermaLink="false">93c84281345b1a9e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>NYC - hybrid, hybrid, senior, via hackernews</description>
+<title>Staff Software Engineer at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&amp;gh_jid=8500641</link>
+<guid isPermaLink="false">57ea9b53dea82376</guid>
+<pubDate>Fri, 18 Dec 2026 20:03:27 +0000</pubDate>
+<description>Bellevue, WA, onsite, staff, via greenhouse</description>
 </item>
 <item>
-<title>Lead Forward Deployed Engineer at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754</link>
-<guid isPermaLink="false">0dc62b90142a1600</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>IN-Bangalore-MSO, hybrid, lead, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e</link>
-<guid isPermaLink="false">55023e0d9f2199f5</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>AU-Sydney, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Analytics Engineer at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a</link>
-<guid isPermaLink="false">35bdb87cd16120ef</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>US-CA-Dublin, onsite, unknown, USD 157,000-236,000, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer, Frontier Engineering at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6</link>
-<guid isPermaLink="false">49af9ae6840757df</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>IN-Bangalore-MSO, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Senior Manager, Data Engineering at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386</link>
-<guid isPermaLink="false">fc1ac34d40989dea</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>US-CA-Menlo Park, hybrid, manager, USD 250,000-359,300, via ashby</description>
-</item>
-<item>
-<title>Senior Forward Deployed Engineer, Frontier Engineering - Applied AI at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/3413667b-29e0-40d5-846e-d35f8503222d</link>
-<guid isPermaLink="false">587834efb07e8c8e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>AU-Sydney, onsite, senior, via ashby</description>
-</item>
-<item>
-<title>Staff Forward Deployed Engineer, Frontier Engineering - Applied AI at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7</link>
-<guid isPermaLink="false">d4da5f2c789dd08f</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>US-CA-Menlo Park, onsite, staff, USD 236,000-339,250, via ashby</description>
-</item>
-<item>
-<title>Staff Forward Deployed Engineer, Frontier Engineering - Applied AI at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/314b4b3a-6a24-4b78-a9bb-2f8d8ced45fb</link>
-<guid isPermaLink="false">39ae116fd8329707</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>AU-Sydney, onsite, staff, via ashby</description>
-</item>
-<item>
-<title>Senior Forward Deployed Engineer - AI/ML at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1</link>
-<guid isPermaLink="false">7aebe4e8ce9fff02</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>US-CA-Menlo Park, onsite, senior, USD 200,000-287,500, via ashby</description>
-</item>
-<item>
-<title>Senior Machine Learning Engineer - Fraud at Plaid</title>
-<link>https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777</link>
-<guid isPermaLink="false">1f803d862192b78e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City Office, hybrid, senior, USD 228,960-315,360, via ashby</description>
-</item>
-<item>
-<title>Staff Machine Learning Engineer - Fraud at Plaid</title>
-<link>https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b</link>
-<guid isPermaLink="false">f05af10831fae85a</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco HQ, hybrid, staff, USD 249,120-367,920, via ashby</description>
-</item>
-<item>
-<title>Staff Machine Learning Engineer (Research Scientist) - Fraud at Plaid</title>
-<link>https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32</link>
-<guid isPermaLink="false">77404560c0ae4d08</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City Office, hybrid, staff, USD 249,120-367,920, via ashby</description>
-</item>
-<item>
-<title>Data Engineer, Capacity Analysis &amp; Tooling at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a</link>
-<guid isPermaLink="false">b2b8b1d432360fa6</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, unknown, USD 266,000-385,000, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE), Physical Engineering - SF at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8</link>
-<guid isPermaLink="false">fa1496f2ae880b87</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City, hybrid, unknown, USD 302,000-335,000, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE), Life Sciences - London at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023</link>
-<guid isPermaLink="false">350edb2fb328f322</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE), Physical Engineering - NYC at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149</link>
-<guid isPermaLink="false">cba3a0946b4f3aae</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City, hybrid, unknown, USD 302,000-335,000, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer - Dublin at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488</link>
-<guid isPermaLink="false">10fcaeccb6a50406</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<title>Solutions Engineer, Ads Solutions at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016</link>
+<guid isPermaLink="false">fa0d8b9a65251a28</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
 <description>Dublin, Ireland, hybrid, unknown, via ashby</description>
 </item>
 <item>
-<title>Manager, Forward Deployed Engineering - UAE at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de</link>
-<guid isPermaLink="false">0c87131731a03f09</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Abu Dhabi, UAE, hybrid, manager, via ashby</description>
+<title>Technical Program Manager, AI Infrastructure &amp; Software Optimization at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f</link>
+<guid isPermaLink="false">6d1f6c30a849f7ba</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
+<description>San Francisco, hybrid, manager, USD 207,000-335,000, via ashby</description>
 </item>
 <item>
-<title>Forward Deployed Engineer (FDE), Life Sciences - NYC at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/a12c3c93-51df-437d-862f-4892367fea32</link>
-<guid isPermaLink="false">2937fae3a1ac1de3</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City, hybrid, unknown, USD 185,000-300,000, via ashby</description>
+<title>Applied AI Engineer, Plugins at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb</link>
+<guid isPermaLink="false">202d6543bed58a14</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
+<description>London, UK, onsite, unknown, via ashby</description>
 </item>
 <item>
-<title>Forward Deployed Engineer (FDE), Cyber - London at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4</link>
-<guid isPermaLink="false">494ce6c771f4130c</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, hybrid, unknown, via ashby</description>
+<title>Technical Program Manager, AI for Chip Design at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec</link>
+<guid isPermaLink="false">0fd09b56d432f94e</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
+<description>San Francisco, hybrid, manager, USD 207,000-335,000, via ashby</description>
 </item>
 <item>
-<title>Forward Deployed Engineer (FDE), Legal-SF at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18</link>
-<guid isPermaLink="false">6227a944dbf85c8a</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 185,000-300,000, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE), Cyber - Tokyo at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856</link>
-<guid isPermaLink="false">607bc24b6937c2c7</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Tokyo, Japan, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE) - AI Infra - SF at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce</link>
-<guid isPermaLink="false">0963af2517f23878</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, unknown, USD 185,000-300,000, via ashby</description>
-</item>
-<item>
-<title>Data Engineer, People Innovation Labs at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62</link>
-<guid isPermaLink="false">da3f0bb7a691e8ec</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, unknown, USD 266,000-385,000, via ashby</description>
-</item>
-<item>
-<title>Manager, Forward Deployed Engineering - Munich at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/5d5b2256-ee0f-4ba6-a983-d62d0d70515d</link>
-<guid isPermaLink="false">186d00c6c93371ba</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Munich, Germany, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Manager, Forward Deployed Engineering - London at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560</link>
-<guid isPermaLink="false">492229013ea78dad</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Forward Deployed Engineer (FDE), Life Sciences - SF at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7</link>
-<guid isPermaLink="false">eea37354f3d5aa5f</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 185,000-300,000, via ashby</description>
-</item>
-<item>
-<title>Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15</link>
-<guid isPermaLink="false">4c654c4ad16f2478</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Singapore, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8228477003</link>
-<guid isPermaLink="false">c9b448d7ade42a0d</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Remote Poland, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8228475003</link>
-<guid isPermaLink="false">101ebb868244a4f8</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Remote Spain, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Forward Deployed Engineer at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8987076002</link>
-<guid isPermaLink="false">4e787f75e3705567</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Stockholm, Sweden, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Forward Deployed Engineer- Montreal, CA at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002</link>
-<guid isPermaLink="false">b1d271bee1815add</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Montréal, Canada, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Forward Deployed Engineer- Toronto, CA at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002</link>
-<guid isPermaLink="false">047187471b704f7c</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Toronto, Canada, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Forward Deployed Engineer (Industries) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002</link>
-<guid isPermaLink="false">f79c0cb8e5f5e94e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>United States, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect - Data Engineering (Digital Native Business) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002</link>
-<guid isPermaLink="false">78c68a1e27e111f5</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002</link>
-<guid isPermaLink="false">64bf49f3861962bf</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Dubai, United Arab Emirates, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect - Data Engineering &amp; Warehousing at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002</link>
-<guid isPermaLink="false">537739098ec712e4</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Manager 2, Forward Deployed Engineering - Implementation Services at Datadog</title>
-<link>https://careers.datadoghq.com/detail/8380309/?gh_jid=8380309</link>
-<guid isPermaLink="false">aafd07777462f235</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, New York, USA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Senior Forward Deployed Engineer at Datadog</title>
-<link>https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224</link>
-<guid isPermaLink="false">1a92df2393cd5889</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Machine Learning Engineer at Robinhood</title>
-<link>https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&amp;gh_jid=8469457</link>
-<guid isPermaLink="false">9aaf94c67ce95bba</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Menlo Park, CA, onsite, senior, via greenhouse</description>
+<title>Windows Support Engineer at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/8987317002?gh_jid=8987317002</link>
+<guid isPermaLink="false">e8bfa5b4ffddb803</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
+<description>New York, NY, onsite, unknown, USD 150,000-225,000, via greenhouse</description>
 </item>
 </channel>
 </rss>
