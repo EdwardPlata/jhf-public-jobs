@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: research engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching research engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/research-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Staff+ Research Engineer, RL Data at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5509744008</link>
+<guid isPermaLink="false">c541991913da067f</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA, onsite, staff, via greenhouse</description>
+</item>
+</channel>
+</rss>
