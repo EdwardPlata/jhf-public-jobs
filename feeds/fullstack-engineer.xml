@@ -6,5 +6,13 @@
 <description>Newly seen roles matching fullstack engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/fullstack-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<item>
+<title>Senior Fullstack Engineer at Grafana Labs</title>
+<link>https://news.ycombinator.com/item?id=50726835</link>
+<guid isPermaLink="false">1426088d6253e7b6</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote (US/Canada), remote, senior, via hackernews</description>
+</item>
 </channel>
 </rss>
