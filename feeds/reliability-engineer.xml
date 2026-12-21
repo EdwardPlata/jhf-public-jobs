@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: reliability engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching reliability engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/reliability-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Integration Reliability Engineer, Payment Intelligence at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8429801</link>
+<guid isPermaLink="false">0757527a4f194ee7</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Reliability Engineer, Payments at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8406660</link>
+<guid isPermaLink="false">42cbe530966b511a</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Integration Reliability Engineer, Technical Operations at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8360332</link>
+<guid isPermaLink="false">73e5a0a956b8ddb4</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Product Integration Reliability Engineer, Money Management at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8358071</link>
+<guid isPermaLink="false">e48e000c453146e6</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Reliability Engineer, DGX Cloud at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991</link>
+<guid isPermaLink="false">cc9843e85b73f74c</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer at Plaid</title>
+<link>https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9</link>
+<guid isPermaLink="false">6de9e07ec1991b4e</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco HQ, hybrid, senior, USD 190,800-238,800, via ashby</description>
+</item>
+<item>
+<title>Member of Technical Staff (Site Reliability Engineer, Search Crawler) at Perplexity</title>
+<link>https://jobs.ashbyhq.com/Perplexity/190962f1-a955-4690-8025-6943dcbf063c</link>
+<guid isPermaLink="false">d78476560bcd5a89</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>London, onsite, staff, via ashby</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer (SRE &amp; Platform Reliability) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8218346003</link>
+<guid isPermaLink="false">97c5c3a5a9c0a5db</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Poland, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer (SRE &amp; Platform Reliability) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8218344003</link>
+<guid isPermaLink="false">1057515852f9b0e5</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Spain, remote, senior, via greenhouse</description>
+</item>
+</channel>
+</rss>
