@@ -6,5 +6,20 @@
 <description>Newly seen roles matching devops engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/devops-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<item>
+<title>DevOps Engineer at Braid Technologies</title>
+<link>https://news.ycombinator.com/item?id=50766939</link>
+<guid isPermaLink="false">814cf786dd305f06</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (US only), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Platform Engineer / SRE / DevOps Engineer at LINKIT</title>
+<link>https://news.ycombinator.com/item?id=50742494</link>
+<guid isPermaLink="false">72b1dfb43fd7967b</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Utrecht, Hybrid (NL), hybrid, unknown, via hackernews</description>
+</item>
 </channel>
 </rss>
