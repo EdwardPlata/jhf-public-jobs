@@ -6,5 +6,76 @@
 <description>Newly seen roles matching sre, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sre.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<item>
+<title>Multiple Roles (SRE / Senior Engineer / Principal Engineer) at TransCore</title>
+<link>https://news.ycombinator.com/item?id=50813488</link>
+<guid isPermaLink="false">a29e0a64fd246edf</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Hybrid (Greater Atlanta Metro Area), hybrid, principal, via hackernews</description>
+</item>
+<item>
+<title>Sr. and Mid SRE at N26 SE</title>
+<link>https://news.ycombinator.com/item?id=50806211</link>
+<guid isPermaLink="false">4fc9500fa679db41</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Berlin, Barcelona, onsite, senior, via hackernews</description>
+</item>
+<item>
+<title>Platform Engineer / SRE / DevOps Engineer at LINKIT</title>
+<link>https://news.ycombinator.com/item?id=50742494</link>
+<guid isPermaLink="false">72b1dfb43fd7967b</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Utrecht, Hybrid (NL), hybrid, unknown, via hackernews</description>
+</item>
+<item>
+<title>Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) at Radar Labs</title>
+<link>https://news.ycombinator.com/item?id=50721824</link>
+<guid isPermaLink="false">b42d4c581c70e7ca</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at PostHog</title>
+<link>https://news.ycombinator.com/item?id=50720459</link>
+<guid isPermaLink="false">4018cc2c4a392905</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer, remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Junior Network Administrator, SRE/SWE, Growth Generalist, Sysadmins, Technical Support at Synteq</title>
+<link>https://news.ycombinator.com/item?id=50717722</link>
+<guid isPermaLink="false">7bf197d1f59f3ded</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Junior Network Administrator, SRE/SWE, Growth Generalist, Sysadmins, Technical Support, remote, entry, via hackernews</description>
+</item>
+<item>
+<title>Senior SRE at Prowork</title>
+<link>https://news.ycombinator.com/item?id=50716855</link>
+<guid isPermaLink="false">b5ec444e280b053c</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>NYC/SF ONSITE, onsite, senior, via hackernews</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer (SRE &amp; Platform Reliability) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8218346003</link>
+<guid isPermaLink="false">97c5c3a5a9c0a5db</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Poland, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer (SRE &amp; Platform Reliability) at Affirm</title>
+<link>https://job-boards.greenhouse.io/affirm/jobs/8218344003</link>
+<guid isPermaLink="false">1057515852f9b0e5</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Remote Spain, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Staff Software Engineer - SRE at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830</link>
+<guid isPermaLink="false">859e1dbac6fddf16</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Paris, France, onsite, staff, via greenhouse</description>
+</item>
 </channel>
 </rss>
