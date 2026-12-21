@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:47:49+00:00",
+ "generated_at": "2026-12-21T21:20:50+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -74,9 +74,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 891,
+  "jobs": 892,
   "companies": 146,
-  "posted_last_7_days": 196
+  "posted_last_7_days": 197
  },
  "by_keyword": [
   {
@@ -101,7 +101,7 @@
   },
   {
    "keyword": "ai architect",
-   "jobs": 37
+   "jobs": 38
   },
   {
    "keyword": "sales engineer",
@@ -365,6 +365,23 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Applied AI Architect, Healthcare & Life Sciences",
+   "company": "Anthropic",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21T21:19:44.921170+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008"
+  },
   {
    "title": "Manager of Applied AI Architecture, FSI",
    "company": "Anthropic",
