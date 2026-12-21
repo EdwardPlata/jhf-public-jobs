@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: ai engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching ai engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/ai-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Manager, Applied AI Engineer Specialists at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5390774008</link>
+<guid isPermaLink="false">d156b26bfc23c5e4</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>London, UK, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>AI Engineer – Forward Deployed Engineering (AI FDE) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002</link>
+<guid isPermaLink="false">974eb51b3b28471a</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>United States, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>AI Engineer at Figma</title>
+<link>https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004</link>
+<guid isPermaLink="false">63915abe8496ab9c</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>San Francisco, CA • New York, NY • United States, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Applied AI Engineer, Plugins at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb</link>
+<guid isPermaLink="false">202d6543bed58a14</guid>
+<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
+<description>London, UK, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Principal Applied AI Engineer, ChatSRE at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1</link>
+<guid isPermaLink="false">7642530dc3704219</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Mountain View, hybrid, principal, USD 385,000-425,000, via ashby</description>
+</item>
+</channel>
+</rss>
