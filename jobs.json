@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-21T20:34:58+00:00",
+ "generated_at": "2026-12-21T20:47:49+00:00",
  "keywords": [
+  "ai architect",
   "ai engineer",
   "analytics engineer",
   "android engineer",
@@ -14,6 +15,7 @@
   "data infrastructure engineer",
   "data scientist",
   "database engineer",
+  "design engineer",
   "developer advocate",
   "developer relations",
   "devops engineer",
@@ -26,41 +28,55 @@
   "frontend engineer",
   "full stack engineer",
   "fullstack engineer",
+  "gtm engineer",
   "hardware engineer",
   "implementation engineer",
+  "incident response engineer",
   "infrastructure engineer",
+  "integration engineer",
   "ios engineer",
   "machine learning engineer",
+  "manufacturing engineer",
+  "mechanical engineer",
   "member of technical staff",
   "ml engineer",
   "mobile engineer",
   "network engineer",
+  "operations engineer",
   "platform engineer",
+  "product engineer",
   "production engineer",
   "qa engineer",
+  "quality engineer",
+  "reliability engineer",
   "research engineer",
   "research scientist",
   "robotics engineer",
   "sales engineer",
   "security architect",
+  "security assurance engineer",
   "security engineer",
   "site reliability engineer",
   "software developer",
   "software engineer",
+  "solution engineer",
   "solutions architect",
   "solutions engineer",
   "sre",
   "support engineer",
+  "system engineer",
+  "systems architect",
   "systems engineer",
   "technical account manager",
+  "technical architect",
   "technical product manager",
   "technical program manager",
   "test engineer"
  ],
  "counts": {
-  "jobs": 767,
-  "companies": 138,
-  "posted_last_7_days": 175
+  "jobs": 891,
+  "companies": 146,
+  "posted_last_7_days": 196
  },
  "by_keyword": [
   {
@@ -78,6 +94,14 @@
   {
    "keyword": "forward deployed engineer",
    "jobs": 43
+  },
+  {
+   "keyword": "solution engineer",
+   "jobs": 40
+  },
+  {
+   "keyword": "ai architect",
+   "jobs": 37
   },
   {
    "keyword": "sales engineer",
@@ -110,6 +134,10 @@
   {
    "keyword": "technical account manager",
    "jobs": 19
+  },
+  {
+   "keyword": "design engineer",
+   "jobs": 16
   },
   {
    "keyword": "research scientist",
@@ -148,6 +176,10 @@
    "jobs": 9
   },
   {
+   "keyword": "reliability engineer",
+   "jobs": 9
+  },
+  {
    "keyword": "systems engineer",
    "jobs": 9
   },
@@ -160,7 +192,15 @@
    "jobs": 7
   },
   {
+   "keyword": "operations engineer",
+   "jobs": 7
+  },
+  {
    "keyword": "platform engineer",
+   "jobs": 7
+  },
+  {
+   "keyword": "product engineer",
    "jobs": 7
   },
   {
@@ -180,7 +220,15 @@
    "jobs": 5
   },
   {
+   "keyword": "quality engineer",
+   "jobs": 5
+  },
+  {
    "keyword": "customer engineer",
+   "jobs": 4
+  },
+  {
+   "keyword": "integration engineer",
    "jobs": 4
   },
   {
@@ -204,6 +252,10 @@
    "jobs": 3
   },
   {
+   "keyword": "mechanical engineer",
+   "jobs": 3
+  },
+  {
    "keyword": "developer relations",
    "jobs": 2
   },
@@ -221,6 +273,10 @@
   },
   {
    "keyword": "security architect",
+   "jobs": 2
+  },
+  {
+   "keyword": "systems architect",
    "jobs": 2
   },
   {
@@ -252,6 +308,10 @@
    "jobs": 1
   },
   {
+   "keyword": "gtm engineer",
+   "jobs": 1
+  },
+  {
    "keyword": "hardware engineer",
    "jobs": 1
   },
@@ -260,7 +320,15 @@
    "jobs": 1
   },
   {
+   "keyword": "incident response engineer",
+   "jobs": 1
+  },
+  {
    "keyword": "ios engineer",
+   "jobs": 1
+  },
+  {
+   "keyword": "manufacturing engineer",
    "jobs": 1
   },
   {
@@ -282,9 +350,38 @@
   {
    "keyword": "robotics engineer",
    "jobs": 1
+  },
+  {
+   "keyword": "security assurance engineer",
+   "jobs": 1
+  },
+  {
+   "keyword": "system engineer",
+   "jobs": 1
+  },
+  {
+   "keyword": "technical architect",
+   "jobs": 1
   }
  ],
  "jobs": [
+  {
+   "title": "Manager of Applied AI Architecture, FSI",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21T20:33:58.594002+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008"
+  },
   {
    "title": "Enterprise Sales Engineer - TOLA",
    "company": "Datadog",
@@ -335,6 +432,23 @@
    ],
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577"
+  },
+  {
+   "title": "Applied AI Architect, Public Sector (National Laboratories)",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21T19:28:54.960581+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008"
   },
   {
    "title": "Backend Engineer, Datalake",
@@ -437,6 +551,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002"
+  },
+  {
+   "title": "Senior Solution Engineer - GCC",
+   "company": "Snowflake",
+   "location": "IN-Bangalore-MSO",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21T04:04:08.155437+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1"
   },
   {
    "title": "Customer Engineering Manager",
@@ -542,6 +673,23 @@
    "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294"
   },
   {
+   "title": "Finance Systems Integration Engineer",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-20T00:03:50.623180+00:00",
+   "keywords": [
+    "integration engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
+  },
+  {
    "title": "Azure Cloud Engineer I",
    "company": "Rackspace",
    "location": "Asia",
@@ -625,6 +773,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5"
+  },
+  {
+   "title": "Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10",
+   "company": "Openai",
+   "location": "Singapore",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19T00:04:36.299656+00:00",
+   "keywords": [
+    "quality engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e"
   },
   {
    "title": "Sr. Forward Deployed Engineer",
@@ -916,6 +1081,23 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8465988"
   },
   {
+   "title": "Applied AI Architect, Cyber Partnerships",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18T20:03:27.125367+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008"
+  },
+  {
    "title": "Staff Software Engineer, Transactional Databases",
    "company": "Stripe",
    "location": "Seattle",
@@ -1052,6 +1234,23 @@
    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
   },
   {
+   "title": "Manager, Solution Engineering",
+   "company": "Snowflake",
+   "location": "GB-London",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18T16:03:34.750163+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/8378433e-9070-43f5-a48c-227bae59c3c1"
+  },
+  {
    "title": "Windows Support Engineer",
    "company": "Point72",
    "location": "New York, NY",
@@ -1086,6 +1285,23 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004"
   },
   {
+   "title": "Principal Solution Engineer, Public Sector",
+   "company": "Snowflake",
+   "location": "US-MA-Remote",
+   "workplace": "remote",
+   "seniority": "principal",
+   "salary_min": 189000,
+   "salary_max": 248062,
+   "currency": "USD",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18T16:03:34.750163+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3"
+  },
+  {
    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
    "company": "CrowdStrike",
    "location": "US Only",
@@ -1118,6 +1334,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016"
+  },
+  {
+   "title": "Analog Design Engineer, AI for Chip Design",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 485000,
+   "currency": "USD",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18T16:03:34.750163+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a"
   },
   {
    "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
@@ -1427,6 +1660,24 @@
    "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b"
   },
   {
+   "title": "Manufacturing & Quality Engineer, Manufacturing Engineer Processes",
+   "company": "Openai",
+   "location": "Singapore",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 221000,
+   "salary_max": 245000,
+   "currency": "SGD",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "manufacturing engineer",
+    "quality engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/923b8689-b5e6-4fb7-a08a-9c6f375c499d"
+  },
+  {
    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
    "company": "Openai",
    "location": "New York City",
@@ -1613,6 +1864,23 @@
    ],
    "source": "lever",
    "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b"
+  },
+  {
+   "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+   "company": "Anthropic",
+   "location": "Dublin, IE",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
   },
   {
    "title": "Sr. Manager, Field Engineering - CustomerLake",
@@ -1802,6 +2070,23 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987076002"
   },
   {
+   "title": "Manufacturing & Quality Engineer, PCBA",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 261000,
+   "salary_max": 365000,
+   "currency": "USD",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "quality engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840"
+  },
+  {
    "title": "Engineering Manager, Dashboard Agentic Experiences",
    "company": "Stripe",
    "location": "N/A",
@@ -1868,6 +2153,57 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008"
+  },
+  {
+   "title": "Data Center Operations Engineering Lead",
+   "company": "Jane Street",
+   "location": "Oklahoma",
+   "workplace": "onsite",
+   "seniority": "lead",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8972173002?gh_jid=8972173002"
+  },
+  {
+   "title": "Global Head of Design, Engineering, and Construction",
+   "company": "Anthropic",
+   "location": "Remote-Friendly (Travel Required), United States",
+   "workplace": "remote",
+   "seniority": "executive",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
+  },
+  {
+   "title": "Executive Operations, Engineering",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 120000,
+   "salary_max": 157500,
+   "currency": "USD",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/ba8e32e5-7771-4910-a30e-ded8fef91948"
   },
   {
    "title": "Staff Software Engineer Web, Crypto Transfers",
@@ -2382,6 +2718,23 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
   },
   {
+   "title": "Legal Operations Engineer",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008"
+  },
+  {
    "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
    "company": "Openai",
    "location": "San Francisco",
@@ -2466,6 +2819,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50911461"
+  },
+  {
+   "title": "Manager, Cyber - Applied AI Architect EMEA",
+   "company": "Openai",
+   "location": "London, UK",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080"
   },
   {
    "title": "Senior Engineering Manager - Fraud",
@@ -2605,6 +2975,23 @@
    "url": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f"
   },
   {
+   "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
+   "company": "Openai",
+   "location": "London, UK",
+   "workplace": "hybrid",
+   "seniority": "lead",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/a4453a40-6853-4361-a7c0-99accafae797"
+  },
+  {
    "title": "Enterprise Sales Engineer",
    "company": "Datadog",
    "location": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote",
@@ -2655,6 +3042,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8467496"
+  },
+  {
+   "title": "Principal Technical Architect, Frontier Engineering",
+   "company": "Snowflake",
+   "location": "SE-Stockholm-MSO",
+   "workplace": "hybrid",
+   "seniority": "principal",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "technical architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/778dd5ad-6d76-42b8-b251-b55787c0d7f4"
   },
   {
    "title": "Software Engineer & Data Analyst",
@@ -2794,6 +3198,23 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992"
   },
   {
+   "title": "Senior Reliability Engineer, DGX Cloud",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991"
+  },
+  {
    "title": "Senior Forward Deployed Engineer, Post-Training",
    "company": "NVIDIA",
    "location": "UK Only",
@@ -2826,6 +3247,23 @@
    ],
    "source": "remoteok",
    "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989"
+  },
+  {
+   "title": "Manager, Applied AI Architects",
+   "company": "Openai",
+   "location": "Seoul, South Korea",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25"
   },
   {
    "title": "Staff+ Software Engineer, Developer Experience",
@@ -2996,6 +3434,23 @@
    ],
    "source": "lever",
    "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c"
+  },
+  {
+   "title": "Activation Solution Engineer",
+   "company": "Snowflake",
+   "location": "TH-Thailand-Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016"
   },
   {
    "title": "Senior Android Engineer, Government Products",
@@ -3458,6 +3913,23 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942"
   },
   {
+   "title": "Support Systems Architect",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 216000,
+   "salary_max": 240000,
+   "currency": "USD",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "systems architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b"
+  },
+  {
    "title": "Solutions Architect UAE",
    "company": "Databricks",
    "location": "Dubai, United Arab Emirates",
@@ -3543,6 +4015,23 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008"
   },
   {
+   "title": "Applied AI Architect, Cyber Healthcare",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 217000,
+   "salary_max": 241500,
+   "currency": "USD",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa"
+  },
+  {
    "title": "Senior Infrastructure Engineer",
    "company": "Revieve",
    "location": "REMOTE",
@@ -3558,6 +4047,40 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50889573"
+  },
+  {
+   "title": "Applied AI Architect, Large Enterprise",
+   "company": "Openai",
+   "location": "Amsterdam, Netherlands",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35"
+  },
+  {
+   "title": "Applied AI Architect, Large Enterprise",
+   "company": "Openai",
+   "location": "Stockholm, Sweden",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c"
   },
   {
    "title": "Macro Data Analyst Internship",
@@ -3594,6 +4117,57 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
   },
   {
+   "title": "Applied AI Architect",
+   "company": "Anthropic",
+   "location": "Tokyo, Japan",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+  },
+  {
+   "title": "Applied AI Architect, Cyber | Korea",
+   "company": "Openai",
+   "location": "Seoul, South Korea",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2"
+  },
+  {
+   "title": "Manager, Cyber - Applied AI Architect",
+   "company": "Openai",
+   "location": "Singapore",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
+  },
+  {
    "title": "Director, Field Engineering – CustomerLake (AMER)",
    "company": "Databricks",
    "location": "United States",
@@ -3609,6 +4183,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+  },
+  {
+   "title": "Senior Solution Engineer, Manufacturing and Hi -tech",
+   "company": "Snowflake",
+   "location": "KR-Seoul",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/b3d23599-8cd2-48b4-8607-ada1648010fb"
   },
   {
    "title": "Member of Technical Staff (Application Security Engineer)",
@@ -3886,6 +4477,23 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0"
   },
   {
+   "title": "Data Center Mechanical Engineer",
+   "company": "Anthropic",
+   "location": "Remote-Friendly (Travel Required), United States",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "mechanical engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008"
+  },
+  {
    "title": "Data Center Electrical Engineer",
    "company": "Anthropic",
    "location": "Remote-Friendly (Travel Required), United States",
@@ -4003,6 +4611,57 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8465131"
+  },
+  {
+   "title": "Applied AI Architect, Cybersecurity",
+   "company": "Anthropic",
+   "location": "Bangalore, India",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008"
+  },
+  {
+   "title": "Applied AI Architect,Cybersecurity",
+   "company": "Anthropic",
+   "location": "Sydney, Australia",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008"
+  },
+  {
+   "title": "Applied AI Architect,Cybersecurity",
+   "company": "Anthropic",
+   "location": "Singapore",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008"
   },
   {
    "title": "Delivery Solutions Architect",
@@ -4392,6 +5051,7 @@
    "posted": "2026-12-10",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "reliability engineer",
     "site reliability engineer"
    ],
    "source": "ashby",
@@ -4518,6 +5178,40 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008"
   },
   {
+   "title": "Applied AI Architect, Cyber",
+   "company": "Anthropic",
+   "location": "Seoul, South Korea",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+  },
+  {
+   "title": "Applied AI Architect, Cyber",
+   "company": "Anthropic",
+   "location": "Tokyo, Japan",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+  },
+  {
    "title": "Software Engineer, International",
    "company": "Ramp",
    "location": "New York, NY (HQ)",
@@ -4568,6 +5262,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9"
+  },
+  {
+   "title": "RTL Design Engineer – Interconnect & Network Datapath",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 485000,
+   "currency": "USD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599"
   },
   {
    "title": "Engineering Manager, Model Experimentation Platform",
@@ -4654,6 +5365,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50827860"
+  },
+  {
+   "title": "Chip Physical Design Engineer",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008"
   },
   {
    "title": "Network Engineer",
@@ -4776,6 +5504,23 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412"
   },
   {
+   "title": "Quality Engineer",
+   "company": "Robinhood",
+   "location": "New York, NY",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "quality engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234"
+  },
+  {
    "title": "Senior Machine Learning Engineer",
    "company": "Robinhood",
    "location": "Menlo Park, CA",
@@ -4844,6 +5589,23 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958318002"
   },
   {
+   "title": "Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-NC-Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 138000,
+   "salary_max": 181125,
+   "currency": "USD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/fe77a5fd-b18a-4da5-b725-94555fd9d44f"
+  },
+  {
    "title": "Senior Application Security Engineer & Senior Design Engineer",
    "company": "Turquoise",
    "location": "Remote (US only)",
@@ -4855,6 +5617,7 @@
    "posted": "2026-12-09",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "design engineer",
     "security engineer"
    ],
    "source": "hackernews",
@@ -4910,6 +5673,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8405750"
+  },
+  {
+   "title": "Senior Solution Engineer – Public Sector",
+   "company": "Snowflake",
+   "location": "SG-Singapore",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/daca5e0a-7f36-44f5-98d6-73a7e54e2cb2"
   },
   {
    "title": "Senior Software Engineer, Backend (Identity International)",
@@ -5065,6 +5845,23 @@
    "url": "https://jobs.ashbyhq.com/snowflake/826a07d2-ed38-4861-9442-8e687d9ba061"
   },
   {
+   "title": "Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 183040,
+   "salary_max": 219000,
+   "currency": "USD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/4869759f-e75d-408b-b747-a81fd48bd898"
+  },
+  {
    "title": "Staff Software Engineer — AI, Developer Experience",
    "company": "Snowflake",
    "location": "US-WA-Bellevue",
@@ -5132,6 +5929,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008"
+  },
+  {
+   "title": "Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-CO-Denver",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 138000,
+   "salary_max": 181125,
+   "currency": "USD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/a054ee9e-3137-45c9-b57a-0ab7caed6f05"
   },
   {
    "title": "Senior Software Engineer/Tech Lead",
@@ -5202,6 +6016,23 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8465328"
   },
   {
+   "title": "Senior Solution Engineer, Public Sector",
+   "company": "Snowflake",
+   "location": "US-DC-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
+   "currency": "USD",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/5007110a-cc07-475f-ad81-8c1e5f4fee94"
+  },
+  {
    "title": "Staff+ Software Engineer, Safeguards Model Releases",
    "company": "Anthropic",
    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
@@ -5217,6 +6048,40 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008"
+  },
+  {
+   "title": "Applied AI Architect, Perplexity Computer (London)",
+   "company": "Perplexity",
+   "location": "London",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81"
+  },
+  {
+   "title": "Design Engineer, Design AI",
+   "company": "Stripe",
+   "location": "US / Canada",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8464634"
   },
   {
    "title": "Multiple Roles (SRE / Senior Engineer / Principal Engineer)",
@@ -5320,6 +6185,40 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002"
+  },
+  {
+   "title": "Mechanical Engineer",
+   "company": "Anthropic",
+   "location": "Austin, TX",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "mechanical engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008"
+  },
+  {
+   "title": "Senior Solution Engineer, SLED",
+   "company": "Snowflake",
+   "location": "US-NC-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
+   "currency": "USD",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/e0ffd65a-3914-47a3-b65b-1e0dcf57e304"
   },
   {
    "title": "Software Engineer, Differentiated Onboarding",
@@ -5511,6 +6410,23 @@
    "url": "https://news.ycombinator.com/item?id=50806211"
   },
   {
+   "title": "Solution Engineer, DNB and Commercial",
+   "company": "Snowflake",
+   "location": "KR-Seoul",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/0be92cda-a07a-4df5-a8a3-5ca11c3f791d"
+  },
+  {
    "title": "Senior Forward Deployed Engineer - AI/ML",
    "company": "Snowflake",
    "location": "US-CA-Menlo Park",
@@ -5526,6 +6442,40 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1"
+  },
+  {
+   "title": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office",
+   "company": null,
+   "location": null,
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "integration engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50802916"
+  },
+  {
+   "title": "Vice President, Solution Engineering - Commercial",
+   "company": "Snowflake",
+   "location": "US-CO-Denver",
+   "workplace": "onsite",
+   "seniority": "executive",
+   "salary_min": 264000,
+   "salary_max": 346500,
+   "currency": "USD",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/89e5714f-4b1d-406e-9559-a06378f2aa32"
   },
   {
    "title": "Engineering Manager, Commerce Platform",
@@ -5728,11 +6678,29 @@
    "posted": "2026-12-07",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "design engineer",
     "sales engineer",
     "solutions architect"
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50799046"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-TN-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
+   "currency": "USD",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/26774219-9310-4b03-92c2-73d426c3588d"
   },
   {
    "title": "Staff Technical Program Manager - AI/ML",
@@ -5803,6 +6771,57 @@
    "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83"
   },
   {
+   "title": "Product Engineer, Finetuning",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
+  },
+  {
+   "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
+   "company": "Anthropic",
+   "location": "London, UK",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008"
+  },
+  {
+   "title": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
+   "company": "AI Sound Lab (4M music producers",
+   "location": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
+   "workplace": "remote",
+   "seniority": "lead",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": "USD",
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50785111"
+  },
+  {
    "title": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
    "company": "Akademeia Technologies",
    "location": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
@@ -5852,6 +6871,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50769237"
+  },
+  {
+   "title": "Staff Mechanical Design Engineer",
+   "company": "LettrLabs",
+   "location": "Marina del Rey, CA",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50769124"
   },
   {
    "title": "Offensive Hardware Security Engineer, Platform Security",
@@ -5920,6 +6956,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b"
+  },
+  {
+   "title": "Frontend Chip Design Engineer",
+   "company": "Anthropic",
+   "location": "San Francisco, CA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008"
   },
   {
    "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
@@ -6057,6 +7110,23 @@
    ],
    "source": "greenhouse",
    "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242"
+  },
+  {
+   "title": "VP, Global Partner Solution Engineering",
+   "company": "Snowflake",
+   "location": "GB-London",
+   "workplace": "onsite",
+   "seniority": "executive",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/4f3d0a5c-54b9-408a-8252-fc7fddcf7b8a"
   },
   {
    "title": "Security Software Engineer, Claude Code",
@@ -6230,6 +7300,23 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201467003"
   },
   {
+   "title": "Director, Solution Engineering (Majors)",
+   "company": "Snowflake",
+   "location": "DE-Berlin-Trion Building",
+   "workplace": "onsite",
+   "seniority": "director",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/410d8092-640b-47f5-aa0c-e8cebdd093ad"
+  },
+  {
    "title": "Data Engineer + Database Management Administrator",
    "company": "GovStar",
    "location": "https://govstar.us",
@@ -6258,6 +7345,7 @@
    "posted": "2026-12-04",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "reliability engineer",
     "site reliability engineer",
     "sre"
    ],
@@ -6276,6 +7364,7 @@
    "posted": "2026-12-04",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "reliability engineer",
     "site reliability engineer",
     "sre"
    ],
@@ -6311,10 +7400,28 @@
    "posted": "2026-12-04",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
+    "product engineer",
     "software engineer"
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50759507"
+  },
+  {
+   "title": "Founding Product Engineer",
+   "company": "Axion Lab",
+   "location": "REMOTE (Europe)",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50757835"
   },
   {
    "title": "Senior Solutions Engineer",
@@ -6434,6 +7541,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/1c3a8667-bf11-4091-b8e5-2ffcf1d19734"
+  },
+  {
+   "title": "Hardware Design Engineer, AI for Chip Design",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 423000,
+   "currency": "USD",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443"
   },
   {
    "title": "Senior Cloud Support Engineer",
@@ -6583,7 +7707,8 @@
    "posted": "2026-12-03",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
-    "engineering manager"
+    "engineering manager",
+    "solution engineer"
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/4049ccdb-4052-4cb2-ac6d-5089f9f8d82e"
@@ -6709,6 +7834,23 @@
    "url": "https://news.ycombinator.com/item?id=50746669"
   },
   {
+   "title": "Manager, Solution Engineering (Acquisition)",
+   "company": "Snowflake",
+   "location": "DE-Germany-Remote",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/352e97c8-ae93-4651-b5d0-6c80c2efd76f"
+  },
+  {
    "title": "AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager",
    "company": "Taskade",
    "location": "AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community / Social Media, Copywriter, Content Manager",
@@ -6796,6 +7938,40 @@
    "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6"
   },
   {
+   "title": "Senior Solution Engineer - Expansion",
+   "company": "Snowflake",
+   "location": "DE-Germany-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/ba7976e5-7317-46c3-9622-eb4b26d836d0"
+  },
+  {
+   "title": "Senior Solution Engineer - Majors",
+   "company": "Snowflake",
+   "location": "DE-Germany-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/f5253681-a0c5-4551-8b28-bbf8deae8baa"
+  },
+  {
    "title": "[Systems / Security Engineer]",
    "company": "Evenstamp",
    "location": "REMOTE",
@@ -6811,6 +7987,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50743521"
+  },
+  {
+   "title": "System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune",
+   "company": "Point72",
+   "location": "India",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "system engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002"
   },
   {
    "title": "Software Developer (Python / JavaScript)",
@@ -7262,6 +8455,23 @@
    "url": "https://news.ycombinator.com/item?id=50735983"
   },
   {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "BR-Brazil-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/149bb5c8-3281-4a6e-9924-2218038c9070"
+  },
+  {
    "title": "Network Engineer",
    "company": "Stripe",
    "location": "San Francisco",
@@ -7277,6 +8487,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8407673"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "AR-Argentina-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/e5e35ae2-ecbb-4e6d-bc62-2731381abaaf"
   },
   {
    "title": "Founding Software Engineer, Research Engineer",
@@ -7479,7 +8706,8 @@
    "posted": "2026-12-02",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
-    "engineering manager"
+    "engineering manager",
+    "solution engineer"
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/f06268bb-40d8-4e57-82c5-31ec5844bf92"
@@ -7536,6 +8764,23 @@
    "url": "https://news.ycombinator.com/item?id=50727185"
   },
   {
+   "title": "Manager, Applied AI Architects (India)",
+   "company": "Openai",
+   "location": "Delhi, India",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee"
+  },
+  {
    "title": "Software Developer",
    "company": "Odoo",
    "location": "Hybrid (Belgium, 3 days/week)",
@@ -7581,7 +8826,8 @@
    "posted": "2026-12-02",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
-    "engineering manager"
+    "engineering manager",
+    "solution engineer"
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/cdab7f79-0a7b-4183-bffc-a0ac0ad59c90"
@@ -7598,7 +8844,8 @@
    "posted": "2026-12-02",
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
-    "engineering manager"
+    "engineering manager",
+    "solution engineer"
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/6598343f-0096-4ea7-b635-5b06a1c3c37c"
@@ -7774,6 +9021,40 @@
    "url": "https://news.ycombinator.com/item?id=50723126"
   },
   {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-MA-Boston",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
+   "currency": "USD",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82"
+  },
+  {
+   "title": "Senior AI Product Engineer",
+   "company": "Sluicebox",
+   "location": "REMOTE (US)",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50722965"
+  },
+  {
    "title": "Staff Developer Advocate, Gaming Advertising",
    "company": "Discord",
    "location": "San Francisco Bay Area",
@@ -7789,6 +9070,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8953922002"
+  },
+  {
+   "title": "RVP, Solution Engineering - Southwest",
+   "company": "Snowflake",
+   "location": "US-CA-Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 207000,
+   "salary_max": 271688,
+   "currency": "USD",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c"
   },
   {
    "title": "Technical Support Engineer",
@@ -7876,6 +9174,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/Sierra/684fe45e-e8ab-40bc-8faa-c291646a48bb"
+  },
+  {
+   "title": "Data Center Operations Engineer",
+   "company": "qSpark",
+   "location": "ONSITE",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50721524"
   },
   {
    "title": "Sr. Staff Product Security Engineer",
@@ -7982,6 +9297,23 @@
    "url": "https://news.ycombinator.com/item?id=50720459"
   },
   {
+   "title": "Senior Marketing Systems Architect",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": 158000,
+   "salary_max": 206800,
+   "currency": "USD",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "systems architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/bd570db9-73d3-4aa9-a238-307407677cc5"
+  },
+  {
    "title": "Full-Stack Engineering",
    "company": "Uncountable",
    "location": "NY, SF, London (UK) & Toronto (CA) (In-Person)",
@@ -7997,6 +9329,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50720042"
+  },
+  {
+   "title": "Applied AI Architect, Cyber",
+   "company": "Openai",
+   "location": "Dublin, Ireland",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae"
   },
   {
    "title": "Staff Software Engineer (MERN + LangChain)",
@@ -8031,6 +9380,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+  },
+  {
+   "title": "AI Product Engineer",
+   "company": "Distru",
+   "location": "REMOTE (Americas & Europe)",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50718897"
   },
   {
    "title": "Software Engineer (L4)",
@@ -8305,6 +9671,23 @@
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4758377005"
   },
   {
+   "title": "Product Engineer",
+   "company": "ClearWatt",
+   "location": "London, UK",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50717068"
+  },
+  {
    "title": "Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend",
    "company": "Bit Complete",
    "location": "Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend",
@@ -8320,6 +9703,23 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50717033"
+  },
+  {
+   "title": "Senior Forward Deployed AI Architect (Claude, AWS)",
+   "company": "Provectus",
+   "location": "Senior Forward Deployed AI Architect (Claude, AWS)",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "hackernews",
+   "url": "https://news.ycombinator.com/item?id=50717006"
   },
   {
    "title": "Software Engineer",
@@ -8459,6 +9859,23 @@
    "url": "https://news.ycombinator.com/item?id=50716658"
   },
   {
+   "title": "Integrations Operations Engineer",
+   "company": "Plaid",
+   "location": "San Francisco HQ",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 114000,
+   "salary_max": 146400,
+   "currency": "USD",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07"
+  },
+  {
    "title": "Agentic QA Engineer",
    "company": "We The Flywheel",
    "location": "REMOTE (worldwide)",
@@ -8474,6 +9891,40 @@
    ],
    "source": "hackernews",
    "url": "https://news.ycombinator.com/item?id=50716636"
+  },
+  {
+   "title": "Solution Engineer - Expansion",
+   "company": "Snowflake",
+   "location": "FR-Paris",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/f27b3309-ec2c-4d94-bdcf-f01b12062850"
+  },
+  {
+   "title": "Senior Solution Engineer (Expansion)",
+   "company": "Snowflake",
+   "location": "FR-Paris",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/c4821b56-2594-47d8-b271-4903edc9e34b"
   },
   {
    "title": "Senior Engagement Manager, Forward Deployed Engineering",
@@ -8542,6 +9993,74 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007"
+  },
+  {
+   "title": "Senior Manager, Solution Engineering, Korea",
+   "company": "Snowflake",
+   "location": "KR-Seoul",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/351a3f36-1d15-415d-8ccf-b006ed99f223"
+  },
+  {
+   "title": "Staff Design Engineer, Design Infrastructure",
+   "company": "Brex",
+   "location": "Seattle, Washington, United States",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": 240000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://www.brex.com/careers/8966312002?gh_jid=8966312002"
+  },
+  {
+   "title": "Staff Design Engineer, Design Infrastructure",
+   "company": "Brex",
+   "location": "New York, New York, United States",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": 240000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://www.brex.com/careers/8966308002?gh_jid=8966308002"
+  },
+  {
+   "title": "Staff Design Engineer, Design Infrastructure",
+   "company": "Brex",
+   "location": "San Francisco, California, United States",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": 240000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://www.brex.com/careers/8965883002?gh_jid=8965883002"
   },
   {
    "title": "IT Support Engineer",
@@ -8627,6 +10146,40 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479"
+  },
+  {
+   "title": "Integration Reliability Engineer, Payment Intelligence",
+   "company": "Stripe",
+   "location": "Toronto",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8429801"
+  },
+  {
+   "title": "Senior Manager, Solution Engineering - Public Sector",
+   "company": "Snowflake",
+   "location": "GB-London",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/5008c8de-ee9b-48d0-bede-b0ed77c67af3"
   },
   {
    "title": "Sales Engineer 3 (Customer Success)",
@@ -8783,6 +10336,23 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5"
   },
   {
+   "title": "Senior Staff Security Assurance Engineer - Public Sector",
+   "company": "Databricks",
+   "location": "Remote - Virginia; Remote - Washington D.C.; United States",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "security assurance engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
+  },
+  {
    "title": "GTM Data Analytics Engineer",
    "company": "Together AI",
    "location": "San Francisco",
@@ -8849,6 +10419,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002"
+  },
+  {
+   "title": "Senior Solution Engineer - Acquisition",
+   "company": "Snowflake",
+   "location": "DE-Germany-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/357d22a5-666d-476d-9f39-a5d5c120dbab"
   },
   {
    "title": "Enterprise Sales Engineer - Germany",
@@ -9055,6 +10642,40 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244"
   },
   {
+   "title": "Applied AI Architect, Large Enterprise",
+   "company": "Openai",
+   "location": "Paris, France",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "FR-Paris",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/d80cc932-e8f7-4a67-8d19-680688ceb387"
+  },
+  {
    "title": "Solutions Architect, Enterprise, UK",
    "company": "Stripe",
    "location": "N/A",
@@ -9106,6 +10727,23 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8396176"
   },
   {
+   "title": "Incident Response Engineer",
+   "company": "Snowflake",
+   "location": "PL-Warsaw-Lixa C",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "incident response engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/65d08da8-21bf-45af-8c04-9cdeb583eff1"
+  },
+  {
    "title": "Solutions Architect",
    "company": "Databricks",
    "location": "Remote - Denmark",
@@ -9138,6 +10776,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb"
+  },
+  {
+   "title": "Head of Applied AI Architects – Commercial Sales (Midmarket, SMB)",
+   "company": "Openai",
+   "location": "US - Remote",
+   "workplace": "remote",
+   "seniority": "executive",
+   "salary_min": 276500,
+   "salary_max": 367500,
+   "currency": "USD",
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/c58aecd7-b306-4c06-9648-8090d0a93217"
   },
   {
    "title": "Software Engineer, Space Foundations — Real-Time Systems",
@@ -9361,6 +11016,23 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800"
   },
   {
+   "title": "Applied AI Architect, Industries",
+   "company": "Anthropic",
+   "location": "Zürich, CH",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-24",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008"
+  },
+  {
    "title": "Software Engineer, Agent (Swedish speaking)",
    "company": "Sierra",
    "location": "Stockholm",
@@ -9446,6 +11118,23 @@
    "url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4"
   },
   {
+   "title": "Manager, Applied AI Architects (Singapore)",
+   "company": "Openai",
+   "location": "Singapore",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-24",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9"
+  },
+  {
    "title": "Engineering Manager (Agent Verticals)",
    "company": "Perplexity",
    "location": "San Francisco",
@@ -9461,6 +11150,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/Perplexity/a2c00e70-8d38-441a-8633-ff1dbfbc94ee"
+  },
+  {
+   "title": "Optical Mechanical Engineer",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 485000,
+   "currency": "USD",
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "mechanical engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/0cbc1196-37ee-4c41-b02b-12653309a8f7"
   },
   {
    "title": "Partner Solutions Architect",
@@ -9496,6 +11202,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae"
+  },
+  {
+   "title": "Applied AI Architect, Technology Partnerships",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491480008"
   },
   {
    "title": "Forward Deployed Engineer - Dublin",
@@ -9632,6 +11355,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8399913"
+  },
+  {
+   "title": "Commercial Solution Engineer - Expansion",
+   "company": "Snowflake",
+   "location": "NL-Amsterdam",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/86e9ce4d-7288-43ac-8d62-45ea073a72d1"
   },
   {
    "title": "Technical Account Manager I",
@@ -9981,6 +11721,23 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008"
   },
   {
+   "title": "Manager, Applied AI Architect",
+   "company": "Anthropic",
+   "location": "Seoul, South Korea",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-21",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008"
+  },
+  {
    "title": "Sr. Staff Forward Deployed Engineer",
    "company": "Databricks",
    "location": "Remote - Washington D.C.; Washington, D.C.",
@@ -9996,6 +11753,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002"
+  },
+  {
+   "title": "Mechanical Design Engineer, Battery Pack",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 423000,
+   "currency": "USD",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/ebe31cd6-0b6a-4214-b3c1-7dd7074753d6"
   },
   {
    "title": "Staff Data Scientist, Fraud",
@@ -10049,6 +11823,23 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002"
   },
   {
+   "title": "Integration Reliability Engineer, Payments",
+   "company": "Stripe",
+   "location": "Toronto",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406660"
+  },
+  {
    "title": "Engineering Manager, Robotics Embedded Systems",
    "company": "Openai",
    "location": "San Francisco",
@@ -10098,6 +11889,23 @@
    ],
    "source": "greenhouse",
    "url": "https://careers.datadoghq.com/detail/8403219/?gh_jid=8403219"
+  },
+  {
+   "title": "Integration Engineer (Client-Facing)",
+   "company": "Stripe",
+   "location": "Amsterdam",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "integration engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8405596"
   },
   {
    "title": "Data Scientist, Integrity",
@@ -10236,6 +12044,40 @@
    "url": "https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856"
   },
   {
+   "title": "Applied AI Architect, Beneficial Deployment",
+   "company": "Anthropic",
+   "location": "Sydney, Australia",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008"
+  },
+  {
+   "title": "Applied AI Architect, Beneficial Deployment",
+   "company": "Anthropic",
+   "location": "Bangalore, India",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
+  },
+  {
    "title": "Corporate Network Engineer",
    "company": "Anthropic",
    "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
@@ -10251,6 +12093,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008"
+  },
+  {
+   "title": "Manufacturing Quality Engineer, Data Center Modular Builds",
+   "company": "Openai",
+   "location": "US - Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 165000,
+   "salary_max": 290000,
+   "currency": "USD",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "quality engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/5a693757-8c54-43a2-abd7-44ab598d4c6e"
   },
   {
    "title": "Staff Software Engineer, Mobile Development Productivity",
@@ -10882,6 +12741,23 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003"
   },
   {
+   "title": "Applied AI Architect, Industries",
+   "company": "Anthropic",
+   "location": "Paris, France",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-18",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008"
+  },
+  {
    "title": "Software Engineer - Dynamic Tables",
    "company": "Snowflake",
    "location": "DE-Berlin-Trion Building",
@@ -10914,6 +12790,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8393544"
+  },
+  {
+   "title": "Activation Solution Engineer",
+   "company": "Snowflake",
+   "location": "JP-Tokyo",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-18",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/1813e422-505f-4da1-ae78-87142a6fe48c"
   },
   {
    "title": "Software Engineer, Data Platform",
@@ -11033,6 +12926,40 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2"
+  },
+  {
+   "title": "Technical Operations Engineer, Revenue",
+   "company": "Stripe",
+   "location": "US",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8379544"
+  },
+  {
+   "title": "Integration Engineer",
+   "company": "Stripe",
+   "location": "London",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "integration engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8337955"
   },
   {
    "title": "Senior Sales Engineer",
@@ -11410,6 +13337,23 @@
    "url": "https://jobs.ashbyhq.com/plaid/127d31ff-3a16-488b-ba01-6e87dbb96957"
   },
   {
+   "title": "Applied AI Architect, Beneficial Deployments (Non-Profits)",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484035008"
+  },
+  {
    "title": "Staff Software Engineer, Cortex AI Functions",
    "company": "Snowflake",
    "location": "US-WA-Bellevue",
@@ -11512,6 +13456,23 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8383460"
   },
   {
+   "title": "Applied AI Architect",
+   "company": "Openai",
+   "location": "US - Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 156600,
+   "salary_max": 276000,
+   "currency": "USD",
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6"
+  },
+  {
    "title": "Staff Software Engineer - Device Fingerprinting",
    "company": "Plaid",
    "location": "San Francisco HQ",
@@ -11581,6 +13542,23 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936408002"
   },
   {
+   "title": "Integration Reliability Engineer, Technical Operations",
+   "company": "Stripe",
+   "location": "Toronto",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8360332"
+  },
+  {
    "title": "Software Engineer, Backend - Government Products",
    "company": "Robinhood",
    "location": "Menlo Park, CA; New York, NY",
@@ -11613,6 +13591,23 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8386610"
+  },
+  {
+   "title": "Product Integration Reliability Engineer, Money Management",
+   "company": "Stripe",
+   "location": "Toronto",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8358071"
   },
   {
    "title": "Partner Applied AI Engineer, AWS",
@@ -12140,6 +14135,7 @@
    "first_seen": "2026-12-18T03:56:35.251413+00:00",
    "keywords": [
     "member of technical staff",
+    "reliability engineer",
     "site reliability engineer"
    ],
    "source": "ashby",
@@ -12178,6 +14174,40 @@
    ],
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669"
+  },
+  {
+   "title": "Growth GTM Engineer, Revenue Operations",
+   "company": "Perplexity",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 175000,
+   "salary_max": 235000,
+   "currency": "USD",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "gtm engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/Perplexity/e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda"
+  },
+  {
+   "title": "Design Engineer, Electrical & Mechanical Power Generation",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 257000,
+   "salary_max": 327000,
+   "currency": "USD",
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/5a4a52a0-2eee-4cde-8b9f-320ebff572a4"
   },
   {
    "title": "Engineering Manager - Notebook Dataplane",
@@ -12469,6 +14499,23 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8199419003"
   },
   {
+   "title": "Senior Scale Solution Engineer (Korean-speaking; English required)",
+   "company": "Databricks",
+   "location": "Tokyo, Japan",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8779026002"
+  },
+  {
    "title": "Technical Program Manager, Pacing",
    "company": "Anthropic",
    "location": "San Francisco, CA | New York City, NY",
@@ -12501,6 +14548,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5479122008"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "AU-Brisbane-MSO",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/598e3053-884a-44b7-88fb-1505838e4097"
   },
   {
    "title": "Firmware Engineer, Robotics",
@@ -12673,6 +14737,57 @@
    "url": "https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c"
   },
   {
+   "title": "Senior Solution Engineer - Expansion",
+   "company": "Snowflake",
+   "location": "BE-Belgium-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/e9d99bbb-52cf-46f2-94c4-7d59f0babe9f"
+  },
+  {
+   "title": "Senior Solution Engineer - Acquisition",
+   "company": "Snowflake",
+   "location": "BE-Belgium-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/db45108c-5665-487f-82f5-53f93126b6b2"
+  },
+  {
+   "title": "Manager, Applied AI Architects (Australia)",
+   "company": "Openai",
+   "location": "Sydney, Australia",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/f4552c9d-e15f-4f2c-bf03-fd2cc1e11068"
+  },
+  {
    "title": "Global Head of Partner Solutions Architecture",
    "company": "Stripe",
    "location": "US",
@@ -12722,6 +14837,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15"
+  },
+  {
+   "title": "Applied AI Architect, Cyber",
+   "company": "Openai",
+   "location": "Vancouver",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 236000,
+   "salary_max": 262500,
+   "currency": "CAD",
+   "posted": "2026-11-10",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/97e3df39-8a0b-493d-8cc4-c35e01491516"
   },
   {
    "title": "Frontend Engineer, Link",
@@ -13015,6 +15147,40 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929603002"
   },
   {
+   "title": "Team Lead, Activation Solution Engineer",
+   "company": "Snowflake",
+   "location": "JP-Tokyo",
+   "workplace": "onsite",
+   "seniority": "lead",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-10",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/7b43d330-5158-49be-bf09-aaa1d984238e"
+  },
+  {
+   "title": "RTL Design Engineer, Networking / NoC",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": 287000,
+   "salary_max": 485000,
+   "currency": "USD",
+   "posted": "2026-11-10",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/ead83ff6-7a58-43dd-b7da-b85e7ddd679c"
+  },
+  {
    "title": "Staff+ Software Engineer, Claude Design",
    "company": "Anthropic",
    "location": "San Francisco, CA | New York City, NY",
@@ -13064,6 +15230,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/57bbaedc-30c1-4f1d-b194-e32a6adf874c"
+  },
+  {
+   "title": "IT Operations Engineer, Application Support",
+   "company": "Point72",
+   "location": "London, UK",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/point72/jobs/8923861002?gh_jid=8923861002"
   },
   {
    "title": "Staff+ Software Engineer, Safeguards Evals",
@@ -13251,6 +15434,23 @@
    ],
    "source": "greenhouse",
    "url": "https://careers.datadoghq.com/detail/8364908/?gh_jid=8364908"
+  },
+  {
+   "title": "Applied AI Architect",
+   "company": "Anthropic",
+   "location": "Seoul, South Korea",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-19T03:00:54.254139+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008"
   },
   {
    "title": "Solutions Architect (Japan)",
