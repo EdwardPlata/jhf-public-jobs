@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: field engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching field engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/field-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<item>
+<title>Director, Field Engineering – CustomerLake (AMER) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002</link>
+<guid isPermaLink="false">8f44009ba7d43d70</guid>
+<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
+<description>United States, onsite, director, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Manager, Field Engineering - CustomerLake at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002</link>
+<guid isPermaLink="false">45dc45cf7baea187</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Berlin, Germany; Munich, Germany, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Manager, Field Engineering - CustomerLake at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002</link>
+<guid isPermaLink="false">0b48de07570569ed</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Amsterdam, Netherlands, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Manager, Field Engineering - CustomerLake at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002</link>
+<guid isPermaLink="false">ea924773446f750b</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Paris, France, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Manager, Field Engineering - CustomerLake at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002</link>
+<guid isPermaLink="false">9248e0d4bea2de77</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>London, United Kingdom, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Field Engineering - Retail at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8976821002</link>
+<guid isPermaLink="false">6e2a266b2973a408</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Central - United States; West Coast - United States, onsite, manager, via greenhouse</description>
+</item>
+</channel>
+</rss>
