@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:04:57+00:00",
+ "generated_at": "2026-12-21T00:05:18+00:00",
  "keywords": [
   "analytics engineer",
   "data engineer",
@@ -7,14 +7,14 @@
   "machine learning engineer"
  ],
  "counts": {
-  "jobs": 73,
+  "jobs": 66,
   "companies": 17,
   "posted_last_7_days": 25
  },
  "by_keyword": [
   {
    "keyword": "forward deployed engineer",
-   "jobs": 50
+   "jobs": 44
   },
   {
    "keyword": "data engineer",
@@ -22,7 +22,7 @@
   },
   {
    "keyword": "machine learning engineer",
-   "jobs": 9
+   "jobs": 8
   },
   {
    "keyword": "analytics engineer",
@@ -1151,125 +1151,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/a12c3c93-51df-437d-862f-4892367fea32"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE), Cyber - SF",
-   "company": "Openai",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 185000,
-   "salary_max": 300000,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/a84e6109-142f-45ae-80e1-05811732cca1"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE), Cyber - NYC",
-   "company": "Openai",
-   "location": "New York City",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 185000,
-   "salary_max": 300000,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE), Financial Services- NYC",
-   "company": "Openai",
-   "location": "New York City",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 185000,
-   "salary_max": 300000,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/c90cfa58-7513-4998-a1ce-f6168dd8fc95"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE) - NYC",
-   "company": "Openai",
-   "location": "New York City",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 185000,
-   "salary_max": 300000,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d"
-  },
-  {
-   "title": "Staff Forward Deployed Engineer",
-   "company": "Databricks",
-   "location": "USCA",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002"
-  },
-  {
-   "title": "Sr. Forward Deployed Engineer - Public Sector",
-   "company": "Databricks",
-   "location": "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002"
-  },
-  {
-   "title": "Manager, Machine Learning Engineer - Credit",
-   "company": "Plaid",
-   "location": "New York City Office",
-   "workplace": "hybrid",
-   "seniority": "manager",
-   "salary_min": 259200,
-   "salary_max": 395280,
-   "currency": "USD",
-   "posted": "2026-11-05",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "machine learning engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/plaid/77571da7-404a-49dc-9f98-b9b24df1dba2"
   }
  ]
 }
