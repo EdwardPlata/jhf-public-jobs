@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: test engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching test engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/test-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sat, 19 Dec 2026 00:04:36 +0000</lastBuildDate>
+<item>
+<title>Sustaining Test Engineer at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5</link>
+<guid isPermaLink="false">1d41420026acd532</guid>
+<pubDate>Sat, 19 Dec 2026 00:04:36 +0000</pubDate>
+<description>San Francisco, hybrid, unknown, USD 261,000-290,000, via ashby</description>
+</item>
+</channel>
+</rss>
