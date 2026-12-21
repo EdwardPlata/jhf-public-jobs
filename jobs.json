@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:20:50+00:00",
+ "generated_at": "2026-12-21T23:09:51+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -74,14 +74,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 892,
+  "jobs": 890,
   "companies": 146,
-  "posted_last_7_days": 197
+  "posted_last_7_days": 191
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 231
+   "jobs": 230
   },
   {
    "keyword": "solutions architect",
@@ -284,10 +284,6 @@
    "jobs": 2
   },
   {
-   "keyword": "test engineer",
-   "jobs": 2
-  },
-  {
    "keyword": "cloud engineer",
    "jobs": 1
   },
@@ -361,6 +357,10 @@
   },
   {
    "keyword": "technical architect",
+   "jobs": 1
+  },
+  {
+   "keyword": "test engineer",
    "jobs": 1
   }
  ],
@@ -15570,40 +15570,6 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008"
-  },
-  {
-   "title": "Software Engineer II, Backend",
-   "company": "Affirm",
-   "location": "Remote US",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-06",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003"
-  },
-  {
-   "title": "Robotics Test Engineer",
-   "company": "Openai",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 287000,
-   "salary_max": 381000,
-   "currency": "USD",
-   "posted": "2026-11-06",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "test engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/openai/0369bd4b-bfb1-4c36-90cb-4e3a24365150"
   }
  ]
 }
