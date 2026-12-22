@@ -6,7 +6,35 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 00:04:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:04:08 +0000</lastBuildDate>
+<item>
+<title>Sr. Machine Learning Scientist (R14403) at Oportun</title>
+<link>https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344</link>
+<guid isPermaLink="false">53dd48e70e8f66aa</guid>
+<pubDate>Tue, 22 Dec 2026 04:04:08 +0000</pubDate>
+<description>Asia, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Manager/Senior Manager, Forward Deployed Engineering at Databricks</title>
+<link>https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346</link>
+<guid isPermaLink="false">afb85c025fe94f49</guid>
+<pubDate>Tue, 22 Dec 2026 04:04:08 +0000</pubDate>
+<description>Asia, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Full Stack Engineer II - Infrastructure Team (Remote) at CrowdStrike</title>
+<link>https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350</link>
+<guid isPermaLink="false">569630bf88fb0584</guid>
+<pubDate>Tue, 22 Dec 2026 04:04:08 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Solution Engineer, Philippines at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/0f1dcb79-cf16-4638-a372-e9f59df02a5d</link>
+<guid isPermaLink="false">09c105265f772a07</guid>
+<pubDate>Tue, 22 Dec 2026 04:04:08 +0000</pubDate>
+<description>PH-Philippines-Remote, remote, senior, via ashby</description>
+</item>
 <item>
 <title>Senior Manager, Software Engineering at Freenome</title>
 <link>https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343</link>
@@ -678,34 +706,6 @@
 <guid isPermaLink="false">72130a19cf512656</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Ireland, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Staff Data Scientist, Fraud at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8323907</link>
-<guid isPermaLink="false">49f427663ccef4c6</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Frontend Engineer, Payments &amp; Risk at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8289422</link>
-<guid isPermaLink="false">180bd82a92fb80f5</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Billing at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8146604</link>
-<guid isPermaLink="false">649c1eb9aa7cc5d2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>AMER, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Crypto &amp; Stablecoin at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8144172</link>
-<guid isPermaLink="false">4d1abfbbd9636469</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US-NY, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
