@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:05:22+00:00",
+ "generated_at": "2026-12-22T04:05:10+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -36,6 +36,7 @@
   "integration engineer",
   "ios engineer",
   "machine learning engineer",
+  "machine learning scientist",
   "manufacturing engineer",
   "mechanical engineer",
   "member of technical staff",
@@ -74,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 890,
-  "companies": 147,
-  "posted_last_7_days": 180
+  "jobs": 894,
+  "companies": 148,
+  "posted_last_7_days": 177
  },
  "by_keyword": [
   {
@@ -93,11 +94,11 @@
   },
   {
    "keyword": "forward deployed engineer",
-   "jobs": 43
+   "jobs": 44
   },
   {
    "keyword": "solution engineer",
-   "jobs": 40
+   "jobs": 41
   },
   {
    "keyword": "ai architect",
@@ -157,7 +158,7 @@
   },
   {
    "keyword": "full stack engineer",
-   "jobs": 12
+   "jobs": 13
   },
   {
    "keyword": "applied scientist",
@@ -324,6 +325,10 @@
    "jobs": 1
   },
   {
+   "keyword": "machine learning scientist",
+   "jobs": 1
+  },
+  {
    "keyword": "manufacturing engineer",
    "jobs": 1
   },
@@ -365,6 +370,23 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Senior Solution Engineer, Philippines",
+   "company": "Snowflake",
+   "location": "PH-Philippines-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T04:04:08.214192+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/0f1dcb79-cf16-4638-a372-e9f59df02a5d"
+  },
   {
    "title": "Applied AI Architect, Healthcare & Life Sciences",
    "company": "Anthropic",
@@ -585,6 +607,57 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1"
+  },
+  {
+   "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T04:04:08.214192+00:00",
+   "keywords": [
+    "full stack engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
+  },
+  {
+   "title": "Manager/Senior Manager, Forward Deployed Engineering",
+   "company": "Databricks",
+   "location": "Asia",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T04:04:08.214192+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346"
+  },
+  {
+   "title": "Sr. Machine Learning Scientist (R14403)",
+   "company": "Oportun",
+   "location": "Asia",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T04:04:08.214192+00:00",
+   "keywords": [
+    "machine learning scientist"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344"
   },
   {
    "title": "Senior Manager, Software Engineering",
