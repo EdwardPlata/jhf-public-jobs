@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:05:13+00:00",
+ "generated_at": "2026-12-22T12:04:52+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,18 +75,18 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 899,
+  "jobs": 902,
   "companies": 149,
-  "posted_last_7_days": 179
+  "posted_last_7_days": 176
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 230
+   "jobs": 231
   },
   {
    "keyword": "solutions architect",
-   "jobs": 90
+   "jobs": 92
   },
   {
    "keyword": "engineering manager",
@@ -370,6 +370,57 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Solutions Architect (China Market)",
+   "company": "Stripe",
+   "location": "Singapore",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T12:03:50.006003+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486944"
+  },
+  {
+   "title": "Software Engineer I",
+   "company": "Affirm",
+   "location": "Remote Canada",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T12:03:50.006003+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003"
+  },
+  {
+   "title": "Sr. Solutions Architect",
+   "company": "Databricks",
+   "location": "London, United Kingdom",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T12:03:50.006003+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002"
+  },
   {
    "title": "Solutions Architect (Southeast Asia)",
    "company": "Stripe",
