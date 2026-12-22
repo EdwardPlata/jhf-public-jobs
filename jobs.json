@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:05:10+00:00",
+ "generated_at": "2026-12-22T08:05:13+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 894,
-  "companies": 148,
-  "posted_last_7_days": 177
+  "jobs": 899,
+  "companies": 149,
+  "posted_last_7_days": 179
  },
  "by_keyword": [
   {
@@ -86,7 +86,7 @@
   },
   {
    "keyword": "solutions architect",
-   "jobs": 89
+   "jobs": 90
   },
   {
    "keyword": "engineering manager",
@@ -122,7 +122,7 @@
   },
   {
    "keyword": "security engineer",
-   "jobs": 24
+   "jobs": 25
   },
   {
    "keyword": "member of technical staff",
@@ -145,12 +145,12 @@
    "jobs": 16
   },
   {
-   "keyword": "technical program manager",
+   "keyword": "data scientist",
    "jobs": 15
   },
   {
-   "keyword": "data scientist",
-   "jobs": 14
+   "keyword": "technical program manager",
+   "jobs": 15
   },
   {
    "keyword": "field engineer",
@@ -166,7 +166,7 @@
   },
   {
    "keyword": "data engineer",
-   "jobs": 10
+   "jobs": 11
   },
   {
    "keyword": "sre",
@@ -273,6 +273,10 @@
    "jobs": 2
   },
   {
+   "keyword": "qa engineer",
+   "jobs": 2
+  },
+  {
    "keyword": "security architect",
    "jobs": 2
   },
@@ -345,10 +349,6 @@
    "jobs": 1
   },
   {
-   "keyword": "qa engineer",
-   "jobs": 1
-  },
-  {
    "keyword": "robotics engineer",
    "jobs": 1
   },
@@ -370,6 +370,74 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Solutions Architect (Southeast Asia)",
+   "company": "Stripe",
+   "location": "Singapore",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T08:04:08.880383+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8505825"
+  },
+  {
+   "title": "Data Scientist, Identity",
+   "company": "Openai",
+   "location": "San Francisco",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 293000,
+   "salary_max": 515000,
+   "currency": "USD",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T08:04:08.880383+00:00",
+   "keywords": [
+    "data scientist"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996"
+  },
+  {
+   "title": "Senior Data Engineer, Proprietary Research",
+   "company": "Point72",
+   "location": "Hong Kong",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T08:04:08.880383+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/point72/jobs/8962015002?gh_jid=8962015002"
+  },
+  {
+   "title": "Staff+ Security Engineer, Strategic Initiatives",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T08:04:08.880383+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008"
+  },
   {
    "title": "Senior Solution Engineer, Philippines",
    "company": "Snowflake",
@@ -573,6 +641,23 @@
    ],
    "source": "greenhouse",
    "url": "https://www.janestreet.com/join-jane-street/apply/8961679002?gh_jid=8961679002"
+  },
+  {
+   "title": "Sr. Automation QA Engineer",
+   "company": "Thomson Reuters",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T08:04:08.880383+00:00",
+   "keywords": [
+    "qa engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357"
   },
   {
    "title": "Technical Program Manager",
