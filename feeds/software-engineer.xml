@@ -6,7 +6,14 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 20:03:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:04:17 +0000</lastBuildDate>
+<item>
+<title>Senior Manager, Software Engineering at Freenome</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343</link>
+<guid isPermaLink="false">1a77b13d49aaac53</guid>
+<pubDate>Tue, 22 Dec 2026 00:04:17 +0000</pubDate>
+<description>Worldwide, remote, manager, via remoteok</description>
+</item>
 <item>
 <title>Staff Software Engineer, Trading Tools at Robinhood</title>
 <link>https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&amp;gh_jid=8500641</link>
@@ -265,13 +272,6 @@
 <guid isPermaLink="false">ceeee64e675de6ae</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff+ Software Engineer, STEM at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5468901008</link>
-<guid isPermaLink="false">a1a2412efdd4248b</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY | Seattle, WA, onsite, staff, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer, Backend (AI Enablement) at Affirm</title>
