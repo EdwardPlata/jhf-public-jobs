@@ -6,7 +6,28 @@
 <description>Newly seen roles matching solution engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/solution-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 16:04:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:04:11 +0000</lastBuildDate>
+<item>
+<title>Senior Solution Engineer, Public Sector at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3</link>
+<guid isPermaLink="false">efcb29653c8378ed</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-MA-Remote, remote, senior, USD 165,000-216,562, via ashby</description>
+</item>
+<item>
+<title>Senior Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf</link>
+<guid isPermaLink="false">7c5b2fae05bfeb45</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-CO-Remote, remote, senior, USD 165,000-216,562, via ashby</description>
+</item>
+<item>
+<title>Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655</link>
+<guid isPermaLink="false">e49af66aa66b63f8</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-NY-New York, onsite, unknown, USD 130,000-181,125, via ashby</description>
+</item>
 <item>
 <title>Senior Solution Engineer at Snowflake</title>
 <link>https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce</link>
@@ -41,13 +62,6 @@
 <guid isPermaLink="false">9a6165654c12537f</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Tokyo, Japan, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Principal Solution Engineer, Public Sector at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3</link>
-<guid isPermaLink="false">efcb29653c8378ed</guid>
-<pubDate>Fri, 18 Dec 2026 16:03:34 +0000</pubDate>
-<description>US-MA-Remote, remote, principal, USD 189,000-248,062, via ashby</description>
 </item>
 <item>
 <title>Manager, Solution Engineering at Snowflake</title>
