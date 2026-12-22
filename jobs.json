@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:04:52+00:00",
+ "generated_at": "2026-12-22T16:05:20+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 902,
+  "jobs": 905,
   "companies": 149,
-  "posted_last_7_days": 176
+  "posted_last_7_days": 173
  },
  "by_keyword": [
   {
@@ -98,7 +98,7 @@
   },
   {
    "keyword": "solution engineer",
-   "jobs": 41
+   "jobs": 43
   },
   {
    "keyword": "ai architect",
@@ -106,7 +106,7 @@
   },
   {
    "keyword": "sales engineer",
-   "jobs": 34
+   "jobs": 35
   },
   {
    "keyword": "ai engineer",
@@ -370,6 +370,57 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Enterprise Sales Engineer - Canada",
+   "company": "Datadog",
+   "location": "Ontario, Canada, Remote",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T16:04:16.157546+00:00",
+   "keywords": [
+    "sales engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "CA-Quebec-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 183000,
+   "salary_max": 240188,
+   "currency": "CAD",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T16:04:16.157546+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce"
+  },
+  {
+   "title": "Commercial Solution Engineer - Expansion",
+   "company": "Snowflake",
+   "location": "GB-London",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T16:04:16.157546+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/37486eb0-a34a-4778-a8b4-5290c1c29675"
+  },
   {
    "title": "Solutions Architect (China Market)",
    "company": "Stripe",
@@ -2704,7 +2755,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053"
   },
   {
-   "title": "Business Systems Engineer, ProServ Operations",
+   "title": "Business Systems Engineer",
    "company": "Stripe",
    "location": "Dublin",
    "workplace": "onsite",
@@ -2713,7 +2764,7 @@
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-16",
-   "first_seen": "2026-12-18T12:03:36.159146+00:00",
+   "first_seen": "2026-12-22T16:04:16.157546+00:00",
    "keywords": [
     "systems engineer"
    ],
