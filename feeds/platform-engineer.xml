@@ -6,7 +6,14 @@
 <description>Newly seen roles matching platform engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/platform-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:04:11 +0000</lastBuildDate>
+<item>
+<title>Sr. Staff Certification Platform Engineer at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002</link>
+<guid isPermaLink="false">12c16bbe9c19bedd</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>United States, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>Platform Engineer at Kagi</title>
 <link>https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937</link>
