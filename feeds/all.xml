@@ -6,7 +6,14 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 21:19:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:04:17 +0000</lastBuildDate>
+<item>
+<title>Senior Manager, Software Engineering at Freenome</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343</link>
+<guid isPermaLink="false">1a77b13d49aaac53</guid>
+<pubDate>Tue, 22 Dec 2026 00:04:17 +0000</pubDate>
+<description>Worldwide, remote, manager, via remoteok</description>
+</item>
 <item>
 <title>Applied AI Architect, Healthcare &amp; Life Sciences at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5345085008</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">4d1abfbbd9636469</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>US-NY, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Global Head of Specialist Solutions Architecture, Money Management at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8024026</link>
-<guid isPermaLink="false">78c0f98295dc5782</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>USA, onsite, executive, via greenhouse</description>
 </item>
 </channel>
 </rss>
