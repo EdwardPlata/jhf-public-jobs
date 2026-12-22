@@ -6,7 +6,14 @@
 <description>Newly seen roles matching systems engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/systems-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:04:16 +0000</lastBuildDate>
+<item>
+<title>Business Systems Engineer at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8468513</link>
+<guid isPermaLink="false">f15eece09dde35e6</guid>
+<pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Hardware Systems Engineer, Signal Integrity at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5505954008</link>
@@ -20,13 +27,6 @@
 <guid isPermaLink="false">66ba0e20154a15ea</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, CA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Business Systems Engineer, ProServ Operations at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8468513</link>
-<guid isPermaLink="false">f15eece09dde35e6</guid>
-<pubDate>Fri, 18 Dec 2026 12:03:36 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Senior Software &amp; Systems Engineer at aboutGolf</title>
