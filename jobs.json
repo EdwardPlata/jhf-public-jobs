@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:05:20+00:00",
+ "generated_at": "2026-12-22T20:05:16+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 905,
-  "companies": 149,
-  "posted_last_7_days": 173
+  "jobs": 914,
+  "companies": 151,
+  "posted_last_7_days": 174
  },
  "by_keyword": [
   {
@@ -90,23 +90,23 @@
   },
   {
    "keyword": "engineering manager",
-   "jobs": 55
+   "jobs": 57
+  },
+  {
+   "keyword": "solution engineer",
+   "jobs": 45
   },
   {
    "keyword": "forward deployed engineer",
    "jobs": 44
   },
   {
-   "keyword": "solution engineer",
-   "jobs": 43
-  },
-  {
    "keyword": "ai architect",
-   "jobs": 38
+   "jobs": 39
   },
   {
    "keyword": "sales engineer",
-   "jobs": 35
+   "jobs": 36
   },
   {
    "keyword": "ai engineer",
@@ -169,15 +169,15 @@
    "jobs": 11
   },
   {
+   "keyword": "reliability engineer",
+   "jobs": 10
+  },
+  {
    "keyword": "sre",
    "jobs": 10
   },
   {
    "keyword": "android engineer",
-   "jobs": 9
-  },
-  {
-   "keyword": "reliability engineer",
    "jobs": 9
   },
   {
@@ -189,15 +189,15 @@
    "jobs": 8
   },
   {
+   "keyword": "platform engineer",
+   "jobs": 8
+  },
+  {
    "keyword": "backend engineer",
    "jobs": 7
   },
   {
    "keyword": "operations engineer",
-   "jobs": 7
-  },
-  {
-   "keyword": "platform engineer",
    "jobs": 7
   },
   {
@@ -229,6 +229,10 @@
    "jobs": 4
   },
   {
+   "keyword": "frontend engineer",
+   "jobs": 4
+  },
+  {
    "keyword": "integration engineer",
    "jobs": 4
   },
@@ -246,10 +250,6 @@
   },
   {
    "keyword": "developer advocate",
-   "jobs": 3
-  },
-  {
-   "keyword": "frontend engineer",
    "jobs": 3
   },
   {
@@ -370,6 +370,125 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Engineering Manager, Margin Investing",
+   "company": "Robinhood",
+   "location": "Toronto, Canada",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&gh_jid=8506240"
+  },
+  {
+   "title": "Engineering Manager, Margin Investing",
+   "company": "Robinhood",
+   "location": "New York, NY",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8506238?t=gh_src=&gh_jid=8506238"
+  },
+  {
+   "title": "Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-NY-New York",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": 130000,
+   "salary_max": 181125,
+   "currency": "USD",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655"
+  },
+  {
+   "title": "Applied AI Architect, Financial Institutions (FSI)",
+   "company": "Anthropic",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "ai architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008"
+  },
+  {
+   "title": "Senior Sales Engineer - Key Accounts",
+   "company": "Datadog",
+   "location": "New York, USA, Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "sales engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104"
+  },
+  {
+   "title": "Senior Solution Engineer",
+   "company": "Snowflake",
+   "location": "US-CO-Remote",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
+   "currency": "USD",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf"
+  },
+  {
+   "title": "Sr. Staff Certification Platform Engineer",
+   "company": "Databricks",
+   "location": "United States",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "platform engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002"
+  },
   {
    "title": "Enterprise Sales Engineer - Canada",
    "company": "Datadog",
@@ -592,6 +711,23 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008"
   },
   {
+   "title": "Manager, Customer Reliability Engineering",
+   "company": "Vultr",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374"
+  },
+  {
    "title": "Enterprise Sales Engineer - TOLA",
    "company": "Datadog",
    "location": "Texas, USA, Remote",
@@ -658,6 +794,23 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008"
+  },
+  {
+   "title": "Frontend Engineer",
+   "company": "Airalo",
+   "location": "UK Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 72400,
+   "salary_max": 108600,
+   "currency": "USD",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
+   "keywords": [
+    "frontend engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369"
   },
   {
    "title": "Backend Engineer, Datalake",
@@ -1579,16 +1732,16 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004"
   },
   {
-   "title": "Principal Solution Engineer, Public Sector",
+   "title": "Senior Solution Engineer, Public Sector",
    "company": "Snowflake",
    "location": "US-MA-Remote",
    "workplace": "remote",
-   "seniority": "principal",
-   "salary_min": 189000,
-   "salary_max": 248062,
+   "seniority": "senior",
+   "salary_min": 165000,
+   "salary_max": 216562,
    "currency": "USD",
    "posted": "2026-12-18",
-   "first_seen": "2026-12-18T16:03:34.750163+00:00",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
    "keywords": [
     "solution engineer"
    ],
@@ -15664,14 +15817,14 @@
   {
    "title": "Technical Account Manager 3 - Denver",
    "company": "Datadog",
-   "location": "Denver, Colorado, USA",
+   "location": "New York, New York, USA",
    "workplace": "onsite",
    "seniority": "manager",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-11-09",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
+   "first_seen": "2026-12-22T20:04:11.672612+00:00",
    "keywords": [
     "technical account manager"
    ],
