@@ -6,7 +6,35 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 12:03:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:04:16 +0000</lastBuildDate>
+<item>
+<title>Business Systems Engineer at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8468513</link>
+<guid isPermaLink="false">f15eece09dde35e6</guid>
+<pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce</link>
+<guid isPermaLink="false">591af60009993345</guid>
+<pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
+<description>CA-Quebec-Remote, remote, senior, CAD 183,000-240,188, via ashby</description>
+</item>
+<item>
+<title>Commercial Solution Engineer - Expansion at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/37486eb0-a34a-4778-a8b4-5290c1c29675</link>
+<guid isPermaLink="false">05f3da10316aa0cf</guid>
+<pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
+<description>GB-London, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Enterprise Sales Engineer - Canada at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889</link>
+<guid isPermaLink="false">27724ab143625b81</guid>
+<pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
+<description>Ontario, Canada, Remote, remote, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Solutions Architect (China Market) at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8486944</link>
@@ -678,34 +706,6 @@
 <guid isPermaLink="false">04f684bcb33bd1c5</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Singapore, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (Japan) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8354754</link>
-<guid isPermaLink="false">18daefe41819b01c</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Japan, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Frontend Engineer, Link at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8353949</link>
-<guid isPermaLink="false">3e68aa73b31ea280</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Crypto and Stablecoins at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8352154</link>
-<guid isPermaLink="false">0de2be4e4c1eb073</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager - Internal Systems Automations Platform at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8352150</link>
-<guid isPermaLink="false">a70a07162619f6a2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Bengaluru, onsite, manager, via greenhouse</description>
 </item>
 </channel>
 </rss>
