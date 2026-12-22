@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:09:51+00:00",
+ "generated_at": "2026-12-22T00:05:22+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,8 +75,8 @@
  ],
  "counts": {
   "jobs": 890,
-  "companies": 146,
-  "posted_last_7_days": 191
+  "companies": 147,
+  "posted_last_7_days": 180
  },
  "by_keyword": [
   {
@@ -585,6 +585,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1"
+  },
+  {
+   "title": "Senior Manager, Software Engineering",
+   "company": "Freenome",
+   "location": "Worldwide",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22T00:04:17.597702+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343"
   },
   {
    "title": "Customer Engineering Manager",
@@ -15553,23 +15570,6 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008"
-  },
-  {
-   "title": "Staff+ Software Engineer, STEM",
-   "company": "Anthropic",
-   "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-07",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008"
   }
  ]
 }
