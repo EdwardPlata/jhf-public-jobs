@@ -6,7 +6,84 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 16:04:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:04:11 +0000</lastBuildDate>
+<item>
+<title>Manager, Customer Reliability Engineering at Vultr</title>
+<link>https://remoteOK.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374</link>
+<guid isPermaLink="false">d54f96e5594c186c</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US Only, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Frontend Engineer at Airalo</title>
+<link>https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369</link>
+<guid isPermaLink="false">0a3694fc763e6c0d</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>UK Only, remote, unknown, USD 72,400-108,600, via remoteok</description>
+</item>
+<item>
+<title>Senior Solution Engineer, Public Sector at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3</link>
+<guid isPermaLink="false">efcb29653c8378ed</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-MA-Remote, remote, senior, USD 165,000-216,562, via ashby</description>
+</item>
+<item>
+<title>Senior Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf</link>
+<guid isPermaLink="false">7c5b2fae05bfeb45</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-CO-Remote, remote, senior, USD 165,000-216,562, via ashby</description>
+</item>
+<item>
+<title>Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655</link>
+<guid isPermaLink="false">e49af66aa66b63f8</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>US-NY-New York, onsite, unknown, USD 130,000-181,125, via ashby</description>
+</item>
+<item>
+<title>Applied AI Architect, Financial Institutions (FSI) at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5472099008</link>
+<guid isPermaLink="false">3b76d6a0bc965f0b</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>Boston, MA; New York City, NY; San Francisco, CA; Washington, DC, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Staff Certification Platform Engineer at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002</link>
+<guid isPermaLink="false">12c16bbe9c19bedd</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>United States, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Sales Engineer - Key Accounts at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104</link>
+<guid isPermaLink="false">f0f0a17f2e39817d</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>New York, USA, Remote, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Technical Account Manager 3 - Denver at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8350824/?gh_jid=8350824</link>
+<guid isPermaLink="false">62292f9d4af5999f</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>New York, New York, USA, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Engineering Manager, Margin Investing at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&amp;gh_jid=8506240</link>
+<guid isPermaLink="false">51a44b5949a50c39</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>Toronto, Canada, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Engineering Manager, Margin Investing at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8506238?t=gh_src=&amp;gh_jid=8506238</link>
+<guid isPermaLink="false">2757164e4b17a191</guid>
+<pubDate>Tue, 22 Dec 2026 20:04:11 +0000</pubDate>
+<description>New York, NY, onsite, manager, via greenhouse</description>
+</item>
 <item>
 <title>Business Systems Engineer at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8468513</link>
@@ -629,83 +706,6 @@
 <guid isPermaLink="false">cab38bab08b4f2ce</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Bengaluru, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer, Vulnerability Management at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8384567</link>
-<guid isPermaLink="false">387ae0828cf48b2f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>na, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager, Tax Filing and Remittance at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8383460</link>
-<guid isPermaLink="false">3528918e7af4bebb</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Technical Operations Engineer, Revenue at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8379544</link>
-<guid isPermaLink="false">95936781cea71cda</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Technical Solutions Engineer at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8368656</link>
-<guid isPermaLink="false">9c3b1dc7b36b8a3b</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Technical Account Manager, Spanish Speaking at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8368652</link>
-<guid isPermaLink="false">d8cddf2283a37ddf</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Madrid, Spain, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Technical Account Manager, German Speaking at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8368645</link>
-<guid isPermaLink="false">9a448d846e34a0a0</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Berlin, Germany, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Finance and Strategy Data Analyst at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8364868</link>
-<guid isPermaLink="false">e88e9805dad60305</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Bengaluru, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Integration Reliability Engineer, Technical Operations at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8360332</link>
-<guid isPermaLink="false">73e5a0a956b8ddb4</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Toronto, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Product Integration Reliability Engineer, Money Management at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8358071</link>
-<guid isPermaLink="false">e48e000c453146e6</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Toronto, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Global Head of Partner Solutions Architecture at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8358044</link>
-<guid isPermaLink="false">f7f430eb8159d305</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US, onsite, executive, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (Korea Market) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8354762</link>
-<guid isPermaLink="false">04f684bcb33bd1c5</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
