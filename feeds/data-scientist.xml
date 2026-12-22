@@ -6,7 +6,14 @@
 <description>Newly seen roles matching data scientist, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-scientist.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 19:28:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:04:08 +0000</lastBuildDate>
+<item>
+<title>Data Scientist, Identity at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996</link>
+<guid isPermaLink="false">98cd6c1dff76dce3</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 293,000-515,000, via ashby</description>
+</item>
 <item>
 <title>Senior Data Scientist, Brokerage at Robinhood</title>
 <link>https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&amp;gh_jid=8502577</link>
