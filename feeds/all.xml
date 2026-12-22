@@ -6,7 +6,42 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 04:04:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:04:08 +0000</lastBuildDate>
+<item>
+<title>Solutions Architect (Southeast Asia) at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8505825</link>
+<guid isPermaLink="false">769e788a8ea1471d</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>Singapore, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Automation QA Engineer at Thomson Reuters</title>
+<link>https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357</link>
+<guid isPermaLink="false">0e0a18f15abb2055</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Data Scientist, Identity at Openai</title>
+<link>https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996</link>
+<guid isPermaLink="false">98cd6c1dff76dce3</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 293,000-515,000, via ashby</description>
+</item>
+<item>
+<title>Staff+ Security Engineer, Strategic Initiatives at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5515268008</link>
+<guid isPermaLink="false">0a5d3e56fab699a3</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Data Engineer, Proprietary Research at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/8962015002?gh_jid=8962015002</link>
+<guid isPermaLink="false">950dbf95e624caa4</guid>
+<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
+<description>Hong Kong, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Sr. Machine Learning Scientist (R14403) at Oportun</title>
 <link>https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344</link>
@@ -671,41 +706,6 @@
 <guid isPermaLink="false">56271b71312ae9fd</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>London, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Platforms (German-Speaking) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8336719</link>
-<guid isPermaLink="false">600268433a513c5b</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>LOCATION, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Enterprise (German-Speaking) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8336703</link>
-<guid isPermaLink="false">a3aa9592ac3ef007</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Enterprise, UK at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8336697</link>
-<guid isPermaLink="false">83d3bb47a36a72cb</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Tax at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8331459</link>
-<guid isPermaLink="false">c1c7f9c4d2e15b29</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>AMER, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Technical Account Manager at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8324988</link>
-<guid isPermaLink="false">72130a19cf512656</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Ireland, onsite, manager, via greenhouse</description>
 </item>
 </channel>
 </rss>
