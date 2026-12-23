@@ -6,7 +6,14 @@
 <description>Newly seen roles matching full stack engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/full-stack-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 04:04:08 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:03:53 +0000</lastBuildDate>
+<item>
+<title>UPDATE: Applications for the Lead Full Stack Engineer role are closed as of December 20. The Head of Engineering and Head of Applied AI roles remain open.</title>
+<link>https://news.ycombinator.com/item?id=50858355</link>
+<guid isPermaLink="false">1e409fe6ebc81841</guid>
+<pubDate>Wed, 23 Dec 2026 08:03:53 +0000</pubDate>
+<description>unknown, executive, via hackernews</description>
+</item>
 <item>
 <title>Full Stack Engineer II - Infrastructure Team (Remote) at CrowdStrike</title>
 <link>https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350</link>
@@ -27,13 +34,6 @@
 <guid isPermaLink="false">303f7b184bb8f671</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Menlo Park, CA; New York, NY, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close at 11:59 p.m. on Sunday, December 20 (Anywhere on Earth time). The Head of Engineering and Head of Applied AI roles remai</title>
-<link>https://news.ycombinator.com/item?id=50858355</link>
-<guid isPermaLink="false">1e409fe6ebc81841</guid>
-<pubDate>Fri, 18 Dec 2026 12:03:36 +0000</pubDate>
-<description>remote, executive, via hackernews</description>
 </item>
 <item>
 <title>Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer at Multifactor (YC F25</title>
