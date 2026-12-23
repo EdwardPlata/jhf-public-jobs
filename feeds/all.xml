@@ -6,7 +6,42 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 20:04:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:04:28 +0000</lastBuildDate>
+<item>
+<title>Quality Engineer II at AllTrails</title>
+<link>https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378</link>
+<guid isPermaLink="false">2dfe5eb3395dc8fe</guid>
+<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
+<description>US Only, remote, unknown, USD 110,000-135,000, via remoteok</description>
+</item>
+<item>
+<title>DevOps Engineer (Remote Opportunity) at Mind Computing</title>
+<link>https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382</link>
+<guid isPermaLink="false">2eb2e2ba62c270c9</guid>
+<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Commercial Counsel, Forward Deployed Engineering (FDE) at Anthropic</title>
+<link>https://job-boards.greenhouse.io/anthropic/jobs/5517985008</link>
+<guid isPermaLink="false">a8c02f76d15f77c1</guid>
+<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
+<description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Solutions Architect - Strat Media at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8994323002</link>
+<guid isPermaLink="false">e2332850833ef9a2</guid>
+<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
+<description>Northeast - United States, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Analytics Engineer, Platforms Data Science at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&amp;gh_jid=8502582</link>
+<guid isPermaLink="false">10b22986b589385b</guid>
+<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Manager, Customer Reliability Engineering at Vultr</title>
 <link>https://remoteOK.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374</link>
@@ -671,41 +706,6 @@
 <guid isPermaLink="false">b15d898ed592301d</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Amsterdam, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Mobile Development Productivity at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8404115</link>
-<guid isPermaLink="false">601c690eab51b51d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>na, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff Offensive Security Engineer, Proactive threat at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8399913</link>
-<guid isPermaLink="false">0c5335c8fe270a36</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote - US, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Platforms at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8396176</link>
-<guid isPermaLink="false">ed10a7bacc77ab00</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Payments at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8393544</link>
-<guid isPermaLink="false">1806d5cf944d4146</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>LOCATION, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager, Core Infrastructure at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8386610</link>
-<guid isPermaLink="false">cab38bab08b4f2ce</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Bengaluru, onsite, manager, via greenhouse</description>
 </item>
 </channel>
 </rss>
