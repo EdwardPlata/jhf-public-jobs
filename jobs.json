@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:05:30+00:00",
+ "generated_at": "2026-12-23T04:04:39+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,29 +75,29 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 919,
-  "companies": 153,
-  "posted_last_7_days": 169
+  "jobs": 925,
+  "companies": 155,
+  "posted_last_7_days": 166
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 231
+   "jobs": 233
   },
   {
    "keyword": "solutions architect",
-   "jobs": 93
+   "jobs": 95
   },
   {
    "keyword": "engineering manager",
    "jobs": 57
   },
   {
-   "keyword": "forward deployed engineer",
-   "jobs": 45
+   "keyword": "solution engineer",
+   "jobs": 46
   },
   {
-   "keyword": "solution engineer",
+   "keyword": "forward deployed engineer",
    "jobs": 45
   },
   {
@@ -137,16 +137,16 @@
    "jobs": 19
   },
   {
+   "keyword": "data scientist",
+   "jobs": 16
+  },
+  {
    "keyword": "design engineer",
    "jobs": 16
   },
   {
    "keyword": "research scientist",
    "jobs": 16
-  },
-  {
-   "keyword": "data scientist",
-   "jobs": 15
   },
   {
    "keyword": "technical program manager",
@@ -370,6 +370,23 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Principal Solution Engineer",
+   "company": "Snowflake",
+   "location": "CN-China-Remote",
+   "workplace": "remote",
+   "seniority": "principal",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "solution engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/4ffb5b40-44ea-4a69-80c9-bf015d61c8b9"
+  },
   {
    "title": "Analytics Engineer, Platforms Data Science",
    "company": "Robinhood",
@@ -711,6 +728,23 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008"
   },
   {
+   "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "data scientist"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400"
+  },
+  {
    "title": "Senior Solution Engineer, Philippines",
    "company": "Snowflake",
    "location": "PH-Philippines-Remote",
@@ -726,6 +760,57 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/0f1dcb79-cf16-4638-a372-e9f59df02a5d"
+  },
+  {
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "location": "Europe",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392"
+  },
+  {
+   "title": "Staff Software Engineer - Procurement Integrations",
+   "company": "agiloft",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391"
+  },
+  {
+   "title": "Product Solutions Architect - Events Management",
+   "company": "Veeva Systems",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390"
   },
   {
    "title": "DevOps Engineer (Remote Opportunity)",
@@ -11768,6 +11853,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488"
+  },
+  {
+   "title": "Sr. Specialist Solutions Architect - AI Natives",
+   "company": "Databricks",
+   "location": "Remote - California; San Francisco, California; West Coast - United States",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-23T04:03:34.227736+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002"
   },
   {
    "title": "Data Scientist, Marketing",
