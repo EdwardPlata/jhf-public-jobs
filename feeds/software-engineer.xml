@@ -6,7 +6,14 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 04:03:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:04:04 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Network Primitives at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8470904</link>
+<guid isPermaLink="false">5a471b7c448e24b1</guid>
+<pubDate>Wed, 23 Dec 2026 20:04:04 +0000</pubDate>
+<description>New York, NY, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>Staff Software Engineer - Procurement Integrations at agiloft</title>
 <link>https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">d53890b743b0999a</guid>
 <pubDate>Fri, 18 Dec 2026 08:03:22 +0000</pubDate>
 <description>Asia, remote, senior, via remoteok</description>
-</item>
-<item>
-<title>Senior Software Engineer, Software Engineer at Exponent</title>
-<link>https://news.ycombinator.com/item?id=50922007</link>
-<guid isPermaLink="false">19ffbb69989c3035</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Senior Software Engineer, Software Engineer, hybrid, senior, via hackernews</description>
 </item>
 </channel>
 </rss>
