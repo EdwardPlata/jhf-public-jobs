@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:04:48+00:00",
+ "generated_at": "2026-12-23T16:05:07+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 926,
+  "jobs": 927,
   "companies": 155,
-  "posted_last_7_days": 159
+  "posted_last_7_days": 153
  },
  "by_keyword": [
   {
@@ -86,7 +86,7 @@
   },
   {
    "keyword": "solutions architect",
-   "jobs": 96
+   "jobs": 97
   },
   {
    "keyword": "engineering manager",
@@ -573,6 +573,23 @@
    ],
    "source": "greenhouse",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002"
+  },
+  {
+   "title": "Solutions Architect - Israel",
+   "company": "ClickHouse",
+   "location": "EMEA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T16:04:01.974862+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413"
   },
   {
    "title": "Enterprise Sales Engineer - Canada",
