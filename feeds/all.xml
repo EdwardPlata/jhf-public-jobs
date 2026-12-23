@@ -6,7 +6,49 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 00:04:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:03:34 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer - Procurement Integrations at agiloft</title>
+<link>https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391</link>
+<guid isPermaLink="false">395fe5f64d55cdb2</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>US Only, remote, staff, via remoteok</description>
+</item>
+<item>
+<title>Staff Software Engineer (Go), Security Platform: Secrets Manager at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392</link>
+<guid isPermaLink="false">0c729fe82d018eae</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>Europe, remote, manager, via remoteok</description>
+</item>
+<item>
+<title>Sr. Data Scientist II, Applied AI/ML (Remote) at CrowdStrike</title>
+<link>https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400</link>
+<guid isPermaLink="false">b96cf79334fab223</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Product Solutions Architect - Events Management at Veeva Systems</title>
+<link>https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390</link>
+<guid isPermaLink="false">e10037c0d05f43af</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Principal Solution Engineer at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/4ffb5b40-44ea-4a69-80c9-bf015d61c8b9</link>
+<guid isPermaLink="false">761e7de1c3053388</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>CN-China-Remote, remote, principal, via ashby</description>
+</item>
+<item>
+<title>Sr. Specialist Solutions Architect - AI Natives at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002</link>
+<guid isPermaLink="false">a7064dac68b89fb3</guid>
+<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
+<description>Remote - California; San Francisco, California; West Coast - United States, remote, senior, via greenhouse</description>
+</item>
 <item>
 <title>Quality Engineer II at AllTrails</title>
 <link>https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378</link>
@@ -664,48 +706,6 @@
 <guid isPermaLink="false">e7d230ca48b83806</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Dublin, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Batch Compute at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8417797</link>
-<guid isPermaLink="false">31c58fa4d673cd24</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Seattle, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Network Engineer at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8407673</link>
-<guid isPermaLink="false">278760a6a424e55d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager - Developer Tooling at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8407180</link>
-<guid isPermaLink="false">35d85f1ae3045d5c</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Integration Reliability Engineer, Payments at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8406660</link>
-<guid isPermaLink="false">42cbe530966b511a</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Toronto, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager - Risk Engineering at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8405750</link>
-<guid isPermaLink="false">b56fdbe330fdfdfd</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Integration Engineer (Client-Facing) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8405596</link>
-<guid isPermaLink="false">b15d898ed592301d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Amsterdam, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
