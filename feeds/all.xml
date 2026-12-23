@@ -6,7 +6,35 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 16:04:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:04:04 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Network Primitives at Stripe</title>
+<link>https://stripe.com/jobs/search?gh_jid=8470904</link>
+<guid isPermaLink="false">5a471b7c448e24b1</guid>
+<pubDate>Wed, 23 Dec 2026 20:04:04 +0000</pubDate>
+<description>New York, NY, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Data Scientist, Go-To-Market Strategy &amp; Transformation at Red Hat</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424</link>
+<guid isPermaLink="false">38f4c281acde58c3</guid>
+<pubDate>Wed, 23 Dec 2026 20:04:04 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002</link>
+<guid isPermaLink="false">6d02a91fa599f32d</guid>
+<pubDate>Wed, 23 Dec 2026 20:04:04 +0000</pubDate>
+<description>New York City, New York; San Francisco, California, onsite, entry, via greenhouse</description>
+</item>
+<item>
+<title>Senior Engineering Manager at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8477123?t=gh_src=&amp;gh_jid=8477123</link>
+<guid isPermaLink="false">5bf807c04c715e8f</guid>
+<pubDate>Wed, 23 Dec 2026 20:04:04 +0000</pubDate>
+<description>Menlo Park, CA, onsite, manager, via greenhouse</description>
+</item>
 <item>
 <title>Solutions Architect - Israel at ClickHouse</title>
 <link>https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413</link>
@@ -201,7 +229,7 @@
 <link>https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce</link>
 <guid isPermaLink="false">591af60009993345</guid>
 <pubDate>Tue, 22 Dec 2026 16:04:16 +0000</pubDate>
-<description>CA-Quebec-Remote, remote, senior, CAD 183,000-240,188, via ashby</description>
+<description>CA-Quebec-Remote, remote, senior, CAD 162,000-212,625, via ashby</description>
 </item>
 <item>
 <title>Commercial Solution Engineer - Expansion at Snowflake</title>
@@ -678,34 +706,6 @@
 <guid isPermaLink="false">230d0ee713e024e9</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>NYC, SF, Chi, Remote, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Android Engineer, Terminal, US at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8465328</link>
-<guid isPermaLink="false">b8b262622ded605f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, Seattle, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Partner Solutions Architect at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8465131</link>
-<guid isPermaLink="false">b132a83de2eca1d1</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Program Manager, Solutions Architecture (Product Interlock) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8465119</link>
-<guid isPermaLink="false">7142e6371b0d3cd2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>USA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Design Engineer, Design AI at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8464634</link>
-<guid isPermaLink="false">d7b6ebef7a458975</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US / Canada, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
