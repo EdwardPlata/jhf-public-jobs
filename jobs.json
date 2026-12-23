@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:05:07+00:00",
+ "generated_at": "2026-12-23T20:05:10+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,14 +75,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 927,
+  "jobs": 930,
   "companies": 155,
-  "posted_last_7_days": 153
+  "posted_last_7_days": 148
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 233
+   "jobs": 234
   },
   {
    "keyword": "solutions architect",
@@ -90,15 +90,15 @@
   },
   {
    "keyword": "engineering manager",
-   "jobs": 57
+   "jobs": 58
+  },
+  {
+   "keyword": "forward deployed engineer",
+   "jobs": 46
   },
   {
    "keyword": "solution engineer",
    "jobs": 46
-  },
-  {
-   "keyword": "forward deployed engineer",
-   "jobs": 45
   },
   {
    "keyword": "ai architect",
@@ -129,16 +129,16 @@
    "jobs": 20
   },
   {
-   "keyword": "research engineer",
-   "jobs": 19
-  },
-  {
    "keyword": "technical account manager",
    "jobs": 19
   },
   {
+   "keyword": "research engineer",
+   "jobs": 18
+  },
+  {
    "keyword": "data scientist",
-   "jobs": 16
+   "jobs": 17
   },
   {
    "keyword": "design engineer",
@@ -371,6 +371,40 @@
  ],
  "jobs": [
   {
+   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+   "company": "Databricks",
+   "location": "New York City, New York; San Francisco, California",
+   "workplace": "onsite",
+   "seniority": "entry",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23T20:04:04.627477+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
+  },
+  {
+   "title": "Staff Software Engineer, Network Primitives",
+   "company": "Stripe",
+   "location": "New York, NY",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23T20:04:04.627477+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://stripe.com/jobs/search?gh_jid=8470904"
+  },
+  {
    "title": "Solutions Architect",
    "company": "Databricks",
    "location": "India",
@@ -488,6 +522,23 @@
    ],
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8506238?t=gh_src=&gh_jid=8506238"
+  },
+  {
+   "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+   "company": "Red Hat",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T20:04:04.627477+00:00",
+   "keywords": [
+    "data scientist"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424"
   },
   {
    "title": "Solution Engineer",
@@ -614,8 +665,8 @@
    "location": "CA-Quebec-Remote",
    "workplace": "remote",
    "seniority": "senior",
-   "salary_min": 183000,
-   "salary_max": 240188,
+   "salary_min": 162000,
+   "salary_max": 212625,
    "currency": "CAD",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22T16:04:16.157546+00:00",
@@ -4410,6 +4461,23 @@
    ],
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149"
+  },
+  {
+   "title": "Senior Engineering Manager",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-23T20:04:04.627477+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8477123?t=gh_src=&gh_jid=8477123"
   },
   {
    "title": "Software Engineer",
@@ -16188,23 +16256,6 @@
    ],
    "source": "greenhouse",
    "url": "https://careers.datadoghq.com/detail/8334640/?gh_jid=8334640"
-  },
-  {
-   "title": "Research Engineer, Cybersecurity RL",
-   "company": "Anthropic",
-   "location": "San Francisco, CA | New York City, NY",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-08",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "research engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008"
   }
  ]
 }
