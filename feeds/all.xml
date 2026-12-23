@@ -6,7 +6,21 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 04:03:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:03:53 +0000</lastBuildDate>
+<item>
+<title>UPDATE: Applications for the Lead Full Stack Engineer role are closed as of December 20. The Head of Engineering and Head of Applied AI roles remain open.</title>
+<link>https://news.ycombinator.com/item?id=50858355</link>
+<guid isPermaLink="false">1e409fe6ebc81841</guid>
+<pubDate>Wed, 23 Dec 2026 08:03:53 +0000</pubDate>
+<description>unknown, executive, via hackernews</description>
+</item>
+<item>
+<title>Solutions Architect at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002</link>
+<guid isPermaLink="false">032aa804040d7ddf</guid>
+<pubDate>Wed, 23 Dec 2026 08:03:53 +0000</pubDate>
+<description>India, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Staff Software Engineer - Procurement Integrations at agiloft</title>
 <link>https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391</link>
@@ -692,20 +706,6 @@
 <guid isPermaLink="false">513c0c6ff4fb7164</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>NYC-Privy, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Integration Reliability Engineer, Payment Intelligence at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8429801</link>
-<guid isPermaLink="false">0757527a4f194ee7</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Toronto, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer, Differentiated Onboarding at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8419657</link>
-<guid isPermaLink="false">e7d230ca48b83806</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
