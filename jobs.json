@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:05:16+00:00",
+ "generated_at": "2026-12-23T00:05:30+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -75,9 +75,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 914,
-  "companies": 151,
-  "posted_last_7_days": 174
+  "jobs": 919,
+  "companies": 153,
+  "posted_last_7_days": 169
  },
  "by_keyword": [
   {
@@ -86,19 +86,19 @@
   },
   {
    "keyword": "solutions architect",
-   "jobs": 92
+   "jobs": 93
   },
   {
    "keyword": "engineering manager",
    "jobs": 57
   },
   {
-   "keyword": "solution engineer",
+   "keyword": "forward deployed engineer",
    "jobs": 45
   },
   {
-   "keyword": "forward deployed engineer",
-   "jobs": 44
+   "keyword": "solution engineer",
+   "jobs": 45
   },
   {
    "keyword": "ai architect",
@@ -205,7 +205,15 @@
    "jobs": 7
   },
   {
+   "keyword": "analytics engineer",
+   "jobs": 6
+  },
+  {
    "keyword": "infrastructure engineer",
+   "jobs": 6
+  },
+  {
+   "keyword": "quality engineer",
    "jobs": 6
   },
   {
@@ -213,15 +221,7 @@
    "jobs": 6
   },
   {
-   "keyword": "analytics engineer",
-   "jobs": 5
-  },
-  {
    "keyword": "network engineer",
-   "jobs": 5
-  },
-  {
-   "keyword": "quality engineer",
    "jobs": 5
   },
   {
@@ -253,15 +253,15 @@
    "jobs": 3
   },
   {
+   "keyword": "devops engineer",
+   "jobs": 3
+  },
+  {
    "keyword": "mechanical engineer",
    "jobs": 3
   },
   {
    "keyword": "developer relations",
-   "jobs": 2
-  },
-  {
-   "keyword": "devops engineer",
    "jobs": 2
   },
   {
@@ -370,6 +370,57 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Analytics Engineer, Platforms Data Science",
+   "company": "Robinhood",
+   "location": "Menlo Park, CA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T00:04:28.939358+00:00",
+   "keywords": [
+    "analytics engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582"
+  },
+  {
+   "title": "Sr. Solutions Architect - Strat Media",
+   "company": "Databricks",
+   "location": "Northeast - United States",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T00:04:28.939358+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994323002"
+  },
+  {
+   "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+   "company": "Anthropic",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23T00:04:28.939358+00:00",
+   "keywords": [
+    "forward deployed engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008"
+  },
   {
    "title": "Engineering Manager, Margin Investing",
    "company": "Robinhood",
@@ -675,6 +726,40 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/snowflake/0f1dcb79-cf16-4638-a372-e9f59df02a5d"
+  },
+  {
+   "title": "DevOps Engineer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-23T00:04:28.939358+00:00",
+   "keywords": [
+    "devops engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382"
+  },
+  {
+   "title": "Quality Engineer II",
+   "company": "AllTrails",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 110000,
+   "salary_max": 135000,
+   "currency": "USD",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-23T00:04:28.939358+00:00",
+   "keywords": [
+    "quality engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378"
   },
   {
    "title": "Applied AI Architect, Healthcare & Life Sciences",
@@ -9539,7 +9624,7 @@
    "title": "Technical Support Engineer",
    "company": "Plaid",
    "location": "London Office",
-   "workplace": "remote",
+   "workplace": "hybrid",
    "seniority": "unknown",
    "salary_min": 55355,
    "salary_max": 65524,
