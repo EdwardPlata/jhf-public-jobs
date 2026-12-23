@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:04:39+00:00",
+ "generated_at": "2026-12-23T08:04:58+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -77,7 +77,7 @@
  "counts": {
   "jobs": 925,
   "companies": 155,
-  "posted_last_7_days": 166
+  "posted_last_7_days": 167
  },
  "by_keyword": [
   {
@@ -370,6 +370,23 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Solutions Architect",
+   "company": "Databricks",
+   "location": "India",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23T08:03:53.535512+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "greenhouse",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002"
+  },
   {
    "title": "Principal Solution Engineer",
    "company": "Snowflake",
@@ -4939,16 +4956,16 @@
    "url": "https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9"
   },
   {
-   "title": "UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close at 11:59 p.m. on Sunday, December 20 (Anywhere on Earth time). The Head of Engineering and Head of Applied AI roles remai",
+   "title": "UPDATE: Applications for the Lead Full Stack Engineer role are closed as of December 20. The Head of Engineering and Head of Applied AI roles remain open.",
    "company": null,
    "location": null,
-   "workplace": "remote",
+   "workplace": "unknown",
    "seniority": "executive",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-11",
-   "first_seen": "2026-12-18T12:03:36.159146+00:00",
+   "first_seen": "2026-12-23T08:03:53.535512+00:00",
    "keywords": [
     "full stack engineer"
    ],
@@ -9502,23 +9519,6 @@
    "url": "https://news.ycombinator.com/item?id=50724853"
   },
   {
-   "title": "Sr. Solutions Architect",
-   "company": "Databricks",
-   "location": "Mumbai, India",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002"
-  },
-  {
    "title": "Software Engineer, Developer Infrastructure",
    "company": "Robinhood",
    "location": "Menlo Park, CA",
@@ -10881,7 +10881,7 @@
     "solutions architect"
    ],
    "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874896002"
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002"
   },
   {
    "title": "Solutions Architect (Pre-sales) - Kansai Region",
