@@ -6,7 +6,21 @@
 <description>Newly seen roles matching forward deployed engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/forward-deployed-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 20:04:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:03:47 +0000</lastBuildDate>
+<item>
+<title>Sr. Forward Deployed Engineer at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002</link>
+<guid isPermaLink="false">c1abf3473951fb0e</guid>
+<pubDate>Thu, 24 Dec 2026 08:03:47 +0000</pubDate>
+<description>Seoul, South Korea, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Forward Deployed Engineer at Vultr</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451</link>
+<guid isPermaLink="false">02fc70dd5c2d968d</guid>
+<pubDate>Thu, 24 Dec 2026 04:03:57 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
 <item>
 <title>AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002</link>
@@ -267,25 +281,11 @@
 <description>San Francisco, hybrid, unknown, USD 185,000-300,000, via ashby</description>
 </item>
 <item>
-<title>Manager, Forward Deployed Engineering - Munich at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/5d5b2256-ee0f-4ba6-a983-d62d0d70515d</link>
-<guid isPermaLink="false">186d00c6c93371ba</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Munich, Germany, hybrid, manager, via ashby</description>
-</item>
-<item>
 <title>Manager, Forward Deployed Engineering - London at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560</link>
 <guid isPermaLink="false">492229013ea78dad</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>London, UK, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15</link>
-<guid isPermaLink="false">4c654c4ad16f2478</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Singapore, hybrid, manager, via ashby</description>
 </item>
 <item>
 <title>Sr. Forward Deployed Engineer at Databricks</title>
