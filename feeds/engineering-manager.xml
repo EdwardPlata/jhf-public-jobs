@@ -6,20 +6,27 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:07:21 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager/Head of Engineering at Confido</title>
+<link>https://jobs.ashbyhq.com/confido/b7b6c8ea-c20f-421f-b1f9-5325e0a12f76</link>
+<guid isPermaLink="false">c5b1d8fea3a60fcb</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>NYC Office, onsite, executive, USD 250,000-310,000, via ashby</description>
+</item>
+<item>
+<title>Engineering Manager, Observability at Together AI</title>
+<link>https://job-boards.greenhouse.io/togetherai/jobs/5335449007</link>
+<guid isPermaLink="false">6cbe4660b0c75b12</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>San Francisco Bay Area, onsite, manager, USD 250,000-320,000, via greenhouse</description>
+</item>
 <item>
 <title>Engineering Manager at Prospa</title>
 <link>https://www.prospa.com/about-us/careers?gh_jid=8461713</link>
 <guid isPermaLink="false">889550ab988b8a17</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Sydney, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Data Engineering Manager at Tovala</title>
-<link>https://jobs.lever.co/tovala/824e989d-646a-4274-b7b6-5f960faa8137</link>
-<guid isPermaLink="false">2d5e67f0ea149320</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>1021 W Adams St, Chicago, IL, hybrid, manager, USD 165,000-185,000, via lever</description>
 </item>
 <item>
 <title>Engineering Manager, Product Engineering at Trm Labs</title>
@@ -190,13 +197,6 @@
 <description>San Francisco Office (Fremont St), hybrid, manager, USD 297,000-440,000, via ashby</description>
 </item>
 <item>
-<title>Engineering Manager, Kubernetes Platform (LKS) at Lambda</title>
-<link>https://jobs.ashbyhq.com/Lambda/b8e2ee33-2a7c-4fce-9908-688bfb05b297</link>
-<guid isPermaLink="false">314b5f431de456e4</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco Office (Fremont St), hybrid, manager, USD 297,000-440,000, via ashby</description>
-</item>
-<item>
 <title>Engineering Manager, HPC Deployments at Lambda</title>
 <link>https://jobs.ashbyhq.com/Lambda/b47d567c-f99a-4d0f-a128-8e6e42297ac5</link>
 <guid isPermaLink="false">a868b8c12a991990</guid>
@@ -244,13 +244,6 @@
 <guid isPermaLink="false">316475c94628495a</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote (United States), remote, manager, USD 225,000-250,000, via greenhouse</description>
-</item>
-<item>
-<title>Advanced Engineering Manager at May Mobility</title>
-<link>https://job-boards.greenhouse.io/maymobility/jobs/8941018002</link>
-<guid isPermaLink="false">9ff4b6f86110abe2</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Ann Arbor, MI - Hybrid, hybrid, manager, USD 120,000-120,000, via greenhouse</description>
 </item>
 <item>
 <title>Engineering Manager, Infrastructure Software at Lightning AI</title>
@@ -347,13 +340,6 @@
 <title>Senior Engineering Manager - Growth at Faire</title>
 <link>https://boards.greenhouse.io/faire/jobs/8976958002?gh_jid=8976958002</link>
 <guid isPermaLink="false">d006f440e58d9867</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Kitchener-Waterloo, ON; Toronto, ON, onsite, manager, USD 190,500-262,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Engineering Manager - Brand at Faire</title>
-<link>https://boards.greenhouse.io/faire/jobs/8943246002?gh_jid=8943246002</link>
-<guid isPermaLink="false">335de118b96058be</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Kitchener-Waterloo, ON; Toronto, ON, onsite, manager, USD 190,500-262,000, via greenhouse</description>
 </item>
@@ -706,6 +692,13 @@
 <guid isPermaLink="false">45402ccc68ffed91</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, onsite, manager, USD 300,000-485,000, via ashby</description>
+</item>
+<item>
+<title>Senior Engineering Manager - Reliability at Mercury</title>
+<link>https://job-boards.greenhouse.io/mercury/jobs/6297109004</link>
+<guid isPermaLink="false">b44c51d1ab7479bf</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States, remote, manager, via greenhouse</description>
 </item>
 </channel>
 </rss>
