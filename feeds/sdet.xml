@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: sdet</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching sdet, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/sdet.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>SDET, Agentic AI (Desktop Apps) at Deepgram</title>
+<link>https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc</link>
+<guid isPermaLink="false">7ae2e14e5135444b</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>USA - Remote, remote, unknown, USD 180,000-250,000, via ashby</description>
+</item>
+<item>
+<title>Staff SDET at YugabyteDB</title>
+<link>https://job-boards.greenhouse.io/yugabyte/jobs/4733962006</link>
+<guid isPermaLink="false">461f9c3f2d88c3ef</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>India, onsite, staff, via greenhouse</description>
+</item>
+</channel>
+</rss>
