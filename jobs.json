@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:11:00+00:00",
+ "generated_at": "2026-12-28T11:08:35+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -84,9 +84,9 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 1666,
+  "jobs": 1659,
   "companies": 325,
-  "posted_last_7_days": 170
+  "posted_last_7_days": 164
  },
  "by_keyword": [
   {
@@ -95,11 +95,11 @@
   },
   {
    "keyword": "solutions architect",
-   "jobs": 146
+   "jobs": 145
   },
   {
    "keyword": "engineering manager",
-   "jobs": 103
+   "jobs": 101
   },
   {
    "keyword": "forward deployed engineer",
@@ -111,7 +111,7 @@
   },
   {
    "keyword": "solutions engineer",
-   "jobs": 57
+   "jobs": 56
   },
   {
    "keyword": "solution engineer",
@@ -194,15 +194,15 @@
    "jobs": 18
   },
   {
-   "keyword": "research scientist",
-   "jobs": 18
-  },
-  {
    "keyword": "network engineer",
    "jobs": 17
   },
   {
    "keyword": "field engineer",
+   "jobs": 16
+  },
+  {
+   "keyword": "research scientist",
    "jobs": 16
   },
   {
@@ -278,10 +278,6 @@
    "jobs": 4
   },
   {
-   "keyword": "devops engineer",
-   "jobs": 4
-  },
-  {
    "keyword": "qa engineer",
    "jobs": 4
   },
@@ -299,6 +295,10 @@
   },
   {
    "keyword": "cloud engineer",
+   "jobs": 3
+  },
+  {
+   "keyword": "devops engineer",
    "jobs": 3
   },
   {
@@ -28724,125 +28724,6 @@
    ],
    "source": "lever",
    "url": "https://jobs.lever.co/handoff/cfe98888-31fa-4a3d-9df7-5312abb6af8d"
-  },
-  {
-   "title": "DevOps Engineer",
-   "company": "Encord",
-   "location": "India",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "devops engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/encord/4028d589-6973-42ab-919d-4b8e625b4913"
-  },
-  {
-   "title": "Technical Solutions Engineer",
-   "company": "Stripe",
-   "location": "Singapore",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://stripe.com/jobs/search?gh_jid=8368656"
-  },
-  {
-   "title": "Staff Research Scientist - Foundation & World Models",
-   "company": "Datadog",
-   "location": "Paris, France",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "research scientist"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.datadoghq.com/detail/8385205/?gh_jid=8385205"
-  },
-  {
-   "title": "Staff Research Scientist - Post-Training for Observability Native Models",
-   "company": "Datadog",
-   "location": "Paris, France",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "research scientist"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200"
-  },
-  {
-   "title": "Solutions Architect, Metronome (Startups)",
-   "company": "Stripe",
-   "location": "Singapore",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://stripe.com/jobs/search?gh_jid=8338839"
-  },
-  {
-   "title": "Engineering Manager, Data Platform",
-   "company": "Sentry",
-   "location": "San Francisco, California",
-   "workplace": "hybrid",
-   "seniority": "manager",
-   "salary_min": 220000,
-   "salary_max": 400000,
-   "currency": "USD",
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "engineering manager"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/sentry/20f76384-83a0-4e49-b3d8-5bde14c7d0f2"
-  },
-  {
-   "title": "Engineering Manager, Infrastructure",
-   "company": "Sentry",
-   "location": "San Francisco, California",
-   "workplace": "hybrid",
-   "seniority": "manager",
-   "salary_min": 220000,
-   "salary_max": 400000,
-   "currency": "USD",
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "engineering manager"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/sentry/ad10ec02-e439-4e2b-9f2b-d32b5a8a4b7a"
   }
  ]
 }
