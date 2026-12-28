@@ -6,7 +6,21 @@
 <description>Newly seen roles matching security engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/security-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 08:04:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:03:38 +0000</lastBuildDate>
+<item>
+<title>Senior Security Engineer at Think Ahead</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489</link>
+<guid isPermaLink="false">ffad07d9c28d273b</guid>
+<pubDate>Fri, 25 Dec 2026 04:03:38 +0000</pubDate>
+<description>US Only, remote, senior, USD 135,000-165,000, via remoteok</description>
+</item>
+<item>
+<title>Senior Linux Security Engineer at eBay</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484</link>
+<guid isPermaLink="false">29c1187af251e5cb</guid>
+<pubDate>Fri, 25 Dec 2026 00:04:02 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
 <item>
 <title>Staff+ Security Engineer, Strategic Initiatives at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5515268008</link>
@@ -36,25 +50,11 @@
 <description>Palo Alto, CA, onsite, unknown, via lever</description>
 </item>
 <item>
-<title>Information Security Engineer - Infrastructure Security at Palantir</title>
-<link>https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784</link>
-<guid isPermaLink="false">e49b654a0f17d953</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, United Kingdom, hybrid, unknown, via lever</description>
-</item>
-<item>
 <title>Offensive Hardware Security Engineer, Platform Security at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5501536008</link>
 <guid isPermaLink="false">4ae9cadc5ee3b847</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Security Engineer, RF and Technical Surveillance Countermeasures at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5476579008</link>
-<guid isPermaLink="false">9fc8076dccc7c6a2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote-Friendly (Travel Required) | San Francisco, CA, remote, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Sr. Staff Product Security Engineer at Databricks</title>
@@ -167,20 +167,6 @@
 <guid isPermaLink="false">ef7ab77fbe71e163</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>India, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Data Security Engineer at Point72</title>
-<link>https://boards.greenhouse.io/point72/jobs/8932969002?gh_jid=8932969002</link>
-<guid isPermaLink="false">5be0bfa97fce6ac1</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, NY, onsite, unknown, USD 180,000-250,000, via greenhouse</description>
-</item>
-<item>
-<title>Endpoint Security Engineer, Technology at Point72</title>
-<link>https://boards.greenhouse.io/point72/jobs/8932968002?gh_jid=8932968002</link>
-<guid isPermaLink="false">fc0342c333e66c13</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, NY, onsite, unknown, USD 170,000-250,000, via greenhouse</description>
 </item>
 </channel>
 </rss>
