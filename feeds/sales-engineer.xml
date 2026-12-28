@@ -6,7 +6,21 @@
 <description>Newly seen roles matching sales engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sales-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:07:21 +0000</lastBuildDate>
+<item>
+<title>Sales Engineer at Firecrawl</title>
+<link>https://jobs.ashbyhq.com/firecrawl/d35c74ec-bd98-485f-81e7-663cfe2d5dc3</link>
+<guid isPermaLink="false">d3a3c6da30d08a98</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, USD 209,000-265,000, via ashby</description>
+</item>
+<item>
+<title>Sales Engineer at Complif</title>
+<link>https://jobs.ashbyhq.com/complif/e89c28c8-653b-4727-bb83-cef8d7708106</link>
+<guid isPermaLink="false">3aa92064dbe64638</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>Buenos Aires, hybrid, unknown, via ashby</description>
+</item>
 <item>
 <title>Enterprise Sales Engineer at Weaviate</title>
 <link>https://jobs.ashbyhq.com/weaviate/d385220c-1743-4e14-bc4b-c890bf036e1b</link>
