@@ -6,7 +6,21 @@
 <description>Newly seen roles matching field engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/field-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Staff Field Engineer | Canada | Remote at Grafana Labs</title>
+<link>https://job-boards.greenhouse.io/grafanalabs/jobs/6267173004</link>
+<guid isPermaLink="false">4651ee1e2a406568</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Canada (Remote), remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Staff Field Engineer | US | Remote at Grafana Labs</title>
+<link>https://job-boards.greenhouse.io/grafanalabs/jobs/6261289004</link>
+<guid isPermaLink="false">2e7f2f95a20c7686</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>United States (Remote), remote, staff, via greenhouse</description>
+</item>
 <item>
 <title>Director, Field Engineering – CustomerLake (AMER) at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002</link>
