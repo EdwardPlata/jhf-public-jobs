@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:32:31+00:00",
+ "generated_at": "2026-12-28T01:19:39+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -76,14 +76,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 882,
+  "jobs": 879,
   "companies": 162,
-  "posted_last_7_days": 81
+  "posted_last_7_days": 80
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 220
+   "jobs": 219
   },
   {
    "keyword": "solutions architect",
@@ -126,12 +126,12 @@
    "jobs": 23
   },
   {
-   "keyword": "member of technical staff",
-   "jobs": 19
-  },
-  {
    "keyword": "data scientist",
    "jobs": 18
+  },
+  {
+   "keyword": "member of technical staff",
+   "jobs": 17
   },
   {
    "keyword": "technical account manager",
@@ -166,11 +166,11 @@
    "jobs": 12
   },
   {
-   "keyword": "reliability engineer",
-   "jobs": 12
+   "keyword": "applied scientist",
+   "jobs": 11
   },
   {
-   "keyword": "applied scientist",
+   "keyword": "reliability engineer",
    "jobs": 11
   },
   {
@@ -234,10 +234,6 @@
    "jobs": 4
   },
   {
-   "keyword": "site reliability engineer",
-   "jobs": 4
-  },
-  {
    "keyword": "automation engineer",
    "jobs": 3
   },
@@ -255,6 +251,10 @@
   },
   {
    "keyword": "mechanical engineer",
+   "jobs": 3
+  },
+  {
+   "keyword": "site reliability engineer",
    "jobs": 3
   },
   {
@@ -15390,59 +15390,6 @@
    ],
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8354762"
-  },
-  {
-   "title": "Member of Technical Staff (Site Reliability Engineer, Search Crawler)",
-   "company": "Perplexity",
-   "location": "London",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "member of technical staff",
-    "reliability engineer",
-    "site reliability engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Perplexity/190962f1-a955-4690-8025-6943dcbf063c"
-  },
-  {
-   "title": "Member of Technical Staff (Web Access Engineer, Search Crawler)",
-   "company": "Perplexity",
-   "location": "London",
-   "workplace": "hybrid",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "member of technical staff"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Perplexity/f32bb0d4-fb91-4fa6-8d7d-bd1a70ce2836"
-  },
-  {
-   "title": "Senior Software Engineer, Government Products",
-   "company": "Robinhood",
-   "location": "Menlo Park, CA; New York, NY",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-13",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669"
   }
  ]
 }
