@@ -6,7 +6,28 @@
 <description>Newly seen roles matching customer engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/customer-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 16:03:58 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Customer Engineering Lead, Commercial at Hex</title>
+<link>https://jobs.ashbyhq.com/hex/bcd46902-43ff-4e40-ab1e-78acfedde639</link>
+<guid isPermaLink="false">601851c64e94e659</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote - US, remote, lead, USD 166,000-230,000, via ashby</description>
+</item>
+<item>
+<title>Customer Engineer at Hex</title>
+<link>https://jobs.ashbyhq.com/hex/977eca81-fdff-40f5-93df-8a0a1ffd56a8</link>
+<guid isPermaLink="false">f97788db62292104</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York, hybrid, unknown, USD 166,000-205,000, via ashby</description>
+</item>
+<item>
+<title>Customer Engineering Lead, Enterprise at Hex</title>
+<link>https://jobs.ashbyhq.com/hex/42ef0c8c-6ba4-4510-9e65-dc624f78044d</link>
+<guid isPermaLink="false">f01f54202c8bc280</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote - US, remote, lead, USD 204,000-256,000, via ashby</description>
+</item>
 <item>
 <title>Customer Engineering Manager at BrowserStack</title>
 <link>https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337</link>
