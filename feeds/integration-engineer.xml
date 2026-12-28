@@ -6,7 +6,56 @@
 <description>Newly seen roles matching integration engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/integration-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 00:03:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Advanced Systems Integration Engineer at Multiplylabs</title>
+<link>https://jobs.lever.co/multiplylabs/1a6cf0ff-dcf9-4199-9637-c56f93255f7d</link>
+<guid isPermaLink="false">0cb7e37a775a5389</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 110,000-150,000, via lever</description>
+</item>
+<item>
+<title>Spacecraft Integration Engineer at Turion Space</title>
+<link>https://jobs.ashbyhq.com/turion-space/953b6f5b-1258-439a-9918-03f0afcc64ca</link>
+<guid isPermaLink="false">eaf5f4a807bccf1d</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Irvine, CA, onsite, unknown, USD 100,000-150,000, via ashby</description>
+</item>
+<item>
+<title>Ground System Integration Engineer at Quindar</title>
+<link>https://jobs.ashbyhq.com/quindar/dc2a6404-1b39-4477-885a-0ce2efce69f5</link>
+<guid isPermaLink="false">794b147ce147bb9c</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Denver, CO, hybrid, unknown, USD 140,000-170,000, via ashby</description>
+</item>
+<item>
+<title>Senior Ground System Integration Engineer at Quindar</title>
+<link>https://jobs.ashbyhq.com/quindar/ada8bc6e-8d2b-4e64-a530-611307d94a8c</link>
+<guid isPermaLink="false">48e8ab1c66f583d8</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Denver, CO, hybrid, senior, USD 140,000-170,000, via ashby</description>
+</item>
+<item>
+<title>Sr. Mission Integration Engineer at Quindar</title>
+<link>https://jobs.ashbyhq.com/quindar/a28dd8b4-f90c-4a9c-945c-57536e5ce5b1</link>
+<guid isPermaLink="false">6e6c12fa9e5cb0fd</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Denver, CO, hybrid, senior, USD 150,000-180,000, via ashby</description>
+</item>
+<item>
+<title>Senior Robotics Integration Engineer at Charge Robotics</title>
+<link>https://jobs.ashbyhq.com/charge-robotics/c2dd1643-7e5f-49a7-b63c-b1effdc6ae10</link>
+<guid isPermaLink="false">ced9a14f0a756f20</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Leandro HQ, onsite, senior, USD 160,000-200,000, via ashby</description>
+</item>
+<item>
+<title>Payload Integration Engineer at Icarus</title>
+<link>https://job-boards.greenhouse.io/icarus/jobs/5482294008</link>
+<guid isPermaLink="false">36693f441b9711c7</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>El Segundo, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Finance Systems Integration Engineer at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5515771008</link>
