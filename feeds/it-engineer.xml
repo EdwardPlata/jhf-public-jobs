@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: it engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching it engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/it-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Cloud and Network Engineer, IT Engineering at Cribl</title>
+<link>https://jobs.ashbyhq.com/cribl/7ebdc494-66f6-4979-a7fa-cd682a8b624d</link>
+<guid isPermaLink="false">943c91167c360c5e</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>US - California, onsite, senior, USD 151,000-200,000, via ashby</description>
+</item>
+<item>
+<title>IT Engineering Lead at Labelbox</title>
+<link>https://job-boards.greenhouse.io/labelbox/jobs/5325096007</link>
+<guid isPermaLink="false">329b8ec8aa60859f</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco Bay Area, onsite, lead, via greenhouse</description>
+</item>
+</channel>
+</rss>
