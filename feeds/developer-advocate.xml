@@ -6,7 +6,21 @@
 <description>Newly seen roles matching developer advocate, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/developer-advocate.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Staff Developer Advocate at Pinecone</title>
+<link>https://jobs.ashbyhq.com/pinecone/4433b308-1ff4-4b5f-9184-810e5d9844f6</link>
+<guid isPermaLink="false">2c69ad95eca7a10e</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, remote, staff, USD 140,000-240,000, via ashby</description>
+</item>
+<item>
+<title>Senior Developer Advocate at Lancedb</title>
+<link>https://jobs.ashbyhq.com/lancedb/915fc2e1-a124-410e-b98b-8f56a06ca1ce</link>
+<guid isPermaLink="false">12155c7d629312c7</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>USA, remote, senior, USD 177,000-230,000, via ashby</description>
+</item>
 <item>
 <title>Staff Developer Advocate, Gaming Advertising at Discord</title>
 <link>https://job-boards.greenhouse.io/discord/jobs/8953922002</link>
