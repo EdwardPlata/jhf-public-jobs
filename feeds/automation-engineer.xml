@@ -6,7 +6,21 @@
 <description>Newly seen roles matching automation engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/automation-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Automation Engineer, IT at GitLab</title>
+<link>https://job-boards.greenhouse.io/gitlab/jobs/8974523002</link>
+<guid isPermaLink="false">79fa87917590d62e</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote, United States, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior IAM Automation Engineer (Okta) at Checkr</title>
+<link>https://job-boards.greenhouse.io/checkr/jobs/8506848</link>
+<guid isPermaLink="false">7c8adf35708aa82d</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, California, United States, onsite, senior, USD 137,000-137,000, via greenhouse</description>
+</item>
 <item>
 <title>QA Automation Engineer, Oracle ERP at Discord</title>
 <link>https://job-boards.greenhouse.io/discord/jobs/8987422002</link>
