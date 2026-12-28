@@ -6,7 +6,56 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 20:04:04 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:31:28 +0000</lastBuildDate>
+<item>
+<title>Full Stack Software Engineer at SkyCell AG</title>
+<link>https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530</link>
+<guid isPermaLink="false">420ba927939eb7b2</guid>
+<pubDate>Mon, 28 Dec 2026 00:31:28 +0000</pubDate>
+<description>remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Software Engineer Intern - Warsaw Security at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52</link>
+<guid isPermaLink="false">ac8a2d3f27b27a9d</guid>
+<pubDate>Thu, 24 Dec 2026 12:04:02 +0000</pubDate>
+<description>PL-Warsaw-Lixa C, onsite, intern, via ashby</description>
+</item>
+<item>
+<title>Software Engineer, BPA at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/8985348002?gh_jid=8985348002</link>
+<guid isPermaLink="false">3399e947164d29f9</guid>
+<pubDate>Thu, 24 Dec 2026 08:03:47 +0000</pubDate>
+<description>Bengaluru, India, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff Software Engineer - Backend at agiloft</title>
+<link>https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441</link>
+<guid isPermaLink="false">d3b697df03904106</guid>
+<pubDate>Thu, 24 Dec 2026 04:03:57 +0000</pubDate>
+<description>US Only, remote, staff, via remoteok</description>
+</item>
+<item>
+<title>Senior Staff Software Engineer (R14418) at Oportun</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447</link>
+<guid isPermaLink="false">010a6fb1e1d64a43</guid>
+<pubDate>Thu, 24 Dec 2026 04:03:57 +0000</pubDate>
+<description>Asia, remote, staff, via remoteok</description>
+</item>
+<item>
+<title>Principal Software Engineer Cloud Networking at Vultr</title>
+<link>https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450</link>
+<guid isPermaLink="false">9f84751b305a6941</guid>
+<pubDate>Thu, 24 Dec 2026 04:03:57 +0000</pubDate>
+<description>US Only, remote, principal, via remoteok</description>
+</item>
+<item>
+<title>Senior Software Engineer, Agentic Apps at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&amp;gh_jid=8507819</link>
+<guid isPermaLink="false">b1aafd85f07b1365</guid>
+<pubDate>Thu, 24 Dec 2026 00:04:36 +0000</pubDate>
+<description>Menlo Park, CA; New York, NY, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Staff Software Engineer, Network Primitives at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8470904</link>
@@ -92,41 +141,6 @@
 <description>Seattle, Washington, United States, onsite, senior, USD 192,000-240,000, via greenhouse</description>
 </item>
 <item>
-<title>Software Engineer II, Frontend (Banking) at Brex</title>
-<link>https://www.brex.com/careers/8939939002?gh_jid=8939939002</link>
-<guid isPermaLink="false">0497eb86b2ad1ba3</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Seattle, Washington, United States, onsite, unknown, USD 152,000-190,000, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II, Frontend (Banking) at Brex</title>
-<link>https://www.brex.com/careers/8939938002?gh_jid=8939938002</link>
-<guid isPermaLink="false">7777b7f019d757cf</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, California, United States, onsite, unknown, USD 152,000-190,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Frontend at Brex</title>
-<link>https://www.brex.com/careers/8935856002?gh_jid=8935856002</link>
-<guid isPermaLink="false">efa3478f41cd6ec2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>São Paulo, São Paulo, Brazil, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer, Internship - 2027 at Brex</title>
-<link>https://www.brex.com/careers/8935242002?gh_jid=8935242002</link>
-<guid isPermaLink="false">d42907bc3494ee8d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>São Paulo, São Paulo, Brazil, onsite, intern, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II, Frontend (Banking) at Brex</title>
-<link>https://www.brex.com/careers/8928935002?gh_jid=8928935002</link>
-<guid isPermaLink="false">9af07a9fed2914d5</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York, New York, United States, onsite, unknown, USD 152,000-190,000, via greenhouse</description>
-</item>
-<item>
 <title>Staff Software Engineer, Terminal Developer Productivity at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8474306</link>
 <guid isPermaLink="false">7706e60200f97c24</guid>
@@ -167,13 +181,6 @@
 <guid isPermaLink="false">bd0efe279113b8bd</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>London, United Kingdom, hybrid, unknown, via lever</description>
-</item>
-<item>
-<title>Software Engineer, Internship - Connectivity Platform and Product at Palantir</title>
-<link>https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e</link>
-<guid isPermaLink="false">f70e00b33472d49e</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Denver, CO, onsite, intern, via lever</description>
 </item>
 <item>
 <title>Full Stack Software Engineer - Sovereign AI Platform at Palantir</title>
@@ -274,30 +281,9 @@
 <description>Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY, remote, staff, via greenhouse</description>
 </item>
 <item>
-<title>Staff Software Engineer, Support Technology at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5478876008</link>
-<guid isPermaLink="false">87b59128e2e38386</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY | Seattle, WA, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff+ Software Engineer, Claude Design at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5477746008</link>
-<guid isPermaLink="false">eb1920c8755f8554</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, staff, via greenhouse</description>
-</item>
-<item>
 <title>Staff+ Software Engineer, Consumer at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5477652008</link>
 <guid isPermaLink="false">71bf9cd21c0e12a7</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff+ Software Engineer, Safeguards Evals at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5477379008</link>
-<guid isPermaLink="false">ceeee64e675de6ae</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, staff, via greenhouse</description>
 </item>
@@ -407,53 +393,11 @@
 <description>Remote UK, remote, senior, via greenhouse</description>
 </item>
 <item>
-<title>Senior Software Engineer, Backend (ML Training and Serving) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8201465003</link>
-<guid isPermaLink="false">0a86e0773a80438f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Canada, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend (ML Training and Serving) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8201463003</link>
-<guid isPermaLink="false">1e294c077501f0dd</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote US, remote, senior, via greenhouse</description>
-</item>
-<item>
 <title>Senior Software Engineer, Back-end (Fraud) at Affirm</title>
 <link>https://job-boards.greenhouse.io/affirm/jobs/8201459003</link>
 <guid isPermaLink="false">651c528dd79fb341</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Remote Poland, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Fullstack (International Accelerator) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8200180003</link>
-<guid isPermaLink="false">5702fe18f9cfc184</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Poland, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Fullstack (International Accelerator) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8200178003</link>
-<guid isPermaLink="false">78e1b52daa5c7b8f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Spain, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend (ML Feature Platform) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8199421003</link>
-<guid isPermaLink="false">29b857da47e7a64f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Canada, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend (ML Feature Platform) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8199419003</link>
-<guid isPermaLink="false">cd5434724db8214d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote US, remote, senior, via greenhouse</description>
 </item>
 <item>
 <title>Manager, Software Engineering at Affirm</title>
@@ -484,20 +428,6 @@
 <description>Remote UK, remote, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Senior Software Engineer, Backend at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8197334003</link>
-<guid isPermaLink="false">2b6ddfc319daa52d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote US, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Backend at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8197327003</link>
-<guid isPermaLink="false">f178938560fb7f44</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Canada, remote, senior, via greenhouse</description>
-</item>
-<item>
 <title>Software Engineer II, Backend at Affirm</title>
 <link>https://job-boards.greenhouse.io/affirm/jobs/8197317003</link>
 <guid isPermaLink="false">250486433050ac7c</guid>
@@ -524,13 +454,6 @@
 <guid isPermaLink="false">e15274cbb58fc716</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Remote US, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II, Fullstack (Contact Channels) at Affirm</title>
-<link>https://job-boards.greenhouse.io/affirm/jobs/8042371003</link>
-<guid isPermaLink="false">dee405fc0eea18d4</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote Canada, remote, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer - Threat and Abuse Defense at Databricks</title>
@@ -706,6 +629,83 @@
 <guid isPermaLink="false">d53890b743b0999a</guid>
 <pubDate>Fri, 18 Dec 2026 08:03:22 +0000</pubDate>
 <description>Asia, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Software Engineer, Software Engineer at Exponent</title>
+<link>https://news.ycombinator.com/item?id=50922007</link>
+<guid isPermaLink="false">19ffbb69989c3035</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Senior Software Engineer, Software Engineer, hybrid, senior, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer – AI Projects at Osean Labs K.K</title>
+<link>https://news.ycombinator.com/item?id=50916734</link>
+<guid isPermaLink="false">6b1bb2d86cc905ba</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (US), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer, Senior Software Engineer, Staff Software Engineer at SalesJack</title>
+<link>https://news.ycombinator.com/item?id=50914156</link>
+<guid isPermaLink="false">4a6ee459b831c7b3</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Software Engineer, Senior Software Engineer, Staff Software Engineer, hybrid, staff, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer &amp; Data Analyst at Affiliate Group</title>
+<link>https://news.ycombinator.com/item?id=50904562</link>
+<guid isPermaLink="false">717ede7efc97e5eb</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (US &amp; Canada), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer at Multifactor (YC F25</title>
+<link>https://news.ycombinator.com/item?id=50844602</link>
+<guid isPermaLink="false">bb305efa78cc7471</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>ONSITE, onsite, senior, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) at Taskdesk</title>
+<link>https://news.ycombinator.com/item?id=50841946</link>
+<guid isPermaLink="false">985e41877910e370</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>REMOTE (US or anywhere), remote, unknown, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer at Machina</title>
+<link>https://news.ycombinator.com/item?id=50828100</link>
+<guid isPermaLink="false">d490f80b4a263012</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, via hackernews</description>
+</item>
+<item>
+<title>Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Technical Product Owner at NetBird</title>
+<link>https://news.ycombinator.com/item?id=50827860</link>
+<guid isPermaLink="false">37a4df45a48d623f</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Senior/Staff Software Engineers (Backend, Networking, Frontend w/ design background), Technical Support Engineer, Technical Product Owner, hybrid, staff, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer — Remote — US Only — US Work Authorization Required</title>
+<link>https://news.ycombinator.com/item?id=50801938</link>
+<guid isPermaLink="false">8461283905740c3d</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>remote, unknown, USD 80,000-180,000, via hackernews</description>
+</item>
+<item>
+<title>Software Engineer (~3 YOE) at Aspire Fiber</title>
+<link>https://news.ycombinator.com/item?id=50797945</link>
+<guid isPermaLink="false">84116c0c1039fb8a</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>Moorpark / Santa Clarita, CA, onsite, unknown, via hackernews</description>
+</item>
+<item>
+<title>Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)</title>
+<link>https://news.ycombinator.com/item?id=50779278</link>
+<guid isPermaLink="false">7edbba54ed116456</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>remote, senior, via hackernews</description>
 </item>
 </channel>
 </rss>
