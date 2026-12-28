@@ -6,7 +6,14 @@
 <description>Newly seen roles matching software developer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-developer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Software Developer Intern at AON3D Careers</title>
+<link>https://job-boards.greenhouse.io/aon3d/jobs/4504702009</link>
+<guid isPermaLink="false">59de5379e6f813ef</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Montréal, Quebec, Canada, onsite, intern, via greenhouse</description>
+</item>
 <item>
 <title>Full-Stack Software Developer at Fortech Engineering</title>
 <link>https://news.ycombinator.com/item?id=50756603</link>
