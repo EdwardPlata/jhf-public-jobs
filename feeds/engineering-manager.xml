@@ -6,7 +6,14 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 20:04:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:04:20 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager, Trigger and Catalogue at GitLab</title>
+<link>https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521</link>
+<guid isPermaLink="false">a7f582ff4097b4ec</guid>
+<pubDate>Sat, 26 Dec 2026 04:04:20 +0000</pubDate>
+<description>UK Only, remote, manager, via remoteok</description>
+</item>
 <item>
 <title>Senior Engineering Manager at Robinhood</title>
 <link>https://boards.greenhouse.io/robinhood/jobs/8477123?t=gh_src=&amp;gh_jid=8477123</link>
@@ -92,30 +99,9 @@
 <description>N/A, onsite, manager, via greenhouse</description>
 </item>
 <item>
-<title>Engineering Manager - Internal Systems Automations Platform at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8352150</link>
-<guid isPermaLink="false">a70a07162619f6a2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Bengaluru, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager, Adaptive Pricing at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8350430</link>
-<guid isPermaLink="false">358619498c8ce228</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, manager, via greenhouse</description>
-</item>
-<item>
 <title>Engineering Manager, API Platform at Together AI</title>
 <link>https://job-boards.greenhouse.io/togetherai/jobs/5312346007</link>
 <guid isPermaLink="false">bcf326bae368e2ee</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, manager, USD 300,000-350,000, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager, Kubernetes Bare Metal Infrastructure at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5282211007</link>
-<guid isPermaLink="false">3a079f56beb1cf7a</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, onsite, manager, USD 300,000-350,000, via greenhouse</description>
 </item>
@@ -125,13 +111,6 @@
 <guid isPermaLink="false">4481adb1d25ddb9c</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, CA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Senior Engineering Manager, Kuwait at Scale AI</title>
-<link>https://job-boards.greenhouse.io/scaleai/jobs/4753437005</link>
-<guid isPermaLink="false">f9fea3e4f7b8ae75</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Kuwait City, Kuwait, onsite, manager, via greenhouse</description>
 </item>
 <item>
 <title>Senior Engineering Manager - Fraud at Mercury</title>
@@ -209,13 +188,6 @@
 <guid isPermaLink="false">730b1f1ef635b4e8</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, California, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager - Notebook Dataplane at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002</link>
-<guid isPermaLink="false">207a3f9e5ea26c99</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Mountain View, California, onsite, manager, via greenhouse</description>
 </item>
 <item>
 <title>Pre-sales Field Engineering Manager (Retail &amp; CPG) at Databricks</title>
@@ -337,32 +309,11 @@
 <description>Seattle, hybrid, manager, USD 401,000-445,000, via ashby</description>
 </item>
 <item>
-<title>Applied AI Engineering Manager, Startups | Core at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31</link>
-<guid isPermaLink="false">f3ec94db09a0dfc8</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, hybrid, manager, via ashby</description>
-</item>
-<item>
 <title>Engineering Manager, AI for Law at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5</link>
 <guid isPermaLink="false">610bbbb680636338</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, hybrid, manager, USD 401,000-445,000, via ashby</description>
-</item>
-<item>
-<title>Applied AI Engineering Manager, Startups | Greenfield at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b</link>
-<guid isPermaLink="false">3a5162609b828766</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Threat Detection and Response Engineering Manager at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea</link>
-<guid isPermaLink="false">668575e567e15598</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, manager, USD 401,000-510,000, via ashby</description>
 </item>
 <item>
 <title>Engineering Manager, Robotics Embedded Systems at Openai</title>
