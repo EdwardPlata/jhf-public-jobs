@@ -6,7 +6,21 @@
 <description>Newly seen roles matching production engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/production-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Production Engineer, Infrastructure at Mercor</title>
+<link>https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383</link>
+<guid isPermaLink="false">f97636d180f9bf89</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 160,000-500,000, via ashby</description>
+</item>
+<item>
+<title>Production Engineer at Clear Street</title>
+<link>https://job-boards.greenhouse.io/clearstreet/jobs/8485664</link>
+<guid isPermaLink="false">97a23843b0f336fb</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York, NY, onsite, unknown, USD 180,000-220,000, via greenhouse</description>
+</item>
 <item>
 <title>FinOps Specialist, Production Engineering at Ramp</title>
 <link>https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49</link>
