@@ -6,7 +6,70 @@
 <description>Newly seen roles matching research engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/research-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Staff ML Research Engineer, Training Performance at Twelve Labs</title>
+<link>https://jobs.ashbyhq.com/twelve-labs/909d1ab4-d1bf-47b4-a471-0b04ecaa5c9a</link>
+<guid isPermaLink="false">8bac0d9434e1d27c</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Seoul, South Korea, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>ML Research Engineer, Multimodal Embeddings &amp; Decision Models at Twelve Labs</title>
+<link>https://jobs.ashbyhq.com/twelve-labs/65acf67a-a9b5-4d69-9988-032bae6de486</link>
+<guid isPermaLink="false">544c67b4fb62b420</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Seoul, South Korea, hybrid, unknown, via ashby</description>
+</item>
+<item>
+<title>Staff ML Research Engineer, Multimodal Structure &amp; Marengo at Twelve Labs</title>
+<link>https://jobs.ashbyhq.com/twelve-labs/43cd6f40-e26f-426f-a611-0d05a83aa474</link>
+<guid isPermaLink="false">4144d26aa64fde5e</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Seoul, South Korea, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>Founding Research Engineer, Synthetic Data and Post-Training at Brettonai</title>
+<link>https://jobs.ashbyhq.com/brettonai/26419ad7-1ed2-4856-b8ca-dc1207be29a2</link>
+<guid isPermaLink="false">f6cf305f55e1883d</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, CA, onsite, unknown, USD 230,000-300,000, via ashby</description>
+</item>
+<item>
+<title>AI Research Engineer at Posthog</title>
+<link>https://jobs.ashbyhq.com/PostHog/8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3</link>
+<guid isPermaLink="false">6aca80ceefcee841</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Hybrid (UK), hybrid, unknown, via ashby</description>
+</item>
+<item>
+<title>Senior Threat Research Engineer, Security Factory: Threat Research at GitLab</title>
+<link>https://job-boards.greenhouse.io/gitlab/jobs/8937275002</link>
+<guid isPermaLink="false">9f1f99412914ba50</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote, Israel; Remote, Poland; Remote, United Kingdom, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Research Engineer, On-Device at AssemblyAI</title>
+<link>https://job-boards.greenhouse.io/assemblyai/jobs/4766170005</link>
+<guid isPermaLink="false">01cb6946241d32e6</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York City, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Research Engineer, Evaluations at AssemblyAI</title>
+<link>https://job-boards.greenhouse.io/assemblyai/jobs/4765046005</link>
+<guid isPermaLink="false">89a78fae2f52ef17</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Research Engineer, Performance at AssemblyAI</title>
+<link>https://job-boards.greenhouse.io/assemblyai/jobs/4765044005</link>
+<guid isPermaLink="false">3e8030f66811becd</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York City, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Staff+ Research Engineer, RL Data at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5509744008</link>
@@ -50,7 +113,7 @@
 <description>Founding Software Engineer, Research Engineer, onsite, unknown, via hackernews</description>
 </item>
 <item>
-<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at PostHog</title>
+<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at Posthog</title>
 <link>https://news.ycombinator.com/item?id=50720459</link>
 <guid isPermaLink="false">4018cc2c4a392905</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
