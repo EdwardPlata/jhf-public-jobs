@@ -6,7 +6,21 @@
 <description>Newly seen roles matching cloud engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/cloud-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 12:04:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Cloud Engineer - Product Metrics (EMEA Remote) at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632</link>
+<guid isPermaLink="false">b4ce8c2a17880292</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>The Netherlands, remote, senior, via ashby</description>
+</item>
+<item>
+<title>Senior Cloud Engineer - Product Metrics at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/80ce3e2e-bc01-403c-b836-043d1302feff</link>
+<guid isPermaLink="false">a61c568c5495111c</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Canada, remote, senior, CAD 155,000-230,000, via ashby</description>
+</item>
 <item>
 <title>Azure Cloud Engineer I at Rackspace</title>
 <link>https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280</link>
