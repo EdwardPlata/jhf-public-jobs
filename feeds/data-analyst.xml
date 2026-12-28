@@ -6,7 +6,28 @@
 <description>Newly seen roles matching data analyst, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-analyst.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Data Analyst at Handoff</title>
+<link>https://jobs.lever.co/handoff/9fbbd2b0-83cc-492d-b2a7-2b56563e61cb</link>
+<guid isPermaLink="false">30421091247cfdf5</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>São Paulo, hybrid, senior, via lever</description>
+</item>
+<item>
+<title>Senior Data Analyst at Phoenix</title>
+<link>https://jobs.ashbyhq.com/phoenix/ba46193d-db1a-4f01-b1af-e61fa31b3724</link>
+<guid isPermaLink="false">ae17c4d65020a5da</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Toronto, Ontario, onsite, senior, CAD 130,000-160,000, via ashby</description>
+</item>
+<item>
+<title>Data Analyst I at Flexport</title>
+<link>https://job-boards.greenhouse.io/flexport/jobs/8433187</link>
+<guid isPermaLink="false">ccd8b16e854b19fa</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Shanghai, China, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Software Engineer &amp; Data Analyst at Affiliate Group</title>
 <link>https://news.ycombinator.com/item?id=50904562</link>
