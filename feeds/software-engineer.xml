@@ -6,7 +6,35 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:07:21 +0000</lastBuildDate>
+<item>
+<title>Sr. Software Engineer - Console Core API at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a</link>
+<guid isPermaLink="false">25bff580e164e326</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>United States, remote, senior, USD 175,000-230,000, via ashby</description>
+</item>
+<item>
+<title>Staff Software Engineer - Billing &amp; Commerce at Lambda</title>
+<link>https://jobs.ashbyhq.com/Lambda/3b85e51c-2e57-4201-9d23-d151b4db6058</link>
+<guid isPermaLink="false">76d3bf3181482615</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>San Francisco Office (Fremont St), hybrid, staff, USD 230,000-465,000, via ashby</description>
+</item>
+<item>
+<title>Senior Software Engineer - Billing &amp; Payments Fraud at Lambda</title>
+<link>https://jobs.ashbyhq.com/Lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0</link>
+<guid isPermaLink="false">fe42a8003c77d5f6</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>San Francisco Office (Fremont St), hybrid, senior, USD 230,000-465,000, via ashby</description>
+</item>
+<item>
+<title>Software Engineer II, Real-Time Systems (Rust/C++) at Parallel Systems</title>
+<link>https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007</link>
+<guid isPermaLink="false">df6b4eb1f23087f1</guid>
+<pubDate>Mon, 28 Dec 2026 23:07:21 +0000</pubDate>
+<description>Los Angeles, CA, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Software Engineer | UI Platform at Jump Trading</title>
 <link>https://www.jumptrading.com/hr/job?gh_jid=8499282</link>
@@ -41,13 +69,6 @@
 <guid isPermaLink="false">80bfd09a0ed4a7b6</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Mountain View, California (HQ), onsite, staff, USD 235,030-235,030, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Performance at Nuro</title>
-<link>https://nuro.ai/careersitem?gh_jid=8386877</link>
-<guid isPermaLink="false">ba9f0a03640b04e6</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Mountain View, California (HQ), onsite, senior, USD 193,930-193,930, via greenhouse</description>
 </item>
 <item>
 <title>Senior Software Engineer at Zippi</title>
@@ -498,13 +519,6 @@
 <description>US, Canada or APAC, remote, senior, USD 180,000-250,000, via ashby</description>
 </item>
 <item>
-<title>Software Engineer at Govdash</title>
-<link>https://jobs.ashbyhq.com/govdash/911b41b3-c74a-44db-88ea-96cafb957466</link>
-<guid isPermaLink="false">36c7f56cf328059c</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York, onsite, unknown, USD 160,000-200,000, via ashby</description>
-</item>
-<item>
 <title>Senior Software Engineer, Production Support at Fieldguide</title>
 <link>https://jobs.ashbyhq.com/fieldguide/eb8b637c-d9cd-4b98-99e4-ea5113701473</link>
 <guid isPermaLink="false">1f62e09db6f57fd2</guid>
@@ -545,13 +559,6 @@
 <guid isPermaLink="false">f6376dcb7480c0f1</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote (Atlanta, Washington DC, San Francisco,, remote, unknown, USD 175,000-272,000, via ashby</description>
-</item>
-<item>
-<title>Senior Software Engineer, Finance at Curri</title>
-<link>https://jobs.ashbyhq.com/curri/5a27dfa8-ec99-4592-9e91-489d19ee0e53</link>
-<guid isPermaLink="false">fbefcac14de918e5</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote - United States, remote, senior, USD 185,000-215,000, via ashby</description>
 </item>
 <item>
 <title>Staff Software Engineer, Cribl Detect at Cribl</title>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">a81439ef354aefba</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Canada, remote, senior, via ashby</description>
-</item>
-<item>
-<title>Senior Software Engineer - Cloud Infrastructure at Clickhouse</title>
-<link>https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da</link>
-<guid isPermaLink="false">cc3fc241d5934fd7</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States, remote, senior, USD 150,000-230,000, via ashby</description>
 </item>
 </channel>
 </rss>
