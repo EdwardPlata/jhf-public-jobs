@@ -6,7 +6,21 @@
 <description>Newly seen roles matching android engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/android-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Android Engineer - Kotlin (m/f/d) at Voize</title>
+<link>https://jobs.ashbyhq.com/voize/7d693053-aac7-46cb-baf6-c3692fbe971e</link>
+<guid isPermaLink="false">1867c7269077af26</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Berlin, remote, senior, via ashby</description>
+</item>
+<item>
+<title>Senior Android Engineer - Poland (m/f/d) at Voize</title>
+<link>https://jobs.ashbyhq.com/voize/1c03cd42-2b34-47f9-bdec-c32db2d30a58</link>
+<guid isPermaLink="false">6e1df5a9ce768035</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Krakow, Poland, remote, senior, via ashby</description>
+</item>
 <item>
 <title>Android Engineer, Terminal, US at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8465328</link>
