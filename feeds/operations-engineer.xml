@@ -6,7 +6,14 @@
 <description>Newly seen roles matching operations engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/operations-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 03:00:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:31:28 +0000</lastBuildDate>
+<item>
+<title>Professional Services Technical Operations Engineer- Agentic AI (Remote) at CrowdStrike</title>
+<link>https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534</link>
+<guid isPermaLink="false">c3c1aaf9b45cdf9e</guid>
+<pubDate>Mon, 28 Dec 2026 00:31:28 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
 <item>
 <title>Technical Operations Engineer, Revenue at Stripe</title>
 <link>https://stripe.com/jobs/search?gh_jid=8379544</link>
@@ -48,13 +55,6 @@
 <guid isPermaLink="false">d92bc497cd9161f5</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco HQ, hybrid, unknown, USD 114,000-146,400, via ashby</description>
-</item>
-<item>
-<title>IT Operations Engineer, Application Support at Point72</title>
-<link>https://boards.greenhouse.io/point72/jobs/8923861002?gh_jid=8923861002</link>
-<guid isPermaLink="false">19bd67dd093790bd</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>London, UK, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
