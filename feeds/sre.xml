@@ -6,7 +6,42 @@
 <description>Newly seen roles matching sre, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sre.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Site Reliability Engineer (SRE) at Handoff</title>
+<link>https://jobs.lever.co/handoff/cfe98888-31fa-4a3d-9df7-5312abb6af8d</link>
+<guid isPermaLink="false">b75ca7e86abc0454</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>São Paulo, hybrid, unknown, via lever</description>
+</item>
+<item>
+<title>Senior Manager, SRE and Mesh Lab at Ditto</title>
+<link>https://jobs.ashbyhq.com/ditto/ebdd7d40-df8d-4082-a8a6-a6ec047039fb</link>
+<guid isPermaLink="false">c6558c30f95c78fc</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote (Atlanta, Washington DC, San Francisco,, remote, manager, USD 224,000-312,000, via ashby</description>
+</item>
+<item>
+<title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
+<link>https://job-boards.greenhouse.io/gitlab/jobs/8973240002</link>
+<guid isPermaLink="false">ce411ca36d240a3f</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote, Canada, remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
+<link>https://job-boards.greenhouse.io/gitlab/jobs/8973239002</link>
+<guid isPermaLink="false">19a17a0fcc6da368</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote, United Kingdom, remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
+<link>https://job-boards.greenhouse.io/gitlab/jobs/8932489002</link>
+<guid isPermaLink="false">03dfb7d48928b5db</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Remote, United States, remote, staff, via greenhouse</description>
+</item>
 <item>
 <title>Multiple Roles (SRE / Senior Engineer / Principal Engineer) at TransCore</title>
 <link>https://news.ycombinator.com/item?id=50813488</link>
@@ -36,7 +71,7 @@
 <description>Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA), remote, unknown, via hackernews</description>
 </item>
 <item>
-<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at PostHog</title>
+<title>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer at Posthog</title>
 <link>https://news.ycombinator.com/item?id=50720459</link>
 <guid isPermaLink="false">4018cc2c4a392905</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
