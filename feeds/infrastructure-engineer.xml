@@ -6,7 +6,56 @@
 <description>Newly seen roles matching infrastructure engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/infrastructure-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>Senior Robotics Infrastructure Engineer at Multiplylabs</title>
+<link>https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b</link>
+<guid isPermaLink="false">a6e998ab8a7bae0c</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, onsite, senior, USD 150,000-230,000, via lever</description>
+</item>
+<item>
+<title>Senior Infrastructure Engineer [Future Opening] at Webflow</title>
+<link>https://jobs.ashbyhq.com/webflow/01b00f28-8c54-4ced-84c4-6e7b3f0c6828</link>
+<guid isPermaLink="false">409c7a967bb31b28</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Argentina, remote, senior, via ashby</description>
+</item>
+<item>
+<title>Senior Infrastructure Engineer at Trm Labs</title>
+<link>https://jobs.ashbyhq.com/trm-labs/223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0</link>
+<guid isPermaLink="false">a8a319fb0e037e5a</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, California, onsite, senior, via ashby</description>
+</item>
+<item>
+<title>Senior ML Infrastructure Engineer at Tennr</title>
+<link>https://jobs.ashbyhq.com/tennr/f6252f64-3984-4c8b-a1fb-7fb156ec646c</link>
+<guid isPermaLink="false">e7106d6b25eca488</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York City Office, hybrid, senior, USD 200,000-220,000, via ashby</description>
+</item>
+<item>
+<title>Founding Infrastructure Engineer at Glimpse</title>
+<link>https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc</link>
+<guid isPermaLink="false">647b593487e1b819</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>NYC HQ, onsite, unknown, USD 160,000-190,000, via ashby</description>
+</item>
+<item>
+<title>Senior Cloud Data Infrastructure Engineer (US Remote) at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa</link>
+<guid isPermaLink="false">2c4beb101fb35806</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>United States, remote, senior, USD 150,000-230,000, via ashby</description>
+</item>
+<item>
+<title>Security &amp; Infrastructure Engineer at Pointone</title>
+<link>https://jobs.ashbyhq.com/PointOne/e57df388-58d1-41b5-b388-6b4ad41a6c57</link>
+<guid isPermaLink="false">46b71d186ebc2299</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>New York City, onsite, unknown, USD 160,000-220,000, via ashby</description>
+</item>
 <item>
 <title>Senior Infrastructure Engineer at Revieve</title>
 <link>https://news.ycombinator.com/item?id=50889573</link>
@@ -22,7 +71,7 @@
 <description>Madison, VA / Seattle, WA, onsite, unknown, via hackernews</description>
 </item>
 <item>
-<title>Distributed Data Infrastructure Engineer (Senior / Staff / Principal) at ClickHouse</title>
+<title>Distributed Data Infrastructure Engineer (Senior / Staff / Principal) at Clickhouse</title>
 <link>https://news.ycombinator.com/item?id=50733954</link>
 <guid isPermaLink="false">bcff8fb417ae041f</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
