@@ -6,7 +6,21 @@
 <description>Newly seen roles matching qa engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/qa-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 08:04:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<item>
+<title>QA Engineering Intern at Fours</title>
+<link>https://jobs.ashbyhq.com/fours/355c0538-6c93-4520-ad86-c8101ad56f4d</link>
+<guid isPermaLink="false">b9a775f662b5f2f0</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>Vancouver, BC, hybrid, intern, via ashby</description>
+</item>
+<item>
+<title>Cloud QA Engineer at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6</link>
+<guid isPermaLink="false">dafe81167698d516</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>The Netherlands, remote, unknown, via ashby</description>
+</item>
 <item>
 <title>Sr. Automation QA Engineer at Thomson Reuters</title>
 <link>https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357</link>
