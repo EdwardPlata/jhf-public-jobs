@@ -6,7 +6,63 @@
 <description>Newly seen roles matching ai engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/ai-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Staff Forward Deployed AI Engineer at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8304154</link>
+<guid isPermaLink="false">da72ec4bfac0d414</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bengaluru, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>AI Engineer at Makai Labs</title>
+<link>https://jobicy.com/jobs/172190-ai-engineer-10</link>
+<guid isPermaLink="false">06ce42298a9229f3</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 115,000-130,000, via jobicy</description>
+</item>
+<item>
+<title>AI Engineer, Customer Experience at Boulevard</title>
+<link>https://jobicy.com/jobs/172150-ai-engineer-customer-experience</link>
+<guid isPermaLink="false">f8864779aff5710a</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 112,700-175,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Applied AI Engineer at Playlab</title>
+<link>https://jobicy.com/jobs/171976-staff-applied-ai-engineer-3</link>
+<guid isPermaLink="false">094251cc747be95d</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 170,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. AI Engineer at 6sense</title>
+<link>https://jobicy.com/jobs/170950-sr-ai-engineer</link>
+<guid isPermaLink="false">0664cafbc471d497</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 179,400-248,120, via jobicy</description>
+</item>
+<item>
+<title>Senior AI Engineer - Talent at Trm Labs</title>
+<link>https://jobicy.com/jobs/170403-senior-ai-engineer-talent</link>
+<guid isPermaLink="false">97b83b18b6797fb9</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Brazil, USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Principal AI Engineer at Turing</title>
+<link>https://job-boards.greenhouse.io/turing/jobs/6299969004</link>
+<guid isPermaLink="false">a579056c61f48fdb</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York, New York, United States, onsite, principal, USD 220,000-250,000, via greenhouse</description>
+</item>
+<item>
+<title>Lead Finance AI Engineer at Attentive</title>
+<link>https://job-boards.greenhouse.io/attentive/jobs/4556622009</link>
+<guid isPermaLink="false">f2b652cdb26e24c4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York, NY (Hybrid), hybrid, lead, USD 148,000-222,000, via greenhouse</description>
+</item>
 <item>
 <title>Senior AI Engineer - Legal at Trm Labs</title>
 <link>https://jobs.ashbyhq.com/trm-labs/4bc7db79-7e58-4ece-86d8-062d2a790521</link>
@@ -20,20 +76,6 @@
 <guid isPermaLink="false">1e55544c665f333c</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>United States, remote, senior, via ashby</description>
-</item>
-<item>
-<title>Member of Technical Staff, Full-Stack AI Engineer/Researcher (Staff+ Level) at Parallel Bio</title>
-<link>https://jobs.ashbyhq.com/parallel-bio/63242b0a-8500-4def-bcaf-976a34cfe04c</link>
-<guid isPermaLink="false">c8e4b4cc582e85f1</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, CA, onsite, staff, via ashby</description>
-</item>
-<item>
-<title>Member of Technical Staff, Forward Deploy AI Engineer (Staff+ Level) at Parallel Bio</title>
-<link>https://jobs.ashbyhq.com/parallel-bio/4659ed7c-650b-4075-886b-4ff937a9c438</link>
-<guid isPermaLink="false">a9e0f8ce1280e8c0</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, CA, onsite, staff, via ashby</description>
 </item>
 <item>
 <title>AI Engineer - Cybersecurity at Cohere</title>
@@ -125,13 +167,6 @@
 <guid isPermaLink="false">a392070706ca13a4</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, CA | New York City, NY, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Engineer, Commercial at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5483945008</link>
-<guid isPermaLink="false">9c3b52c6c3e1fefc</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Manager, Applied AI Engineer Specialists at Anthropic</title>
@@ -260,25 +295,11 @@
 <description>Singapore, hybrid, unknown, via ashby</description>
 </item>
 <item>
-<title>Partner Applied AI Engineer, AWS at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0</link>
-<guid isPermaLink="false">e86af2eceaf3dcbb</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 197,000-278,000, via ashby</description>
-</item>
-<item>
 <title>Manager, Applied AI Engineering (SMB &amp; Mid-Market) at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85</link>
 <guid isPermaLink="false">9c4e6c9710d2838f</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, hybrid, manager, USD 251,000-335,000, via ashby</description>
-</item>
-<item>
-<title>Applied AI Engineer, Mid-Market Enterprise at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4</link>
-<guid isPermaLink="false">9de814cc642adf3a</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, mid, USD 211,000-278,000, via ashby</description>
 </item>
 <item>
 <title>Applied AI Engineer, Startups (Korean-speaking) at Openai</title>
