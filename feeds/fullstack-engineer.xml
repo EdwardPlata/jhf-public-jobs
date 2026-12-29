@@ -6,7 +6,14 @@
 <description>Newly seen roles matching fullstack engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/fullstack-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 03:56:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Fullstack Engineer at Dispatch</title>
+<link>https://jobicy.com/jobs/171500-fullstack-engineer-3</link>
+<guid isPermaLink="false">3b4287b6315863c0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
 <item>
 <title>Senior Fullstack Engineer at Grafana Labs</title>
 <link>https://news.ycombinator.com/item?id=50726835</link>
