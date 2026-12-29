@@ -6,7 +6,21 @@
 <description>Newly seen roles matching automation engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/automation-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Security Automation Engineer, AI &amp; Business Processes at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5319126007</link>
+<guid isPermaLink="false">85acadd8eabdd523</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - USA, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Manufacturing Automation Engineer, Core Manufacturing Technology at ŌURA</title>
+<link>https://job-boards.greenhouse.io/oura/jobs/4551570009</link>
+<guid isPermaLink="false">5821547f3e067b12</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Hybrid - San Francisco, California, hybrid, senior, via greenhouse</description>
+</item>
 <item>
 <title>Senior Automation Engineer, IT at GitLab</title>
 <link>https://job-boards.greenhouse.io/gitlab/jobs/8974523002</link>
@@ -34,13 +48,6 @@
 <guid isPermaLink="false">2ede67018bbd6824</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>Cape Coral / Fort Myers, FL (mostly in person, some remote), remote, unknown, via hackernews</description>
-</item>
-<item>
-<title>Senior Automation Engineer at Datadog</title>
-<link>https://careers.datadoghq.com/detail/8404061/?gh_jid=8404061</link>
-<guid isPermaLink="false">b264e0ae1f711fdb</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, New York, USA, onsite, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
