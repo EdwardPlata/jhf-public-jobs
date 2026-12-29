@@ -6,7 +6,14 @@
 <description>Newly seen roles matching support engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/support-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<item>
+<title>Support Engineer at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&amp;gh_jid=8521254</link>
+<guid isPermaLink="false">5dd68b85e1df8979</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Senior API Support Engineer at BILL</title>
 <link>https://www.bill.com/job?6270621004&amp;gh_jid=6270621004</link>
