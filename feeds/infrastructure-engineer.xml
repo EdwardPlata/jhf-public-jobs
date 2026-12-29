@@ -6,20 +6,20 @@
 <description>Newly seen roles matching infrastructure engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/infrastructure-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Staff Observability Infrastructure Engineer at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359929</link>
+<guid isPermaLink="false">befbd385909bc5cd</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>San Francisco, CA, United States, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>Senior Robotics Infrastructure Engineer at Multiplylabs</title>
 <link>https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b</link>
 <guid isPermaLink="false">a6e998ab8a7bae0c</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>San Francisco, onsite, senior, USD 150,000-230,000, via lever</description>
-</item>
-<item>
-<title>Senior Infrastructure Engineer [Future Opening] at Webflow</title>
-<link>https://jobs.ashbyhq.com/webflow/01b00f28-8c54-4ced-84c4-6e7b3f0c6828</link>
-<guid isPermaLink="false">409c7a967bb31b28</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Argentina, remote, senior, via ashby</description>
 </item>
 <item>
 <title>Senior ML Infrastructure Engineer at Tennr</title>
@@ -83,13 +83,6 @@
 <guid isPermaLink="false">b036dd9b5c9dad28</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>IN-Pune, onsite, senior, via ashby</description>
-</item>
-<item>
-<title>Machine Learning Infrastructure Engineer, Technology at Point72</title>
-<link>https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002</link>
-<guid isPermaLink="false">07fcd023eccc80c9</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, NY, onsite, unknown, USD 180,000-300,000, via greenhouse</description>
 </item>
 </channel>
 </rss>
