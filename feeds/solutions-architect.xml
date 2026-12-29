@@ -6,13 +6,356 @@
 <description>Newly seen roles matching solutions architect, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/solutions-architect.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Solutions Architect, Onchain Compliance - EMEA at Trm Labs</title>
-<link>https://jobs.ashbyhq.com/trm-labs/a96388b0-9e55-40f2-9f02-1979d4be5955</link>
-<guid isPermaLink="false">e06b204639d935e9</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>EMEA, remote, unknown, via ashby</description>
+<title>Senior Solutions Architect (Modernization Specialist) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8500971</link>
+<guid isPermaLink="false">d25b0a4cedb9a5b6</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Singapore, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Manager, Solutions Architecture at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8500534</link>
+<guid isPermaLink="false">35bfdaa638a94a13</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Singapore, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect - Dutch Speaking at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8487846</link>
+<guid isPermaLink="false">43f399b3a6eb88c6</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Barcelona, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect (Thai Speaking) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8486834</link>
+<guid isPermaLink="false">122be23adfb8760c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Malaysia, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484559</link>
+<guid isPermaLink="false">616dedbe896651b1</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bengaluru, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484523</link>
+<guid isPermaLink="false">14e6cf955e18e943</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bengaluru, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect, Modernization Specialist at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484352</link>
+<guid isPermaLink="false">636d8a3e4efd3301</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Hong Kong; Singapore; Sydney, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484337</link>
+<guid isPermaLink="false">8583163465e21ae0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Hyderabad, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484336</link>
+<guid isPermaLink="false">6e9f278803e2d18f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Singapore, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8484154</link>
+<guid isPermaLink="false">8372a9df8446c72b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Dubai, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8476006</link>
+<guid isPermaLink="false">223a83d04bfed78d</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mumbai, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Solutions Architecture at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8474780</link>
+<guid isPermaLink="false">bb723e957e79356e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Denver; Los Angeles; Seattle, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8469970</link>
+<guid isPermaLink="false">9661abd1f2c14eef</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Boston, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Solutions Architecture at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8468178</link>
+<guid isPermaLink="false">72ef808f9b28c492</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York City, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Solutions Architecture at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8467596</link>
+<guid isPermaLink="false">ade766924660c4b2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mumbai, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8464412</link>
+<guid isPermaLink="false">649f77db0a28bda8</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Austin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8464409</link>
+<guid isPermaLink="false">6b605ab0d73de0ca</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Toronto, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect (Pre-Sales) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8463009</link>
+<guid isPermaLink="false">81c001c085b9bc0e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Detroit, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8457358</link>
+<guid isPermaLink="false">b7152751881aeddd</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Denver, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8457355</link>
+<guid isPermaLink="false">d658715298ad5c6f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Seattle, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8457293</link>
+<guid isPermaLink="false">d435352913f4c494</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Columbus, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect (Search &amp; AI) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8456801</link>
+<guid isPermaLink="false">2befe6ac5f339e18</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Barcelona, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8447090</link>
+<guid isPermaLink="false">df0f718940b357ec</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Chicago, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Associate Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8447084</link>
+<guid isPermaLink="false">a4d15b76c0f45356</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Dublin, Ireland, onsite, entry, via greenhouse</description>
+</item>
+<item>
+<title>Associate Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8447081</link>
+<guid isPermaLink="false">1b52a2586ebb0a77</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Barcelona, onsite, entry, via greenhouse</description>
+</item>
+<item>
+<title>Advisory Solutions Architect, Public Sector at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8446433</link>
+<guid isPermaLink="false">cad1c82434756561</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Tysons, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect (Search and AI Specialist) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8446335</link>
+<guid isPermaLink="false">443b735ddfe6fe72</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>California, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Associate Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8443438</link>
+<guid isPermaLink="false">25969e8553f362d6</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Boston, onsite, entry, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8443331</link>
+<guid isPermaLink="false">62f167e1993ac223</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Gurugram, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect - (Real-Time Analytics Specialist) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8438421</link>
+<guid isPermaLink="false">949dcd4eda5227b8</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Great Britain; London, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8433616</link>
+<guid isPermaLink="false">1d2ed28bd0c9cf72</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Madrid, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect - Dutch Speaking at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8419377</link>
+<guid isPermaLink="false">26378041ed0459d5</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Dublin, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Solutions Architecture at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8418985</link>
+<guid isPermaLink="false">7080e0ae74e62811</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bengaluru, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8418729</link>
+<guid isPermaLink="false">03cf9add7b96bf80</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mumbai, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect (Real Time Analytics) at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8413989</link>
+<guid isPermaLink="false">359f3924531bea6d</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York City, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8411768</link>
+<guid isPermaLink="false">97c2469a1855614c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mexico City, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at MongoDB</title>
+<link>https://www.mongodb.com/careers/job/?gh_jid=8398142</link>
+<guid isPermaLink="false">d1c04a64fffda035</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Sydney, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8500543&amp;gh_jid=8500543</link>
+<guid isPermaLink="false">c2fd688f389dde9a</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Germany, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect - Mexico City (Technical Presales) at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8495283&amp;gh_jid=8495283</link>
+<guid isPermaLink="false">cc24e37089b6b9ae</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mexico, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Solutions Architect at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8473408&amp;gh_jid=8473408</link>
+<guid isPermaLink="false">7f33f717a533862c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>South Africa, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Partner Solutions Architect at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8433032&amp;gh_jid=8433032</link>
+<guid isPermaLink="false">1ad2717de9bbb820</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Singapore, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Solutions Architect, Enterprise (Presales) at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8414777&amp;gh_jid=8414777</link>
+<guid isPermaLink="false">8f35e85653647221</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Observability Specialist Solutions Architect (pre-sales) at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8313433&amp;gh_jid=8313433</link>
+<guid isPermaLink="false">e9b7b8494978660a</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Barcelona, Spain, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at Lovable</title>
+<link>https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c</link>
+<guid isPermaLink="false">90348ae8e4ef3ef9</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>San Francisco, hybrid, unknown, USD 181,000-246,500, via ashby</description>
+</item>
+<item>
+<title>Digital Solutions Architect at Oddball</title>
+<link>https://jobicy.com/jobs/172955-digital-solutions-architect</link>
+<guid isPermaLink="false">a3c58332115ff32b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-215,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Architect at Inngest</title>
+<link>https://jobicy.com/jobs/171071-solutions-architect-9</link>
+<guid isPermaLink="false">d813d52ebe58c25c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 160,000-190,000, via jobicy</description>
+</item>
+<item>
+<title>Manager, Solutions Architecture | East Coast | Remote at Grafana Labs</title>
+<link>https://jobicy.com/jobs/170974-manager-solutions-architecture-east-coast-remote</link>
+<guid isPermaLink="false">351f6e6fafbbab0f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, manager, USD 184,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Systems Administrator / Solutions Architect at van den Boom &amp; Associates</title>
+<link>https://jobicy.com/jobs/170829-systems-administrator-solutions-architect</link>
+<guid isPermaLink="false">c6a703a951080867</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Staff Solutions Architect at ŌURA</title>
+<link>https://job-boards.greenhouse.io/oura/jobs/4551497009</link>
+<guid isPermaLink="false">223f991f2bbdb686</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - United States, remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at Attentive</title>
+<link>https://job-boards.greenhouse.io/attentive/jobs/4555716009</link>
+<guid isPermaLink="false">b5fcae9ce7513dcb</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York, NY (Hybrid), hybrid, unknown, USD 108,000-162,000, via greenhouse</description>
 </item>
 <item>
 <title>Director, Solutions Architecture at Temporal</title>
@@ -29,13 +372,6 @@
 <description>Australia (Remote), remote, staff, AUD 193,200-253,575, via ashby</description>
 </item>
 <item>
-<title>Staff Solutions Architect, Enterprise at Temporal</title>
-<link>https://jobs.ashbyhq.com/temporal/9fdeb012-fe33-4ef7-8ea3-6e76b0ebfdd4</link>
-<guid isPermaLink="false">1fd49a4ad8b0d3af</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States (Remote), remote, staff, USD 168,000-220,000, via ashby</description>
-</item>
-<item>
 <title>Manager, Solutions Architecture at Temporal</title>
 <link>https://jobs.ashbyhq.com/temporal/6b4e4186-d480-4e8d-8897-c068b7240d82</link>
 <guid isPermaLink="false">a529c64397bbce74</guid>
@@ -48,20 +384,6 @@
 <guid isPermaLink="false">4e01bc7295fcdc49</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>London, England, remote, unknown, GBP 86,800-113,925, via ashby</description>
-</item>
-<item>
-<title>Senior Solutions Architect, Commercial at Temporal</title>
-<link>https://jobs.ashbyhq.com/temporal/4fb93fe2-4784-4ef9-89bd-eee7d737b2dc</link>
-<guid isPermaLink="false">a331ad5815d12986</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States (Remote), remote, senior, USD 140,000-183,750, via ashby</description>
-</item>
-<item>
-<title>Staff Solutions Architect, Digital Native at Temporal</title>
-<link>https://jobs.ashbyhq.com/temporal/2826eeb7-ea72-4115-914a-73bf7bd98142</link>
-<guid isPermaLink="false">8778f44bbe18cbe6</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States (Remote), remote, staff, USD 168,000-220,000, via ashby</description>
 </item>
 <item>
 <title>Senior Solutions Architect, Scale at Temporal</title>
@@ -202,13 +524,6 @@
 <guid isPermaLink="false">8318ff121c60d1d2</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Austin, Texas, remote, manager, via ashby</description>
-</item>
-<item>
-<title>Revenue Strategy &amp; Operations Manager (Solutions Architects) at Baseten</title>
-<link>https://jobs.ashbyhq.com/baseten/daaaa311-600a-4cb5-a21b-35614a4ba282</link>
-<guid isPermaLink="false">866cfd30a39bd28c</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, hybrid, manager, USD 185,000-235,000, via ashby</description>
 </item>
 <item>
 <title>Partner Solutions Architect at Baseten</title>
@@ -386,326 +701,11 @@
 <description>Remote, remote, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Solutions Architect - SLED (East) at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8941364002</link>
-<guid isPermaLink="false">15475d42ed79361f</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, United States, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - Federal at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8940485002</link>
-<guid isPermaLink="false">4d41a5bd371fbda7</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, United States, remote, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Solutions Architect at Algolia</title>
 <link>https://job-boards.greenhouse.io/algolia/jobs/6279733004</link>
 <guid isPermaLink="false">1a28b66944b6af5b</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote - France, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Manager, Delivery Solutions Architects at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8982361002</link>
-<guid isPermaLink="false">adb3a0dfa80026c3</guid>
-<pubDate>Thu, 24 Dec 2026 04:03:57 +0000</pubDate>
-<description>Tokyo, Japan, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - Israel at Clickhouse</title>
-<link>https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413</link>
-<guid isPermaLink="false">6e18248bdc6400f8</guid>
-<pubDate>Wed, 23 Dec 2026 16:04:01 +0000</pubDate>
-<description>EMEA, remote, unknown, via remoteok</description>
-</item>
-<item>
-<title>Specialist Solutions Architect - Data Engineering &amp; Warehousing (Financial Services) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002</link>
-<guid isPermaLink="false">5a923ab23c9bd5d4</guid>
-<pubDate>Wed, 23 Dec 2026 12:03:43 +0000</pubDate>
-<description>United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002</link>
-<guid isPermaLink="false">032aa804040d7ddf</guid>
-<pubDate>Wed, 23 Dec 2026 08:03:53 +0000</pubDate>
-<description>India, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Product Solutions Architect - Events Management at Veeva Systems</title>
-<link>https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390</link>
-<guid isPermaLink="false">e10037c0d05f43af</guid>
-<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
-<description>US Only, remote, unknown, via remoteok</description>
-</item>
-<item>
-<title>Sr. Specialist Solutions Architect - AI Natives at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002</link>
-<guid isPermaLink="false">a7064dac68b89fb3</guid>
-<pubDate>Wed, 23 Dec 2026 04:03:34 +0000</pubDate>
-<description>Remote - California; San Francisco, California; West Coast - United States, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Solutions Architect - Strat Media at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8994323002</link>
-<guid isPermaLink="false">e2332850833ef9a2</guid>
-<pubDate>Wed, 23 Dec 2026 00:04:28 +0000</pubDate>
-<description>Northeast - United States, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (China Market) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8486944</link>
-<guid isPermaLink="false">1bae2c4b618e56ae</guid>
-<pubDate>Tue, 22 Dec 2026 12:03:50 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Solutions Architect at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002</link>
-<guid isPermaLink="false">7db1873ad257ed8b</guid>
-<pubDate>Tue, 22 Dec 2026 12:03:50 +0000</pubDate>
-<description>London, United Kingdom, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (Southeast Asia) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8505825</link>
-<guid isPermaLink="false">769e788a8ea1471d</guid>
-<pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Platforms (Spanish Fluency) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8488438</link>
-<guid isPermaLink="false">bb482939713fea28</guid>
-<pubDate>Mon, 21 Dec 2026 19:28:54 +0000</pubDate>
-<description>Madrid, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - United Kingdom at Clickhouse</title>
-<link>https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156</link>
-<guid isPermaLink="false">0469bdf81bdddf5c</guid>
-<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
-<description>UK Only, remote, unknown, via remoteok</description>
-</item>
-<item>
-<title>Solutions Architect - Sweden at Clickhouse</title>
-<link>https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138</link>
-<guid isPermaLink="false">37003eae987689cd</guid>
-<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
-<description>Europe, remote, unknown, via remoteok</description>
-</item>
-<item>
-<title>Commercial Solutions Architect - United Kingdom at Clickhouse</title>
-<link>https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144</link>
-<guid isPermaLink="false">bc96755faafecbe9</guid>
-<pubDate>Sat, 19 Dec 2026 19:41:51 +0000</pubDate>
-<description>UK Only, remote, unknown, via remoteok</description>
-</item>
-<item>
-<title>Senior Solutions Architect at Brex</title>
-<link>https://www.brex.com/careers/8971423002?gh_jid=8971423002</link>
-<guid isPermaLink="false">f9fb4e25973f7479</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Vancouver, British Columbia, Canada, onsite, senior, USD 170,400-213,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Architect at Brex</title>
-<link>https://www.brex.com/careers/8971415002?gh_jid=8971415002</link>
-<guid isPermaLink="false">bf8b882d76a63f5b</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Seattle, Washington, United States, onsite, senior, USD 192,552-240,690, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Architect at Brex</title>
-<link>https://www.brex.com/careers/8971408002?gh_jid=8971408002</link>
-<guid isPermaLink="false">4e9b44868b57e525</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, California, United States, onsite, senior, USD 192,552-240,690, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Architect at Brex</title>
-<link>https://www.brex.com/careers/8971403002?gh_jid=8971403002</link>
-<guid isPermaLink="false">4fbad80b705bf363</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York, New York, United States, onsite, senior, USD 192,552-240,690, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Money Management at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8467496</link>
-<guid isPermaLink="false">230d0ee713e024e9</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>NYC, SF, Chi, Remote, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Partner Solutions Architect at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8465131</link>
-<guid isPermaLink="false">b132a83de2eca1d1</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Program Manager, Solutions Architecture (Product Interlock) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8465119</link>
-<guid isPermaLink="false">7142e6371b0d3cd2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>USA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Platforms at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8396176</link>
-<guid isPermaLink="false">ed10a7bacc77ab00</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dublin, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Payments at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8393544</link>
-<guid isPermaLink="false">1806d5cf944d4146</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>LOCATION, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, Enterprise, UK at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8336697</link>
-<guid isPermaLink="false">83d3bb47a36a72cb</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Tax at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8331459</link>
-<guid isPermaLink="false">c1c7f9c4d2e15b29</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>AMER, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Billing at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8146604</link>
-<guid isPermaLink="false">649c1eb9aa7cc5d2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>AMER, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect, Crypto &amp; Stablecoin at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8144172</link>
-<guid isPermaLink="false">4d1abfbbd9636469</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>US-NY, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Global Head of Specialist Solutions Architecture, Money Management at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8024026</link>
-<guid isPermaLink="false">78c0f98295dc5782</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>USA, onsite, executive, via greenhouse</description>
-</item>
-<item>
-<title>Partner Solutions Architect at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5305527007</link>
-<guid isPermaLink="false">34d639fac2a92aad</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 260,000, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect, East at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5300712007</link>
-<guid isPermaLink="false">afe686b09ec05c1c</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York, NY, onsite, unknown, USD 300,000, via greenhouse</description>
-</item>
-<item>
-<title>Manager, Solutions Architect at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5300653007</link>
-<guid isPermaLink="false">15a346fb7dc730d1</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Senior Director, Solutions Architecture &amp; Advisory, Enterprise GTM at Scale AI</title>
-<link>https://job-boards.greenhouse.io/scaleai/jobs/4758383005</link>
-<guid isPermaLink="false">a2637b616270c5c8</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA; New York, NY, onsite, director, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (Pre-sales) - Utilities/ Energy at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002</link>
-<guid isPermaLink="false">e8b1ec4c91823aaf</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Tokyo, Japan, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Delivery Solutions Architect at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002</link>
-<guid isPermaLink="false">6b8fd88d23c89082</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Berlin, Germany; Munich, Germany, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect UAE at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002</link>
-<guid isPermaLink="false">d9e93c5110013cc2</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Dubai, United Arab Emirates, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - Public Sector (SLED) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002</link>
-<guid isPermaLink="false">82ff3248abdca995</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C., onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Manager, Delivery Solutions Architects at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002</link>
-<guid isPermaLink="false">1d8828c51cb15955</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Munich, Germany, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Solutions Architect at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002</link>
-<guid isPermaLink="false">404f590336341980</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Melbourne, Australia, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect - AWS Infrastructure &amp; AI Platform at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002</link>
-<guid isPermaLink="false">47ef28dde9180fa0</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect (Growth Accounts - All sectors) x 2 New Roles at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8952359002</link>
-<guid isPermaLink="false">d7ff0cbbc38ccca3</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, United Kingdom, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Specialist Solutions Architect - Azure Infrastructure &amp; AI Platform at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8952028002</link>
-<guid isPermaLink="false">c86fa35a8c2fa161</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - Games at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002</link>
-<guid isPermaLink="false">1182285b2e7709af</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>California, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect - Games at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002</link>
-<guid isPermaLink="false">cf27cac898b90f4c</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Washington, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
