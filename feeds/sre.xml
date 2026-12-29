@@ -6,7 +6,14 @@
 <description>Newly seen roles matching sre, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sre.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<item>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
+<link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
+<guid isPermaLink="false">045197b1ccfc90dc</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, manager, USD 190,000-211,000, via jobicy</description>
+</item>
 <item>
 <title>Senior Software Engineer, Cloud Infrastructure / SRE at Oscar</title>
 <link>https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre</link>
