@@ -6,20 +6,90 @@
 <description>Newly seen roles matching data engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Director of Data Engineering at Arcadia</title>
+<link>https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06</link>
+<guid isPermaLink="false">ddf5126782a753d7</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote (USA), remote, director, USD 200,000-240,000, via lever</description>
+</item>
+<item>
+<title>Senior Data Engineer, Marketing Intelligence at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8447534&amp;gh_jid=8447534</link>
+<guid isPermaLink="false">32a68f88e562c5f0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Costa Rica, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Data Engineer at Oddball</title>
+<link>https://jobicy.com/jobs/172948-data-engineer</link>
+<guid isPermaLink="false">1cb785416d179e82</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 100,000-130,000, via jobicy</description>
+</item>
+<item>
+<title>Data Engineering Intern at Wurl</title>
+<link>https://jobicy.com/jobs/171807-data-engineering-intern-3</link>
+<guid isPermaLink="false">3e342bed5336ae43</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, USA, remote, intern, via jobicy</description>
+</item>
+<item>
+<title>Staff Data Engineer at BetterHelp</title>
+<link>https://jobicy.com/jobs/171465-staff-data-engineer-7</link>
+<guid isPermaLink="false">ea6bfb62e47d7d0a</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 180,000-240,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Data Engineer at Socure</title>
+<link>https://jobicy.com/jobs/171353-senior-data-engineer-16</link>
+<guid isPermaLink="false">edfcf8481a44bf97</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 160,000-195,000, via jobicy</description>
+</item>
+<item>
+<title>Data Engineering Intern at ANGI</title>
+<link>https://jobicy.com/jobs/170963-data-engineering-intern-2</link>
+<guid isPermaLink="false">b133eb02d7bd0b66</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, intern, via jobicy</description>
+</item>
+<item>
+<title>Senior Data Engineer at SmithRx</title>
+<link>https://jobicy.com/jobs/170747-senior-data-engineer-15</link>
+<guid isPermaLink="false">94385ab41a12515f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 123,300-174,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Data Engineer, Ads Data (AI Native) at Life360</title>
+<link>https://jobicy.com/jobs/170711-senior-data-engineer-ads-data-ai-native-2</link>
+<guid isPermaLink="false">8ba2b8a7abc37aa8</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, USA, remote, senior, USD 146,500-192,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer - Data Engineering at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8218206003</link>
+<guid isPermaLink="false">cd3ccdd7b7cb71e9</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Auckland, NZ, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Data Engineer – Supply Chain at ŌURA</title>
+<link>https://job-boards.greenhouse.io/oura/jobs/4547314009</link>
+<guid isPermaLink="false">820d350619d06a53</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Hybrid - San Francisco, California, hybrid, senior, via greenhouse</description>
+</item>
 <item>
 <title>Data Engineer Intern at Weave</title>
 <link>https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8</link>
 <guid isPermaLink="false">fe14841c8caac8e6</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Weave - Headquarters (Lehi, UT), onsite, intern, via ashby</description>
-</item>
-<item>
-<title>Data Engineer at Pocket</title>
-<link>https://jobs.ashbyhq.com/pocket/565e93c5-4350-44f6-8a41-8fd432fea8f8</link>
-<guid isPermaLink="false">c0a4a0d1b80fc284</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 160,000-210,000, via ashby</description>
 </item>
 <item>
 <title>Senior Data Engineer at Metriport</title>
@@ -62,13 +132,6 @@
 <guid isPermaLink="false">890427e23065a78a</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Chicago, United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Data Engineering at Roblox</title>
-<link>https://careers.roblox.com/jobs/8366921?gh_jid=8366921</link>
-<guid isPermaLink="false">5629a5f2e3423fdd</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Mateo, CA, United States, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Specialist Solutions Architect - Data Engineering &amp; Warehousing (Financial Services) at Databricks</title>
