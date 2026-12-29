@@ -6,20 +6,90 @@
 <description>Newly seen roles matching support engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/support-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior API Support Engineer at BILL</title>
+<link>https://www.bill.com/job?6270621004&amp;gh_jid=6270621004</link>
+<guid isPermaLink="false">292e119b9fe499b2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, onsite, senior, USD 103,600-103,600, via greenhouse</description>
+</item>
+<item>
+<title>Senior Developer Support Engineer, Object Storage at Dropbox</title>
+<link>https://jobs.dropbox.com/listing/8430026?gh_jid=8430026</link>
+<guid isPermaLink="false">95847dafe30ebb02</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - Canada: Select locations, remote, senior, USD 163,200-163,200, via greenhouse</description>
+</item>
+<item>
+<title>Senior Developer Support Engineer, Object Storage at Dropbox</title>
+<link>https://jobs.dropbox.com/listing/8430025?gh_jid=8430025</link>
+<guid isPermaLink="false">5c93889674e7c88f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - US: Select locations, remote, senior, USD 182,500-182,500, via greenhouse</description>
+</item>
+<item>
+<title>Technical Support Engineer at Lovable</title>
+<link>https://jobs.ashbyhq.com/lovable/bfae376c-aafd-4ecd-9699-a787db5b8ef4</link>
+<guid isPermaLink="false">595ecc7581972267</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Stockholm, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Technical Support Engineer (APAC) at Lovable</title>
+<link>https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6</link>
+<guid isPermaLink="false">30d4dcd78e0499e2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote, remote, unknown, via ashby</description>
+</item>
+<item>
+<title>Technical Support Engineer - Mobile at Iterable</title>
+<link>https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca</link>
+<guid isPermaLink="false">52eef61e8c1ad509</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>REMOTE - US, remote, unknown, USD 80,000-110,000, via ashby</description>
+</item>
+<item>
+<title>Director, Support Engineering at Sanity</title>
+<link>https://jobicy.com/jobs/172545-director-support-engineering</link>
+<guid isPermaLink="false">4c1a8a2060068ec2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Europe, USA, remote, director, via jobicy</description>
+</item>
+<item>
+<title>Technical Support Engineer II – Channel Data Management (CDM) at Vendavo</title>
+<link>https://jobicy.com/jobs/171505-technical-support-engineer-ii-channel-data-management-cdm</link>
+<guid isPermaLink="false">bd42ea16854e37b2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Senior Technical Support Engineer, Performance &amp; Latency at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5327780007</link>
+<guid isPermaLink="false">8c7cea30328d44aa</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Escazu, CRI, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Premium Support Engineer at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5318256007</link>
+<guid isPermaLink="false">87e2e91b9777b868</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Tokyo, JPN, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Product Support Engineer at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5312563007</link>
+<guid isPermaLink="false">a60fc131023cc0d0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Tokyo, JPN, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Developer Support Engineer at Revenuecat</title>
 <link>https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43</link>
 <guid isPermaLink="false">ee035201e4aee751</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>APAC, remote, unknown, USD 118,000-118,000, via ashby</description>
-</item>
-<item>
-<title>Premium Support Engineer (Japan) at Replit</title>
-<link>https://jobs.ashbyhq.com/replit/f4254bd9-e155-4294-8239-6c2033e37136</link>
-<guid isPermaLink="false">4bb17cd4441a2913</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Hybrid - Japan, hybrid, unknown, via ashby</description>
 </item>
 <item>
 <title>Senior Support Engineer at Render</title>
@@ -41,13 +111,6 @@
 <guid isPermaLink="false">d57c37aabb3d1af6</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>India, remote, senior, via ashby</description>
-</item>
-<item>
-<title>Technical Support Engineer at Cribl</title>
-<link>https://jobs.ashbyhq.com/cribl/11ea7a21-aaeb-4908-9753-dc728b314e92</link>
-<guid isPermaLink="false">a5c691d9e0744949</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Netherlands, remote, unknown, EUR 64,500-85,000, via ashby</description>
 </item>
 <item>
 <title>Technical Support Engineer - EMEA at Clickhouse</title>
@@ -125,13 +188,6 @@
 <guid isPermaLink="false">5d2ce0cb4bb5a095</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>New York, NY, onsite, unknown, USD 160,000-230,000, via greenhouse</description>
-</item>
-<item>
-<title>Technical Support Engineer (Inference), India at Together AI</title>
-<link>https://job-boards.greenhouse.io/togetherai/jobs/5302660007</link>
-<guid isPermaLink="false">d45f7df66cebc2dc</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Pune or Bangalore, India, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>IT Support Engineer at Anthropic</title>
@@ -239,25 +295,11 @@
 <description>AU-Melbourne, onsite, senior, via ashby</description>
 </item>
 <item>
-<title>Cloud Support Engineer (Night Shift) at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/86da04ed-74b3-4cde-aa86-98cb580f63a6</link>
-<guid isPermaLink="false">43c771d0ad18f30a</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>IN-Pune, onsite, unknown, via ashby</description>
-</item>
-<item>
 <title>Senior Designated Support Engineer at Snowflake</title>
 <link>https://jobs.ashbyhq.com/snowflake/7417e7ab-8ad2-4968-ad4b-fac7406b5d5f</link>
 <guid isPermaLink="false">ebac30c5cd6091e1</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>US-WA-Bellevue, onsite, senior, USD 169,770-188,000, via ashby</description>
-</item>
-<item>
-<title>Staff Cloud Support Engineer at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/4799038a-dfcc-42e8-9595-abcbc91823be</link>
-<guid isPermaLink="false">7dabc43cc3b0e6cd</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>CN-Shanghai-WW, onsite, staff, via ashby</description>
 </item>
 <item>
 <title>Staff Cloud Support Engineer at Snowflake</title>
@@ -274,13 +316,6 @@
 <description>London Office, hybrid, unknown, GBP 55,355-65,524, via ashby</description>
 </item>
 <item>
-<title>Dedicated Support Engineering Lead at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/e0e05de8-e313-4249-bb84-2a44b2ed6d8e</link>
-<guid isPermaLink="false">db6c84715c86436e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, lead, USD 284,000-315,000, via ashby</description>
-</item>
-<item>
 <title>AI Support Engineer, Ads - San Francisco at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819</link>
 <guid isPermaLink="false">4dc199ae85c1858e</guid>
@@ -293,13 +328,6 @@
 <guid isPermaLink="false">b5cdec3dba18a6dc</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>Seoul, South Korea, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Director, Technical Support Engineering, Premier - EMEA at Datadog</title>
-<link>https://careers.datadoghq.com/detail/8393631/?gh_jid=8393631</link>
-<guid isPermaLink="false">536b96d274dd32aa</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Dublin, Ireland; Paris, France, onsite, director, via greenhouse</description>
 </item>
 <item>
 <title>Database Support Engineer at Point72</title>
