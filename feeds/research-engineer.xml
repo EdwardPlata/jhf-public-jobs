@@ -6,13 +6,97 @@
 <description>Newly seen roles matching research engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/research-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Staff ML Research Engineer, Training Performance at Twelve Labs</title>
-<link>https://jobs.ashbyhq.com/twelve-labs/909d1ab4-d1bf-47b4-a471-0b04ecaa5c9a</link>
-<guid isPermaLink="false">8bac0d9434e1d27c</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Seoul, South Korea, hybrid, staff, via ashby</description>
+<title>Principal Security Research Engineer, AI Security (Endpoint) at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8468914&amp;gh_jid=8468914</link>
+<guid isPermaLink="false">fc9a21b9b4b5bf83</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, onsite, principal, via greenhouse</description>
+</item>
+<item>
+<title>Research Engineer at Socket</title>
+<link>https://jobs.ashbyhq.com/socket/d594d791-b7d3-45f6-9b28-230a5aa71a6c</link>
+<guid isPermaLink="false">bc11ae72c9225aff</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, remote, unknown, via ashby</description>
+</item>
+<item>
+<title>Talent Recruiter, Research &amp; Engineering at Poolside</title>
+<link>https://jobs.ashbyhq.com/poolside/fa740aca-81fa-41ae-8818-b1aa26efc2c8</link>
+<guid isPermaLink="false">482c232579314d3e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote (EMEA), remote, unknown, via ashby</description>
+</item>
+<item>
+<title>Research Engineer - RL Infrastructure at Prime Intellect</title>
+<link>https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure</link>
+<guid isPermaLink="false">38e40d6d33e62c77</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-350,000, via jobicy</description>
+</item>
+<item>
+<title>Staff AI Research Engineer at Standard Bots</title>
+<link>https://jobicy.com/jobs/172075-staff-ai-research-engineer-2</link>
+<guid isPermaLink="false">c6f0c24c13b71bb2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 250,000-300,000, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer - Data Infrastructure at Elevenlabs</title>
+<link>https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2</link>
+<guid isPermaLink="false">31dce002abf17f1b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bulgaria, Poland, UK, USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer - Web Crawlers at Elevenlabs</title>
+<link>https://jobicy.com/jobs/171398-research-engineer-web-crawlers-2</link>
+<guid isPermaLink="false">0174c4eeec084f6b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bulgaria, Poland, UK, USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer - Pre-training at Prime Intellect</title>
+<link>https://jobicy.com/jobs/170928-research-engineer-pre-training</link>
+<guid isPermaLink="false">acc375b4d07e13e3</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-350,000, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer - Inference at Prime Intellect</title>
+<link>https://jobicy.com/jobs/170925-research-engineer-inference-2</link>
+<guid isPermaLink="false">077c3f906a3fa908</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-350,000, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer - Data and Evaluation at Prime Intellect</title>
+<link>https://jobicy.com/jobs/170921-research-engineer-data-and-evaluation</link>
+<guid isPermaLink="false">1db6d0462043f28c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-350,000, via jobicy</description>
+</item>
+<item>
+<title>Research Engineer / Scientist - Reinforcement Learning at Prime Intellect</title>
+<link>https://jobicy.com/jobs/170894-research-engineer-scientist-reinforcement-learning</link>
+<guid isPermaLink="false">3a3288948d46723b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-350,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Research Engineer, Epic Developer Assistant at Epic Games</title>
+<link>https://epicgames.com/careers/jobs/6296041004?gh_jid=6296041004</link>
+<guid isPermaLink="false">6d6277e116f98606</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>BLANK,BLANK,Multiple Locations, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Research Engineer, Epic Developer Assistant at Epic Games</title>
+<link>https://epicgames.com/careers/jobs/6295553004?gh_jid=6295553004</link>
+<guid isPermaLink="false">4606dc084c90d593</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Cary,North Carolina,United States, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>ML Research Engineer, Multimodal Embeddings &amp; Decision Models at Twelve Labs</title>
@@ -20,13 +104,6 @@
 <guid isPermaLink="false">544c67b4fb62b420</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Seoul, South Korea, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Staff ML Research Engineer, Multimodal Structure &amp; Marengo at Twelve Labs</title>
-<link>https://jobs.ashbyhq.com/twelve-labs/43cd6f40-e26f-426f-a611-0d05a83aa474</link>
-<guid isPermaLink="false">4144d26aa64fde5e</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Seoul, South Korea, hybrid, staff, via ashby</description>
 </item>
 <item>
 <title>Founding Research Engineer, Synthetic Data and Post-Training at Brettonai</title>
@@ -41,13 +118,6 @@
 <guid isPermaLink="false">6aca80ceefcee841</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Hybrid (UK), hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Senior Threat Research Engineer, Security Factory: Threat Research at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8937275002</link>
-<guid isPermaLink="false">9f1f99412914ba50</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, Israel; Remote, Poland; Remote, United Kingdom, remote, senior, via greenhouse</description>
 </item>
 <item>
 <title>Senior Research Engineer, On-Device at AssemblyAI</title>
@@ -92,20 +162,6 @@
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Research Engineer / Research Scientist, Finetuning at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5489567008</link>
-<guid isPermaLink="false">34b862c240df31ef</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY | Seattle, WA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Research Engineer, Beneficial Deployments at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5485188008</link>
-<guid isPermaLink="false">482040237cf85ce5</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Founding Software Engineer, Research Engineer at Scorecard</title>
 <link>https://news.ycombinator.com/item?id=50734973</link>
 <guid isPermaLink="false">1209501e06dce8d2</guid>
@@ -120,58 +176,9 @@
 <description>Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer, remote, unknown, via hackernews</description>
 </item>
 <item>
-<title>Research Engineer, Agentic Systems at Ramp</title>
-<link>https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697</link>
-<guid isPermaLink="false">9dbc941c30357062</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Remote (US), remote, unknown, USD 204,400-352,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer / Research Scientist - Post Training, Memory at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b</link>
-<guid isPermaLink="false">107db2e718ae37b2</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer/Research Scientist-Post Training, Proactivity at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa</link>
-<guid isPermaLink="false">b2beecda9ffe98ff</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals) at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281</link>
-<guid isPermaLink="false">17cfbd562dd63b55</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
 <title>Research Engineer/Research Scientist-Post Training, Consumer Agents at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8</link>
 <guid isPermaLink="false">d4b6b235f116a543</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer/Research Scientist- Post Training, Model Experience at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445</link>
-<guid isPermaLink="false">f09a3054a836c560</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer / Research Scientist, Human Flourishing at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef</link>
-<guid isPermaLink="false">5dae8be527f7e818</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Research Engineer / Research Scientist, Health at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948</link>
-<guid isPermaLink="false">bc4640226d48a1ee</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, onsite, unknown, USD 380,000-500,000, via ashby</description>
 </item>
