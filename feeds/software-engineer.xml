@@ -6,7 +6,14 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:07:57 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Infrastructure at Stream</title>
+<link>https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b</link>
+<guid isPermaLink="false">c126bbe0f0502ce1</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>Amsterdam office, hybrid, staff, via ashby</description>
+</item>
 <item>
 <title>Director, Software Engineering, Advertiser Experiences and Business Applications at Roku</title>
 <link>https://www.weareroku.com/jobs/8506800?gh_jid=8506800</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">4cf80df8373a2f6d</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Portugal, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8418954&amp;gh_jid=8418954</link>
-<guid isPermaLink="false">5a04769aa5d835a7</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Poland, onsite, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
