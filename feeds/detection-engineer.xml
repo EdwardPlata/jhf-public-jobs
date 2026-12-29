@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Open roles: detection engineer</title>
+<link>https://edwardplata.com/jobs</link>
+<description>Newly seen roles matching detection engineer, read from public job boards.</description>
+<language>en</language>
+<atom:link href="https://edwardplata.com/jobs/feeds/detection-engineer.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Sr. Manager, Platform and Detection Engineering at Coinbase</title>
+<link>https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808</link>
+<guid isPermaLink="false">dc28a124f60e9257</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - USA, remote, manager, via greenhouse</description>
+</item>
+<item>
+<title>Staff Detection Engineer at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5281290007</link>
+<guid isPermaLink="false">12e770779a8382ed</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA - Update Location, onsite, staff, via greenhouse</description>
+</item>
+</channel>
+</rss>
