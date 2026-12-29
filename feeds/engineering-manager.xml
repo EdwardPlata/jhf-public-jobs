@@ -6,7 +6,21 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<item>
+<title>Security Engineering Manager at SkySlope</title>
+<link>https://jobicy.com/jobs/173111-security-engineering-manager-2</link>
+<guid isPermaLink="false">b1abc06eb241cd64</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, manager, USD 180,000-200,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
+<link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
+<guid isPermaLink="false">045197b1ccfc90dc</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, manager, USD 190,000-211,000, via jobicy</description>
+</item>
 <item>
 <title>Engineering Manager II, Observability at Pinterest</title>
 <link>https://www.pinterestcareers.com/jobs/?gh_jid=8399949</link>
@@ -309,13 +323,6 @@
 <description>São Paulo/Belo Horizonte (Remote), remote, manager, USD 90,000-160,000, via ashby</description>
 </item>
 <item>
-<title>Senior Engineering Manager, Fabric at Ditto</title>
-<link>https://jobs.ashbyhq.com/ditto/e2fe7dd9-a56c-4f63-9b5b-26d4badb4dbb</link>
-<guid isPermaLink="false">603f489e73b6abe9</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote (Atlanta, Washington DC, San Francisco,, remote, manager, USD 220,000-269,000, via ashby</description>
-</item>
-<item>
 <title>Sales Engineering Manager, Central (Strategic) at Cribl</title>
 <link>https://jobs.ashbyhq.com/cribl/a890eefb-a820-4eb4-b43f-b1d4f3d904d1</link>
 <guid isPermaLink="false">e77860afa9c10ad7</guid>
@@ -554,13 +561,6 @@
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, manager, via greenhouse</description>
 </item>
 <item>
-<title>Engineering Manager, Cybersecurity Products at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5494120008</link>
-<guid isPermaLink="false">a68d2b62c87828ca</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, manager, via greenhouse</description>
-</item>
-<item>
 <title>Engineering Manager, Engineering Trust at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5492812008</link>
 <guid isPermaLink="false">df94b7f1962607d3</guid>
@@ -573,13 +573,6 @@
 <guid isPermaLink="false">b34b7ddd7f32afe9</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>Sunnyvale, California, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Engineering Manager - Notebook Foundations at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002</link>
-<guid isPermaLink="false">730b1f1ef635b4e8</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, California, onsite, manager, via greenhouse</description>
 </item>
 <item>
 <title>Engineering Manager - Account Verification at Plaid</title>
@@ -706,6 +699,13 @@
 <guid isPermaLink="false">b2706cc8effe50b4</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, CA, onsite, manager, USD 260,000-330,000, via ashby</description>
+</item>
+<item>
+<title>Engineering Manager (Agent Engine) at Perplexity</title>
+<link>https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836</link>
+<guid isPermaLink="false">7095817fab96da73</guid>
+<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
+<description>San Francisco, onsite, manager, USD 300,000-485,000, via ashby</description>
 </item>
 </channel>
 </rss>
