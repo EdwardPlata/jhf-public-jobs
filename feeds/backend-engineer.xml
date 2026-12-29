@@ -6,7 +6,70 @@
 <description>Newly seen roles matching backend engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/backend-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Backend Engineer at TeamSnap</title>
+<link>https://jobicy.com/jobs/172292-senior-backend-engineer-23</link>
+<guid isPermaLink="false">80acf88d0be4342b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 150,000, via jobicy</description>
+</item>
+<item>
+<title>Backend Engineer - senior hire at Kovo</title>
+<link>https://jobicy.com/jobs/172077-backend-engineer-senior-hire-2</link>
+<guid isPermaLink="false">eba659bfc2349186</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 150,000-250,000, via jobicy</description>
+</item>
+<item>
+<title>Backend Engineer at Drivetrain</title>
+<link>https://jobicy.com/jobs/171804-backend-engineer-6</link>
+<guid isPermaLink="false">e2d6a22fc8cfa5c9</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Staff Backend Engineer - Infrastructure Access - US at Teleport</title>
+<link>https://jobicy.com/jobs/171649-staff-backend-engineer-infrastructure-access-us</link>
+<guid isPermaLink="false">ca0cce96ed25e04f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 222,000-342,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Backend Engineer, Hierarchy at ClickUp</title>
+<link>https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2</link>
+<guid isPermaLink="false">41efbc058e9361d3</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 200,000-250,000, via jobicy</description>
+</item>
+<item>
+<title>Backend Engineer III, User Safety at Reddit</title>
+<link>https://jobicy.com/jobs/171049-backend-engineer-iii-user-safety</link>
+<guid isPermaLink="false">28a9119551b2fa87</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 164,200-229,900, via jobicy</description>
+</item>
+<item>
+<title>Senior Backend Engineer at Turing</title>
+<link>https://job-boards.greenhouse.io/turing/jobs/6301875004</link>
+<guid isPermaLink="false">4832500b220079b4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mumbai, Maharashtra, India, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Backend Engineer, Dedicated Server Platform at Epic Games</title>
+<link>https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004</link>
+<guid isPermaLink="false">a245fc40186ce54b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>BLANK,BLANK,Multiple Locations, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Backend Engineer, Dedicated Server Platform at Epic Games</title>
+<link>https://epicgames.com/careers/jobs/6291555004?gh_jid=6291555004</link>
+<guid isPermaLink="false">1d6dd07d3e79be93</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>London,England,United Kingdom, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Sr. Backend Engineer at Zapier</title>
 <link>https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8</link>
@@ -34,20 +97,6 @@
 <guid isPermaLink="false">554f09e1d33b3a47</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Seoul, South Korea, hybrid, senior, via ashby</description>
-</item>
-<item>
-<title>Senior Backend Engineer at Litellm</title>
-<link>https://jobs.ashbyhq.com/litellm/759314e2-8415-4946-8701-88b1a7fad1b5</link>
-<guid isPermaLink="false">e46d3407bda432e4</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, senior, USD 200,000-260,000, via ashby</description>
-</item>
-<item>
-<title>Staff Backend Engineer at Litellm</title>
-<link>https://jobs.ashbyhq.com/litellm/3804f73b-1120-48aa-b2ec-83c3a5c8c14e</link>
-<guid isPermaLink="false">a5d091d2ba212acf</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, staff, USD 250,000-350,000, via ashby</description>
 </item>
 <item>
 <title>Backend Engineer, Core Platform at Lapel</title>
