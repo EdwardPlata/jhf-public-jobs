@@ -6,13 +6,20 @@
 <description>Newly seen roles matching network engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/network-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Network Engineer at Jump Trading</title>
-<link>https://www.jumptrading.com/hr/job?gh_jid=8398057</link>
-<guid isPermaLink="false">080a7e4ceb4a917e</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Singapore, onsite, unknown, via greenhouse</description>
+<title>Staff Network Engineer - IT Ops Engineering at Coinbase</title>
+<link>https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999</link>
+<guid isPermaLink="false">2c5d78f18eec97c6</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - USA, remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior IT Network Engineer I at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8241018003</link>
+<guid isPermaLink="false">3b4e004e92403d59</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Senior Cloud and Network Engineer, IT Engineering at Cribl</title>
@@ -20,13 +27,6 @@
 <guid isPermaLink="false">943c91167c360c5e</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>US - California, onsite, senior, USD 151,000-200,000, via ashby</description>
-</item>
-<item>
-<title>Staff Optical Network Engineering at Lambda</title>
-<link>https://jobs.ashbyhq.com/Lambda/13f69cd9-50c6-4a02-bb96-82d898b3235f</link>
-<guid isPermaLink="false">ce051faf0a3ed1bb</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Bellevue Office, hybrid, staff, USD 284,000-420,000, via ashby</description>
 </item>
 <item>
 <title>Senior Network Engineer, Edge &amp; Backbone at Lightning AI</title>
@@ -53,13 +53,6 @@
 <title>Backbone Network Engineer at IMC</title>
 <link>https://job-boards.eu.greenhouse.io/imc/jobs/5072893101</link>
 <guid isPermaLink="false">1d0932ae3342706d</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Chicago, United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Network Engineer - Execution at IMC</title>
-<link>https://job-boards.eu.greenhouse.io/imc/jobs/5045048101</link>
-<guid isPermaLink="false">eff3e0710ee318b7</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Chicago, United States, onsite, unknown, via greenhouse</description>
 </item>
@@ -104,13 +97,6 @@
 <guid isPermaLink="false">278760a6a424e55d</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Corporate Network Engineer at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5489564008</link>
-<guid isPermaLink="false">c273e78f704dcb43</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Remote-Friendly (Travel Required) | San Francisco, CA, remote, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Network Engineer at Robinhood</title>
