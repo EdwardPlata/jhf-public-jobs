@@ -6,20 +6,34 @@
 <description>Newly seen roles matching field engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/field-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Staff Field Engineer | Canada | Remote at Grafana Labs</title>
-<link>https://job-boards.greenhouse.io/grafanalabs/jobs/6267173004</link>
-<guid isPermaLink="false">4651ee1e2a406568</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Canada (Remote), remote, staff, via greenhouse</description>
+<title>Senior Field Engineer (Pre-Sales/Forward Deployed) at Cognite</title>
+<link>https://jobicy.com/jobs/172450-senior-field-engineer-pre-sales-forward-deployed-2</link>
+<guid isPermaLink="false">eeb87924fc662c13</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
 </item>
 <item>
-<title>Staff Field Engineer | US | Remote at Grafana Labs</title>
-<link>https://job-boards.greenhouse.io/grafanalabs/jobs/6261289004</link>
-<guid isPermaLink="false">2e7f2f95a20c7686</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States (Remote), remote, staff, via greenhouse</description>
+<title>Alliances Field Engineer at Canonical</title>
+<link>https://jobicy.com/jobs/171838-alliances-field-engineer-2</link>
+<guid isPermaLink="false">44d71d512d9f24f4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Anywhere, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>MLOps Field Engineer at Canonical</title>
+<link>https://jobicy.com/jobs/171516-mlops-field-engineer</link>
+<guid isPermaLink="false">ccb62c5aa1869640</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>APAC, EMEA, LATAM, Canada, USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Senior Field Engineer at Teleport</title>
+<link>https://jobicy.com/jobs/171444-senior-field-engineer</link>
+<guid isPermaLink="false">8f6bfaa6d4fd1fa0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 173,700-235,000, via jobicy</description>
 </item>
 <item>
 <title>Director, Field Engineering – CustomerLake (AMER) at Databricks</title>
@@ -29,13 +43,6 @@
 <description>United States, onsite, director, via greenhouse</description>
 </item>
 <item>
-<title>Pre-sales Field Engineering Manager (Retail &amp; CPG) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8936411002</link>
-<guid isPermaLink="false">17317ce5b326ce4f</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, United Kingdom, onsite, manager, via greenhouse</description>
-</item>
-<item>
 <title>AVP, Field Engineering at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002</link>
 <guid isPermaLink="false">41657ba5d8dba12f</guid>
@@ -43,46 +50,11 @@
 <description>United States, onsite, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Manager, Field Engineering (Launchpad Program) at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8857696002</link>
-<guid isPermaLink="false">b49323d1e5442210</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Singapore, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Senior Manager, Field Engineering Enablement – Scaled Programs and Field Capability at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002</link>
-<guid isPermaLink="false">118b6b4dbd8291c8</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>United States, onsite, manager, via greenhouse</description>
-</item>
-<item>
 <title>Sr. Manager, Field Engineering - Real Money Games at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002</link>
 <guid isPermaLink="false">c9d56f0402a86ecf</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>United States, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Manager, Field Engineering - Enterprise at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8397554002</link>
-<guid isPermaLink="false">73874e20f8468775</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Sydney, Australia, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Director, Field Engineering at Databricks</title>
-<link>https://databricks.com/company/careers/open-positions/job?gh_jid=7879725002</link>
-<guid isPermaLink="false">37921ce2f21ba926</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>United Kingdom, onsite, director, via greenhouse</description>
-</item>
-<item>
-<title>AI Field Engineer, Telephony at Sierra</title>
-<link>https://jobs.ashbyhq.com/Sierra/f7d90e1b-0097-4ec2-b577-3b4610bdcc05</link>
-<guid isPermaLink="false">7a42b59bca1a090e</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, CA, hybrid, unknown, USD 280,000-390,000, via ashby</description>
 </item>
 <item>
 <title>Sr. Manager, Field Engineering - CustomerLake at Databricks</title>
