@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:35:33+00:00",
+ "generated_at": "2026-12-29T11:09:04+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -91,14 +91,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2507,
+  "jobs": 2511,
   "companies": 475,
-  "posted_last_7_days": 390
+  "posted_last_7_days": 388
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 711
+   "jobs": 712
   },
   {
    "keyword": "solutions architect",
@@ -154,7 +154,11 @@
   },
   {
    "keyword": "reliability engineer",
-   "jobs": 45
+   "jobs": 46
+  },
+  {
+   "keyword": "platform engineer",
+   "jobs": 44
   },
   {
    "keyword": "design engineer",
@@ -162,10 +166,6 @@
   },
   {
    "keyword": "machine learning engineer",
-   "jobs": 43
-  },
-  {
-   "keyword": "platform engineer",
    "jobs": 43
   },
   {
@@ -182,7 +182,7 @@
   },
   {
    "keyword": "site reliability engineer",
-   "jobs": 35
+   "jobs": 36
   },
   {
    "keyword": "member of technical staff",
@@ -209,15 +209,15 @@
    "jobs": 21
   },
   {
+   "keyword": "test engineer",
+   "jobs": 21
+  },
+  {
    "keyword": "field engineer",
    "jobs": 20
   },
   {
    "keyword": "network engineer",
-   "jobs": 20
-  },
-  {
-   "keyword": "test engineer",
    "jobs": 20
   },
   {
@@ -450,6 +450,75 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Senior Manufacturing Test Engineer",
+   "company": "ŌURA",
+   "location": "Hybrid - Oulu, North Ostrobothnia; On-site - Oulu, North Ostrobothnia",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-29T11:07:57.788387+00:00",
+   "keywords": [
+    "test engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/oura/jobs/4571074009"
+  },
+  {
+   "title": "Staff Software Engineer, Infrastructure",
+   "company": "Stream",
+   "location": "Amsterdam office",
+   "workplace": "hybrid",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-29T11:07:57.788387+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b"
+  },
+  {
+   "title": "Senior Platform Engineer",
+   "company": "Prolific",
+   "location": "New York, Hybrid",
+   "workplace": "hybrid",
+   "seniority": "senior",
+   "salary_min": 200000,
+   "salary_max": 250000,
+   "currency": "USD",
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-29T11:07:57.788387+00:00",
+   "keywords": [
+    "platform engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101"
+  },
+  {
+   "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+   "company": "Zscaler",
+   "location": "Bangalore, IND",
+   "workplace": "onsite",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-29T11:07:57.788387+00:00",
+   "keywords": [
+    "reliability engineer",
+    "site reliability engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007"
+  },
   {
    "title": "QA/Test Engineer",
    "company": "Oddball",
@@ -18225,7 +18294,7 @@
     "engineering manager"
    ],
    "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d"
+   "url": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
   },
   {
    "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
@@ -18243,7 +18312,7 @@
     "software engineer"
    ],
    "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b"
+   "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
   },
   {
    "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
@@ -19925,14 +19994,14 @@
   {
    "title": "Senior Technical Writer",
    "company": "Zscaler",
-   "location": "Remote - Croatia",
-   "workplace": "remote",
+   "location": "Zagreb, HRV",
+   "workplace": "onsite",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-10",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
+   "first_seen": "2026-12-29T11:07:57.788387+00:00",
    "keywords": [
     "technical writer"
    ],
@@ -34506,75 +34575,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/metriport/e101d155-8895-4e6d-98db-84b10cff77e5"
-  },
-  {
-   "title": "Senior Implementation Engineer",
-   "company": "Metriport",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": 160000,
-   "salary_max": 190000,
-   "currency": "USD",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "implementation engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/metriport/c082def6-0ad8-4ebc-b367-61f90fed8d83"
-  },
-  {
-   "title": "Design Engineer",
-   "company": "Metriport",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 140000,
-   "salary_max": 180000,
-   "currency": "USD",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "design engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/metriport/84d09a64-a939-412d-bc69-902beb99598b"
-  },
-  {
-   "title": "Software Engineer (Java)",
-   "company": "Arq",
-   "location": "São Paulo",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/ARQ/c0a1e75b-94c1-46e0-bfc8-264f1fa8bade"
-  },
-  {
-   "title": "Senior Software Engineer - Product Engineering",
-   "company": "Legora",
-   "location": "Stockholm HQ",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "product engineer",
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/legora/cbc278ab-57d5-4009-a928-ca92f896517f"
   }
  ]
 }
