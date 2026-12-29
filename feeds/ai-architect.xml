@@ -6,7 +6,14 @@
 <description>Newly seen roles matching ai architect, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/ai-architect.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 20:04:11 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Legal AI Architect at Eve</title>
+<link>https://jobicy.com/jobs/171750-legal-ai-architect</link>
+<guid isPermaLink="false">b9f6532c15d9a40b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 140,000-170,000, via jobicy</description>
+</item>
 <item>
 <title>Applied AI Architect, Financial Institutions (FSI) at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5472099008</link>
@@ -85,55 +92,6 @@
 <description>London, UK, onsite, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Applied AI Architect, Technology Partnerships at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5491480008</link>
-<guid isPermaLink="false">7b5d05958b305b73</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Architect, Beneficial Deployment at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5486780008</link>
-<guid isPermaLink="false">98abe26a8ee5cd8e</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Sydney, Australia, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Architect, Beneficial Deployment at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5486776008</link>
-<guid isPermaLink="false">b9f65039cecb6d53</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Bangalore, India, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Architect, Beneficial Deployments (Non-Profits) at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5484035008</link>
-<guid isPermaLink="false">badb65ca9d377628</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Architect, Industries at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5482967008</link>
-<guid isPermaLink="false">cdb5b3e8fa89e9b6</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Paris, France, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Manager, Applied AI Architect at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5480986008</link>
-<guid isPermaLink="false">abf6953b4c05a9f7</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Seoul, South Korea, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Applied AI Architect, Industries at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5466640008</link>
-<guid isPermaLink="false">343afd6d37a39d43</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Zürich, CH, onsite, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Applied AI Architect, Cyber Partnerships at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5515203008</link>
 <guid isPermaLink="false">17dec2101d2acbad</guid>
@@ -183,13 +141,6 @@
 <description>US - Remote, remote, executive, USD 276,500-367,500, via ashby</description>
 </item>
 <item>
-<title>Applied AI Architect at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6</link>
-<guid isPermaLink="false">7e23a90f03f4e1d6</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>US - Remote, remote, unknown, USD 156,600-276,000, via ashby</description>
-</item>
-<item>
 <title>Applied AI Architect, Large Enterprise at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c</link>
 <guid isPermaLink="false">a6805208799c5743</guid>
@@ -237,13 +188,6 @@
 <guid isPermaLink="false">a33bc6689cf2deff</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, onsite, unknown, USD 217,000-241,500, via ashby</description>
-</item>
-<item>
-<title>Manager, Applied AI Architects (Singapore) at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/143198ab-45e9-4ece-8604-d402b50cc3a9</link>
-<guid isPermaLink="false">e332d14f1f5cfbfb</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Singapore, hybrid, manager, via ashby</description>
 </item>
 <item>
 <title>Applied AI Architect, Perplexity Computer (London) at Perplexity</title>
