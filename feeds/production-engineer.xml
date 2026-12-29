@@ -6,13 +6,27 @@
 <description>Newly seen roles matching production engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/production-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Production Engineer, Infrastructure at Mercor</title>
-<link>https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383</link>
-<guid isPermaLink="false">f97636d180f9bf89</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 160,000-500,000, via ashby</description>
+<title>Production Engineer (SRE/Dev - Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271559007</link>
+<guid isPermaLink="false">db12fb4ea0d38e88</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff Production Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271551007</link>
+<guid isPermaLink="false">cdf07422bda1d886</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Sr Production Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271549007</link>
+<guid isPermaLink="false">9850d1f4e6ce2ea8</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Production Engineer at Clear Street</title>
@@ -20,13 +34,6 @@
 <guid isPermaLink="false">97a23843b0f336fb</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>New York, NY, onsite, unknown, USD 180,000-220,000, via greenhouse</description>
-</item>
-<item>
-<title>FinOps Specialist, Production Engineering at Ramp</title>
-<link>https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49</link>
-<guid isPermaLink="false">ef5679145e80ac30</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York, NY (HQ), hybrid, unknown, USD 180,000-247,000, via ashby</description>
 </item>
 </channel>
 </rss>
