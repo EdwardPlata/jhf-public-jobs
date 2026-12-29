@@ -6,13 +6,20 @@
 <description>Newly seen roles matching technical writer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/technical-writer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
 <title>Staff Technical Writer at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8922693002</link>
-<guid isPermaLink="false">5c9c3907729f53e0</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States, remote, staff, via greenhouse</description>
+<link>https://jobicy.com/jobs/171763-staff-technical-writer-2</link>
+<guid isPermaLink="false">3d54073cf3518b69</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, Poland, UK, USA, remote, staff, USD 139,200-235,200, via jobicy</description>
+</item>
+<item>
+<title>Senior Technical Writer at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5308662007</link>
+<guid isPermaLink="false">e869edc152051493</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - Croatia, remote, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
