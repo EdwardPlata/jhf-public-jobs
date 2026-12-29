@@ -6,7 +6,21 @@
 <description>Newly seen roles matching sales engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sales-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<item>
+<title>Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors at Zscaler</title>
+<link>https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548</link>
+<guid isPermaLink="false">8bdac5503f6d2e5d</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>US Only, remote, principal, via remoteok</description>
+</item>
+<item>
+<title>Sales Engineering Director - Emerging Markets at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5300689007</link>
+<guid isPermaLink="false">5c000feb0b8a4c85</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Remote - United Arab Emirates, remote, director, via greenhouse</description>
+</item>
 <item>
 <title>Manager, Sales Engineering at Socket</title>
 <link>https://jobs.ashbyhq.com/socket/f2acca9e-3d32-486f-9111-0051f9ce0553</link>
@@ -139,13 +153,6 @@
 <guid isPermaLink="false">0303f22387d415e2</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Remote - Quebec, Canada, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Principal Speciality Sales Engineer - UK at Zscaler</title>
-<link>https://job-boards.greenhouse.io/zscaler/jobs/5304057007</link>
-<guid isPermaLink="false">40fd1a40790a6c22</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Remote - UK, remote, principal, via greenhouse</description>
 </item>
 <item>
 <title>Principal Sales Engineer - France at Zscaler</title>
