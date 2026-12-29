@@ -6,13 +6,20 @@
 <description>Newly seen roles matching software developer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-developer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Software Developer Intern at AON3D Careers</title>
-<link>https://job-boards.greenhouse.io/aon3d/jobs/4504702009</link>
-<guid isPermaLink="false">59de5379e6f813ef</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Montréal, Quebec, Canada, onsite, intern, via greenhouse</description>
+<title>Senior Software Developer - Storage Engine, Database Internals - Elasticsearch at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8418949&amp;gh_jid=8418949</link>
+<guid isPermaLink="false">054b29b76a98eb1c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Software Developer at Tubi</title>
+<link>https://jobicy.com/jobs/171678-software-developer-3</link>
+<guid isPermaLink="false">4f2a85d42acd954b</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 265,778-292,356, via jobicy</description>
 </item>
 <item>
 <title>Full-Stack Software Developer at Fortech Engineering</title>
