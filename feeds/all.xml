@@ -6,7 +6,42 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:07:57 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Infrastructure at Stream</title>
+<link>https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b</link>
+<guid isPermaLink="false">c126bbe0f0502ce1</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>Amsterdam office, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5324348007</link>
+<guid isPermaLink="false">de4e9d90529de1f9</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>Bangalore, IND, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Technical Writer at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5308662007</link>
+<guid isPermaLink="false">e869edc152051493</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>Zagreb, HRV, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Manufacturing Test Engineer at ŌURA</title>
+<link>https://job-boards.greenhouse.io/oura/jobs/4571074009</link>
+<guid isPermaLink="false">da1d589d08a03342</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>Hybrid - Oulu, North Ostrobothnia; On-site - Oulu, North Ostrobothnia, hybrid, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Platform Engineer at Prolific</title>
+<link>https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101</link>
+<guid isPermaLink="false">cb20d20a8d5f0ba6</guid>
+<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
+<description>New York, Hybrid, hybrid, senior, USD 200,000-250,000, via greenhouse</description>
+</item>
 <item>
 <title>Director, Software Engineering, Advertiser Experiences and Business Applications at Roku</title>
 <link>https://www.weareroku.com/jobs/8506800?gh_jid=8506800</link>
@@ -671,41 +706,6 @@
 <guid isPermaLink="false">99a1c052c99475a1</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Ireland, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer 3, Billing Platform at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8435741</link>
-<guid isPermaLink="false">facbe8c53ba0f62f</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Dublin, Ireland, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8435738</link>
-<guid isPermaLink="false">9efde76ba8d8e507</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Dublin, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer 3, Billing Platform at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8435729</link>
-<guid isPermaLink="false">e05051dac7a10bc1</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>New York City, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Architect at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8433616</link>
-<guid isPermaLink="false">1d2ed28bd0c9cf72</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Madrid, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Technical Account Manager at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8432479</link>
-<guid isPermaLink="false">67438bae360991a7</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Melbourne; Sydney, onsite, manager, via greenhouse</description>
 </item>
 </channel>
 </rss>
