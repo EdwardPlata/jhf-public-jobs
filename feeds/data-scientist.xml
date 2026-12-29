@@ -6,27 +6,83 @@
 <description>Newly seen roles matching data scientist, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-scientist.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Senior Data Scientist - Product at Legora</title>
-<link>https://jobs.ashbyhq.com/legora/49cecda2-8691-4c72-ac8a-a5c9d8bcd008</link>
-<guid isPermaLink="false">6a5efd9e9a263ff1</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York City, onsite, senior, USD 171,700-232,300, via ashby</description>
+<title>Senior Research Data Scientist at Roku</title>
+<link>https://www.weareroku.com/jobs/8457411?gh_jid=8457411</link>
+<guid isPermaLink="false">d2f49a650219b4af</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Cambridge, United Kingdom, onsite, senior, via greenhouse</description>
 </item>
 <item>
-<title>Senior Data Scientist - Product at Legora</title>
-<link>https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554</link>
-<guid isPermaLink="false">697e2f80178cafd8</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>London, onsite, senior, via ashby</description>
+<title>Senior Data Scientist, Platform at Coinbase</title>
+<link>https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184</link>
+<guid isPermaLink="false">bb3a13bf1c8fbe3e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - USA, remote, senior, via greenhouse</description>
 </item>
 <item>
-<title>Founding Data Scientist at Greptile</title>
-<link>https://jobs.ashbyhq.com/greptile/04ae8c2a-c5a0-4f7c-9ace-c2075dc2453e</link>
-<guid isPermaLink="false">4d18511e9cf51505</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 180,000-325,000, via ashby</description>
+<title>Strategy Data Scientist at BILL</title>
+<link>https://www.bill.com/job?6267029004&amp;gh_jid=6267029004</link>
+<guid isPermaLink="false">7142f498e721a68c</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, onsite, unknown, USD 112,700-112,700, via greenhouse</description>
+</item>
+<item>
+<title>PhD Data Scientist Intern [Summer 2027] at Zoox</title>
+<link>https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d</link>
+<guid isPermaLink="false">75f8cb621ff330e4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, hybrid, intern, via lever</description>
+</item>
+<item>
+<title>Staff Data Scientist at Surveymonkey</title>
+<link>https://jobs.ashbyhq.com/surveymonkey/e55047f9-8759-49b2-ae71-67642bf4b8a1</link>
+<guid isPermaLink="false">581a7c02585bf3c5</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>San Mateo, remote, staff, via ashby</description>
+</item>
+<item>
+<title>Senior Data Scientist, Product Analytics at BOLD</title>
+<link>https://jobicy.com/jobs/172614-senior-data-scientist-product-analytics-2</link>
+<guid isPermaLink="false">1387b3ea23ce7050</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 145,000-170,000, via jobicy</description>
+</item>
+<item>
+<title>Data Scientist, Credit Risk Analytics (Sr. level open) at Prosper</title>
+<link>https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2</link>
+<guid isPermaLink="false">2551b7e642102dd4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 129,000-179,000, via jobicy</description>
+</item>
+<item>
+<title>Lead Data Scientist, Product at Descript</title>
+<link>https://jobicy.com/jobs/171843-lead-data-scientist-product</link>
+<guid isPermaLink="false">18e4503f1590cd48</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, lead, USD 200,000-250,000, via jobicy</description>
+</item>
+<item>
+<title>AI/ML Data Scientist at MKS2 Technologies</title>
+<link>https://jobicy.com/jobs/171382-ai-ml-data-scientist</link>
+<guid isPermaLink="false">52b62a99f6cdf1f7</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Applied AI Data Scientist at Flatiron Health</title>
+<link>https://flatiron.com/careers/open-positions/job?gh_jid=8499582</link>
+<guid isPermaLink="false">ea1bc420240935cc</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>NY office, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff Product Data Scientist, Expansion at Waymo</title>
+<link>https://careers.withwaymo.com/jobs?gh_jid=8458879</link>
+<guid isPermaLink="false">82b9052d05108336</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Mountain View, CA, US; San Francisco, CA, US, onsite, staff, via greenhouse</description>
 </item>
 <item>
 <title>Principal Data Scientist (ML &amp; Data Platform) at Fleek</title>
@@ -71,20 +127,6 @@
 <description>South Korea, Seoul, onsite, senior, via greenhouse</description>
 </item>
 <item>
-<title>Applied Data Scientist at Cresta</title>
-<link>https://job-boards.greenhouse.io/cresta/jobs/5486727008</link>
-<guid isPermaLink="false">6501eac3de342318</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>United States (Remote), remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Data Scientist, Research at Alpaca</title>
-<link>https://job-boards.greenhouse.io/alpaca/jobs/6265262004</link>
-<guid isPermaLink="false">42e0f794c92ae23d</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote - Americas, remote, senior, via greenhouse</description>
-</item>
-<item>
 <title>Senior Data Scientist at Prolific</title>
 <link>https://job-boards.eu.greenhouse.io/prolific/jobs/5083180101</link>
 <guid isPermaLink="false">03223bc21caa9286</guid>
@@ -99,25 +141,11 @@
 <description>San Mateo, CA, United States, onsite, senior, via greenhouse</description>
 </item>
 <item>
-<title>[2027] Data Scientist - PhD Early Career - Safety at Roblox</title>
-<link>https://careers.roblox.com/jobs/8384186?gh_jid=8384186</link>
-<guid isPermaLink="false">fe164d5e55037a04</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Mateo, CA, United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
 <title>[2027] Data Scientist - PhD Early Career - Economy at Roblox</title>
 <link>https://careers.roblox.com/jobs/8379556?gh_jid=8379556</link>
 <guid isPermaLink="false">0efc4eb7bfb5d587</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>San Mateo, CA, United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Principal Data Scientist, Creator at Roblox</title>
-<link>https://careers.roblox.com/jobs/8301234?gh_jid=8301234</link>
-<guid isPermaLink="false">f69a2a3a948af0e7</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Mateo, CA, United States, onsite, principal, via greenhouse</description>
 </item>
 <item>
 <title>Senior Data Scientist, Marketing Analytics (copy) at TTEC Digital</title>
@@ -162,25 +190,11 @@
 <description>N/A, onsite, staff, via greenhouse</description>
 </item>
 <item>
-<title>Staff Data Scientist, Fraud at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8323907</link>
-<guid isPermaLink="false">49f427663ccef4c6</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>N/A, onsite, staff, via greenhouse</description>
-</item>
-<item>
 <title>Senior Data Scientist - Risk ML and AI at Mercury</title>
 <link>https://job-boards.greenhouse.io/mercury/jobs/6289483004</link>
 <guid isPermaLink="false">d881f4d24d5f4b42</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Data Scientist, Marketing at Figma</title>
-<link>https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004</link>
-<guid isPermaLink="false">2c204d99c0e04abf</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA • New York, NY • United States, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Founding Data Scientist Lead, Forward Deployed Engineering at Openai</title>
@@ -202,20 +216,6 @@
 <guid isPermaLink="false">b2df8f672abb7f6d</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>New York City Office, hybrid, senior, USD 190,800-262,800, via ashby</description>
-</item>
-<item>
-<title>Staff Data Scientist - Fraud at Plaid</title>
-<link>https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9</link>
-<guid isPermaLink="false">40b0daf5909a041d</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City Office, hybrid, staff, USD 207,600-306,600, via ashby</description>
-</item>
-<item>
-<title>Data Scientist, Integrity at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789</link>
-<guid isPermaLink="false">7270ece3e8a5ba47</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, unknown, USD 265,000-380,000, via ashby</description>
 </item>
 <item>
 <title>Data Scientist, Experimentation Partnerships at Openai</title>
