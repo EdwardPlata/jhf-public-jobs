@@ -6,7 +6,28 @@
 <description>Newly seen roles matching solution engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/solution-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Director, Partner Solution Engineer at Docker</title>
+<link>https://jobs.ashbyhq.com/docker/3458c40b-e757-4bb3-8b53-235c392fcab0</link>
+<guid isPermaLink="false">5c8bda27d444370d</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, remote, director, via ashby</description>
+</item>
+<item>
+<title>Senior Manager, Solution Engineering - DocV at Socure</title>
+<link>https://jobicy.com/jobs/171345-senior-manager-solution-engineering-docv-2</link>
+<guid isPermaLink="false">5c08737efc7c1920</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, manager, USD 220,000-250,000, via jobicy</description>
+</item>
+<item>
+<title>Enterprise Solution Engineer (Pre-Sales) at Zip</title>
+<link>https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2</link>
+<guid isPermaLink="false">8c0d9ea36616c87d</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 180,000-265,000, via jobicy</description>
+</item>
 <item>
 <title>Solution Engineer, Partners &amp; Alliances at Confido</title>
 <link>https://jobs.ashbyhq.com/confido/81ea38b0-6d3e-4213-bcec-d248323e2dff</link>
@@ -22,39 +43,11 @@
 <description>San Francisco Office (Second St), hybrid, manager, USD 361,000-535,000, via ashby</description>
 </item>
 <item>
-<title>Enterprise Solution Engineer - Mid-Atlantic at Sigma Computing</title>
-<link>https://job-boards.greenhouse.io/sigmacomputing/jobs/8207041003</link>
-<guid isPermaLink="false">01f63f14d7970506</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote - Mid-Atlantic, remote, mid, via greenhouse</description>
-</item>
-<item>
-<title>Enterprise Solution Engineer - South East at Sigma Computing</title>
-<link>https://job-boards.greenhouse.io/sigmacomputing/jobs/8207032003</link>
-<guid isPermaLink="false">0e45e6b1412cdadb</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote - South East, remote, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Solution Engineer ML/AI at Lightning AI</title>
 <link>https://job-boards.greenhouse.io/lightningai/jobs/8215488003</link>
 <guid isPermaLink="false">f5e2049eaa11e37a</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>New York, New York, United States, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Pre-Sales Solution Engineer, Neocloud Infrastructure at Lightning AI</title>
-<link>https://job-boards.greenhouse.io/lightningai/jobs/8210878003</link>
-<guid isPermaLink="false">0ad40983ef66ef71</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York, New York, United States, onsite, unknown, USD 200,000-200,000, via greenhouse</description>
-</item>
-<item>
-<title>Manager Solution Engineering at Lightning AI</title>
-<link>https://job-boards.greenhouse.io/lightningai/jobs/8208545003</link>
-<guid isPermaLink="false">deb9a64ff2345491</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York, New York, United States, onsite, manager, via greenhouse</description>
 </item>
 <item>
 <title>Principal Solution Engineer at Snowflake</title>
@@ -232,13 +225,6 @@
 <description>US-CO-Denver, onsite, executive, USD 264,000-346,500, via ashby</description>
 </item>
 <item>
-<title>Commercial Solution Engineer - Expansion at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/86e9ce4d-7288-43ac-8d62-45ea073a72d1</link>
-<guid isPermaLink="false">01ac9c3d4e2c1b58</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>NL-Amsterdam, onsite, unknown, via ashby</description>
-</item>
-<item>
 <title>Solution Engineering Manager (Acquisition) at Snowflake</title>
 <link>https://jobs.ashbyhq.com/snowflake/6598343f-0096-4ea7-b635-5b06a1c3c37c</link>
 <guid isPermaLink="false">ef8b8998f9d9da02</guid>
@@ -321,13 +307,6 @@
 <guid isPermaLink="false">5494c3ecce096dcb</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>US-CA-Remote, remote, unknown, USD 207,000-271,688, via ashby</description>
-</item>
-<item>
-<title>Activation Solution Engineer at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/1813e422-505f-4da1-ae78-87142a6fe48c</link>
-<guid isPermaLink="false">bf6486a2e8fdedcd</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>JP-Tokyo, onsite, unknown, via ashby</description>
 </item>
 <item>
 <title>Senior Solution Engineer at Snowflake</title>
