@@ -6,7 +6,84 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 11:07:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<item>
+<title>Cloud Services Software Engineer at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558</link>
+<guid isPermaLink="false">740879726cf81bc5</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Full Stack Product Software Engineer at Dropbox</title>
+<link>https://jobs.dropbox.com/listing/7172905?gh_jid=7172905</link>
+<guid isPermaLink="false">b54873baf53167d4</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Remote - Mexico, remote, senior, via greenhouse</description>
+</item>
+<item>
+<title>Staff Software Engineer-Messaging at Weave</title>
+<link>https://jobs.ashbyhq.com/weave/caddb6de-0c9c-4695-8f7c-84dc7bcd6447</link>
+<guid isPermaLink="false">9a9e73113ef9dd88</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Weave - Headquarters (Lehi, UT), onsite, staff, via ashby</description>
+</item>
+<item>
+<title>Senior Software Engineer, Control Plane at Lancedb</title>
+<link>https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1</link>
+<guid isPermaLink="false">afaac675c97d93a3</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>United States, remote, senior, USD 180,000-250,000, via ashby</description>
+</item>
+<item>
+<title>Full Stack Software Engineer at BetterHelp</title>
+<link>https://jobicy.com/jobs/173216-full-stack-software-engineer</link>
+<guid isPermaLink="false">3ae7f4f0a4918db6</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, unknown, USD 110,000-160,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer at AudioEye</title>
+<link>https://jobicy.com/jobs/173181-staff-software-engineer</link>
+<guid isPermaLink="false">7abc7a0a0c3d7494</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, staff, via jobicy</description>
+</item>
+<item>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
+<link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
+<guid isPermaLink="false">045197b1ccfc90dc</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, manager, USD 190,000-211,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Software Engineer, Autonomy Actions Sustaining at Motional</title>
+<link>https://jobicy.com/jobs/173058-senior-software-engineer-autonomy-actions-sustaining</link>
+<guid isPermaLink="false">5e7da107afe10fd1</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>USA, remote, senior, USD 172,000-229,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5239544007</link>
+<guid isPermaLink="false">7dd932a44dfcd8e2</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Santa Clara, California, USA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Staff Software Engineer, Money Group at Gusto, Inc.</title>
+<link>https://job-boards.greenhouse.io/gusto/jobs/8243505</link>
+<guid isPermaLink="false">8f196bd76a7f74cc</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid, hybrid, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Data Infrastructure at Roblox</title>
+<link>https://careers.roblox.com/jobs/8042572?gh_jid=8042572</link>
+<guid isPermaLink="false">a983136d9f61eb26</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>San Mateo, CA, United States, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Staff Software Engineer, Infrastructure at Stream</title>
 <link>https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b</link>
@@ -174,13 +251,6 @@
 <guid isPermaLink="false">ef926f1802f3b293</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Bellevue, WA, United States, onsite, senior, USD 170,000-170,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Actions (Auth0) at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8415766</link>
-<guid isPermaLink="false">8b1153c456f287c7</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer TS/SCI Fullscope Poly at Okta</title>
@@ -435,13 +505,6 @@
 <description>United States, onsite, staff, USD 232,000-232,000, via greenhouse</description>
 </item>
 <item>
-<title>Senior Staff Software Engineer, Web Platform - AI Native at BILL</title>
-<link>https://www.bill.com/job?6267623004&amp;gh_jid=6267623004</link>
-<guid isPermaLink="false">eabb2914b64f9e82</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United States, onsite, staff, USD 232,000-232,000, via greenhouse</description>
-</item>
-<item>
 <title>Staff Software Engineer at BILL</title>
 <link>https://www.bill.com/job?6251823004&amp;gh_jid=6251823004</link>
 <guid isPermaLink="false">b332b4fa9e3f0c70</guid>
@@ -643,69 +706,6 @@
 <guid isPermaLink="false">b3737173c4eba250</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Greece, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II (Go) - Observability - Integrations at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8446116&amp;gh_jid=8446116</link>
-<guid isPermaLink="false">fde1763cc0cdaf87</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II (Go) - Observability - Integrations at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8446115&amp;gh_jid=8446115</link>
-<guid isPermaLink="false">a9c76e1feea578ff</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Serverless - Platform Control Plane at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8423011&amp;gh_jid=8423011</link>
-<guid isPermaLink="false">f790d5c665c3dda7</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Serverless - Platform Control Plane at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8423010&amp;gh_jid=8423010</link>
-<guid isPermaLink="false">afaa58f0df899c85</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Serverless - Platform Control Plane at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8423009&amp;gh_jid=8423009</link>
-<guid isPermaLink="false">95ec99db04e91b93</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Serverless - Platform Control Plane at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8423008&amp;gh_jid=8423008</link>
-<guid isPermaLink="false">897b8228ea686744</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Ireland, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</link>
-<guid isPermaLink="false">aa3782a1829ee584</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8418956&amp;gh_jid=8418956</link>
-<guid isPermaLink="false">941c81a30cbeba85</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Romania, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8418955&amp;gh_jid=8418955</link>
-<guid isPermaLink="false">4cf80df8373a2f6d</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
