@@ -6,7 +6,70 @@
 <description>Newly seen roles matching integration engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/integration-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Motion Systems Integration Engineer at Zoox</title>
+<link>https://jobs.lever.co/zoox/bef1c31e-bdab-4d37-8aac-38dc4ecc88ed</link>
+<guid isPermaLink="false">3b6c4df5e6129a25</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, onsite, senior, USD 204,000-245,000, via lever</description>
+</item>
+<item>
+<title>Electrical Integration Engineer - Diagnostic and System Validation at Zoox</title>
+<link>https://jobs.lever.co/zoox/96b83ac2-8729-4b0b-af38-a865725a68b7</link>
+<guid isPermaLink="false">973988899bb1249f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, onsite, unknown, USD 137,000-216,000, via lever</description>
+</item>
+<item>
+<title>Senior System Integration Engineer at Zoox</title>
+<link>https://jobs.lever.co/zoox/8e75e23e-8c31-4f55-ba19-8ad834540df9</link>
+<guid isPermaLink="false">feb12f174cbd5a72</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, onsite, senior, USD 204,000-245,000, via lever</description>
+</item>
+<item>
+<title>Electrical Integration Engineer - Diagnostics Development at Zoox</title>
+<link>https://jobs.lever.co/zoox/3df75a6f-5655-4054-bbe2-686c82b18659</link>
+<guid isPermaLink="false">36033ea2e04b35ef</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, onsite, unknown, USD 137,000-216,000, via lever</description>
+</item>
+<item>
+<title>Hardware Systems Integration Engineer at Zoox</title>
+<link>https://jobs.lever.co/zoox/1f5920c3-acca-4312-8e8f-1ebc6fc11907</link>
+<guid isPermaLink="false">93756be51f06c049</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Foster City, CA, hybrid, unknown, USD 157,000-216,000, via lever</description>
+</item>
+<item>
+<title>Mission Integration Engineer, Platform at webAI</title>
+<link>https://jobicy.com/jobs/172477-mission-integration-engineer-platform</link>
+<guid isPermaLink="false">50ebe378fb6caa37</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Mission Integration Engineer, Mobile at webAI</title>
+<link>https://jobicy.com/jobs/170486-mission-integration-engineer-mobile</link>
+<guid isPermaLink="false">9baf7f8e258806b3</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Application Integration Engineer 1 at Torc Robotics</title>
+<link>https://jobicy.com/jobs/170358-application-integration-engineer-1</link>
+<guid isPermaLink="false">7304014b37d60337</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, unknown, USD 89,600-107,500, via jobicy</description>
+</item>
+<item>
+<title>Staff Integration Engineer (Security Platform and Data Pipelines) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5267233007</link>
+<guid isPermaLink="false">77c4224f1bb4dda2</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>Advanced Systems Integration Engineer at Multiplylabs</title>
 <link>https://jobs.lever.co/multiplylabs/1a6cf0ff-dcf9-4199-9637-c56f93255f7d</link>
@@ -50,32 +113,11 @@
 <description>San Leandro HQ, onsite, senior, USD 160,000-200,000, via ashby</description>
 </item>
 <item>
-<title>Payload Integration Engineer at Icarus</title>
-<link>https://job-boards.greenhouse.io/icarus/jobs/5482294008</link>
-<guid isPermaLink="false">36693f441b9711c7</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>El Segundo, onsite, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Finance Systems Integration Engineer at Anthropic</title>
 <link>https://job-boards.greenhouse.io/anthropic/jobs/5515771008</link>
 <guid isPermaLink="false">f683c1e498298403</guid>
 <pubDate>Sun, 20 Dec 2026 00:03:50 +0000</pubDate>
 <description>San Francisco, CA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Integration Engineer (Client-Facing) at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8405596</link>
-<guid isPermaLink="false">b15d898ed592301d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Amsterdam, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Integration Engineer at Stripe</title>
-<link>https://stripe.com/jobs/search?gh_jid=8337955</link>
-<guid isPermaLink="false">56271b71312ae9fd</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>London, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office</title>
