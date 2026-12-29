@@ -6,7 +6,133 @@
 <description>Newly seen roles matching site reliability engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/site-reliability-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Site Reliability Engineer at Suki</title>
+<link>https://www.suki.ai/open-positions?gh_jid=8236544003</link>
+<guid isPermaLink="false">139a71121688969e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Redwood City, CA, onsite, senior, USD 165,000-220,000, via greenhouse</description>
+</item>
+<item>
+<title>Staff Site Reliability Engineer at PathAI</title>
+<link>https://www.pathai.com/careers/8961170002?gh_jid=8961170002</link>
+<guid isPermaLink="false">60599ea0b0edac26</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Boston or NYC (Preferred), Remote Considered, remote, staff, USD 146,250-225,000, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer (Auth0) at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8486261</link>
+<guid isPermaLink="false">3e4fd83397cb5129</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8469232</link>
+<guid isPermaLink="false">5b7f1bf8989b74c6</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Toronto, ON, Canada, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Staff Site Reliability Engineer at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8464418</link>
+<guid isPermaLink="false">6fc7c77d6c7e92ab</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Washington D.C., onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Sr Site Reliability Engineer at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8464073</link>
+<guid isPermaLink="false">34de3df614736c70</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Washington D.C., onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Staff Site Reliability Engineer at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8458121</link>
+<guid isPermaLink="false">3baf869e9dcb8aea</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Maryland Remote, remote, staff, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Site Reliability Engineer, Kubernetes at Okta</title>
+<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359941</link>
+<guid isPermaLink="false">607d39ad3f7c2501</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>San Francisco, CA, United States, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Site Reliability Engineer - Client Platform at Coinbase</title>
+<link>https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910</link>
+<guid isPermaLink="false">18456381a2680181</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Remote - USA, remote, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer - Platform Infrastructure (Networking) at Elastic</title>
+<link>https://jobs.elastic.co/jobs?gh_jid=8412096&amp;gh_jid=8412096</link>
+<guid isPermaLink="false">72db514ce92d6d51</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>United States, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Site Reliability Engineer at Serve Robotics</title>
+<link>https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2</link>
+<guid isPermaLink="false">964ec53013d436e0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, USA, remote, senior, USD 170,693-215,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Site Reliability Engineer at FloSports, Inc.</title>
+<link>https://jobicy.com/jobs/172050-staff-site-reliability-engineer</link>
+<guid isPermaLink="false">0c3402d69dffbb35</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, staff, USD 165,000-190,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer - Public Cloud at Canonical</title>
+<link>https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud</link>
+<guid isPermaLink="false">d8d343a6cabb4bde</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>EMEA, LATAM, Canada, USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer II, Infrastructure (AI Native) at Life360</title>
+<link>https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native</link>
+<guid isPermaLink="false">05c42391408af6ea</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Canada, USA, remote, senior, USD 18,400-218,500, via jobicy</description>
+</item>
+<item>
+<title>Sr. Staff Site Reliability Engineer-Federal, Security Clearance at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5327400007</link>
+<guid isPermaLink="false">0c5eb8656d570689</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Denver, Colorado, USA, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Site Reliability Engineer-Federal, Security Clearance at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5327396007</link>
+<guid isPermaLink="false">5a7a2765ade4e763</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Denver, Colorado, USA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Sr. Staff Site Reliability Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5318468007</link>
+<guid isPermaLink="false">ebb2e72d77f50a1e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer at Attentive</title>
+<link>https://job-boards.greenhouse.io/attentive/jobs/4531646009</link>
+<guid isPermaLink="false">9f6706e8ab709f48</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York, NY (Hybrid), hybrid, senior, USD 220,000-260,000, via greenhouse</description>
+</item>
 <item>
 <title>Site Reliability Engineer - SWE at Revenuecat</title>
 <link>https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6</link>
