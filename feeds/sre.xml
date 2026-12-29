@@ -6,7 +6,42 @@
 <description>Newly seen roles matching sre, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sre.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<item>
+<title>Senior Software Engineer, Cloud Infrastructure / SRE at Oscar</title>
+<link>https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre</link>
+<guid isPermaLink="false">a0afb78109cbaea1</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>USA, remote, senior, USD 180,504-236,911, via jobicy</description>
+</item>
+<item>
+<title>Sr. Staff Site Reliability Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5318468007</link>
+<guid isPermaLink="false">ebb2e72d77f50a1e</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Production Engineer (SRE/Dev - Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271559007</link>
+<guid isPermaLink="false">db12fb4ea0d38e88</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Staff Production Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271551007</link>
+<guid isPermaLink="false">cdf07422bda1d886</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, staff, via greenhouse</description>
+</item>
+<item>
+<title>Sr Production Engineer (SRE / Dev-Python) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5271549007</link>
+<guid isPermaLink="false">9850d1f4e6ce2ea8</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Bangalore, IND, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Senior Manager, SRE and Mesh Lab at Ditto</title>
 <link>https://jobs.ashbyhq.com/ditto/ebdd7d40-df8d-4082-a8a6-a6ec047039fb</link>
@@ -27,13 +62,6 @@
 <guid isPermaLink="false">19a17a0fcc6da368</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote, United Kingdom, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8932489002</link>
-<guid isPermaLink="false">03dfb7d48928b5db</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, United States, remote, staff, via greenhouse</description>
 </item>
 <item>
 <title>Multiple Roles (SRE / Senior Engineer / Principal Engineer) at TransCore</title>
