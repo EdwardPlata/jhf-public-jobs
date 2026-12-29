@@ -6,13 +6,76 @@
 <description>Newly seen roles matching electrical engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/electrical-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
 <item>
-<title>Electrical Engineering Intern at AON3D Careers</title>
-<link>https://job-boards.greenhouse.io/aon3d/jobs/4504768009</link>
-<guid isPermaLink="false">b9bb51762614468d</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Montréal, Quebec, Canada, onsite, intern, via greenhouse</description>
+<title>Staff Electrical Engineer - Control Panel at Formenergy</title>
+<link>https://jobs.ashbyhq.com/formenergy/84edb010-8886-41c3-8fcb-a107f73dc3d7</link>
+<guid isPermaLink="false">cb260f25153076d0</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Berkeley, CA, onsite, staff, USD 147,959-194,218, via ashby</description>
+</item>
+<item>
+<title>Senior Electrical Engineer I - Responsible Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8241045003</link>
+<guid isPermaLink="false">da08d300313d5ace</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Electrical Engineer I - Sustaining Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8241042003</link>
+<guid isPermaLink="false">d5090ddc1c7c888a</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Electrical Engineer II - Sustaining Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240921003</link>
+<guid isPermaLink="false">34759279afb49daa</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Electrical Engineer II - Responsible Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240254003</link>
+<guid isPermaLink="false">09232eb71aa1b858</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Electrical Engineer II - Responsible Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240244003</link>
+<guid isPermaLink="false">1ff47eb01878d012</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Electrical Engineer II - Sustaining Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240226003</link>
+<guid isPermaLink="false">ef350ec8d3f05fd4</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Phoenix, AZ, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Electrical Engineer II - Responsible Engineer at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240224003</link>
+<guid isPermaLink="false">f797d97ea395b3f9</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Phoenix, AZ, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Electrical Engineer II at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8238743003</link>
+<guid isPermaLink="false">421a94eda6492ddc</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Electrical Engineer I at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8238742003</link>
+<guid isPermaLink="false">0524640937c6d90f</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>Long Beach, CA, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Data Center Electrical Engineer at Anthropic</title>
