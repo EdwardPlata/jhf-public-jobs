@@ -6,7 +6,49 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 16:09:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Contract Orchestration at Zip</title>
+<link>https://jobs.ashbyhq.com/zip/5a90c6db-0891-416c-8121-219f6fc20f7d</link>
+<guid isPermaLink="false">8e12c1ca6f95b4a2</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Toronto, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>Embedded Software Engineer Intern - Fall 2027 at Skydio</title>
+<link>https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260</link>
+<guid isPermaLink="false">55f295c71d9dd9fa</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Mateo, California, United States, hybrid, intern, via ashby</description>
+</item>
+<item>
+<title>Senior Software Engineer at Cyware</title>
+<link>https://jobicy.com/jobs/173568-senior-software-engineer-2</link>
+<guid isPermaLink="false">94cada5e674accd7</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible</link>
+<guid isPermaLink="false">e5600facabe46922</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 175,000-245,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Software Engineer I, Agent Engineering (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible</link>
+<guid isPermaLink="false">0935b62a05a493b9</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 145,000-210,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Staff Software Engineer, Machine Learning, Post Training at Waymo</title>
+<link>https://careers.withwaymo.com/jobs?gh_jid=8495501</link>
+<guid isPermaLink="false">0690f33d2108b162</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Mountain View, California, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>System Software Engineer at NVIDIA</title>
 <link>https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573</link>
@@ -664,48 +706,6 @@
 <guid isPermaLink="false">5d1dafa76f77e944</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>United Kingdom, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II - Kibana Platform Security at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8501890&amp;gh_jid=8501890</link>
-<guid isPermaLink="false">cd8515ff6d665040</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II - Kibana Platform Security at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8501889&amp;gh_jid=8501889</link>
-<guid isPermaLink="false">6f268281edf304ad</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Backend Software Engineer - Response Ops (Application Experience) at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8501881&amp;gh_jid=8501881</link>
-<guid isPermaLink="false">112b6a67bfe5cc91</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Backend Software Engineer - Response Ops (Application Experience) at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8501880&amp;gh_jid=8501880</link>
-<guid isPermaLink="false">73b3b9a5beb3c780</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Agent Framework at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8495047&amp;gh_jid=8495047</link>
-<guid isPermaLink="false">d071b561bfcf481b</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United Kingdom, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Agent Framework at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8495042&amp;gh_jid=8495042</link>
-<guid isPermaLink="false">14bf375f9a63298e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
