@@ -6,7 +6,14 @@
 <description>Newly seen roles matching security engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/security-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:18:24 +0000</lastBuildDate>
+<item>
+<title>Senior Security Engineer, Insider Trust at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264</link>
+<guid isPermaLink="false">378bb8e2d02ca73d</guid>
+<pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
+<description>Bellevue, WA; Denver, CO; Menlo Park, CA, onsite, senior, via greenhouse</description>
+</item>
 <item>
 <title>Security Engineer, Infrastructure Security at Openai</title>
 <link>https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3</link>
@@ -62,13 +69,6 @@
 <guid isPermaLink="false">06550ceda86e107d</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
 <description>EMEA, LATAM, Canada, USA, remote, senior, USD 230,000-230,000, via jobicy</description>
-</item>
-<item>
-<title>Senior Security Engineer, Insider Trust at Robinhood</title>
-<link>https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264</link>
-<guid isPermaLink="false">378bb8e2d02ca73d</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>US, Remote, remote, senior, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer, Security Engineering at Okta</title>
@@ -328,13 +328,6 @@
 <guid isPermaLink="false">ea5ff476a18757ab</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>New York City, onsite, unknown, USD 200,000-500,000, via ashby</description>
-</item>
-<item>
-<title>Security Engineer at Kalshi</title>
-<link>https://jobs.ashbyhq.com/kalshi/6effc9f0-068c-4cea-a255-35fcb801b10c</link>
-<guid isPermaLink="false">5ca1a398a6e79f16</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York Office, onsite, unknown, via ashby</description>
 </item>
 <item>
 <title>Product Security Engineer, North Security at Cohere</title>
