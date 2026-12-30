@@ -6,7 +6,245 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Senior Software Engineer, Database Reliability at Langchain</title>
+<link>https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3</link>
+<guid isPermaLink="false">d56cc575f308376f</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>San Francisco, CA, onsite, senior, USD 185,000-250,000, via ashby</description>
+</item>
+<item>
+<title>Senior Forward-Deployed Engineer - EMEA (France) at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85</link>
+<guid isPermaLink="false">8d697f98293a4e21</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>France, remote, senior, via ashby</description>
+</item>
+<item>
+<title>Sr. Data Scientist II (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173403-sr-data-scientist-ii-remote-eligible</link>
+<guid isPermaLink="false">b28e5d52a24025c8</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 155,000-185,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Architect at Smartsheet</title>
+<link>https://jobicy.com/jobs/173396-solutions-architect</link>
+<guid isPermaLink="false">6727969593860696</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 127,500-165,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer I (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2</link>
+<guid isPermaLink="false">f5433ad7f6065862</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 107,500-147,500, via jobicy</description>
+</item>
+<item>
+<title>Principal Manager, ML Solutions Architecture - Token Factory at Nebius</title>
+<link>https://jobicy.com/jobs/173390-principal-manager-ml-solutions-architecture-token-factory-2</link>
+<guid isPermaLink="false">3a393534fa79f5ab</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, manager, USD 228,000-285,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible</link>
+<guid isPermaLink="false">bba0dc4964cc02d9</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 125,000-175,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Data Scientist, Product at Revenuecat</title>
+<link>https://jobicy.com/jobs/173365-senior-data-scientist-product</link>
+<guid isPermaLink="false">ffe7edea212fa13e</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>EMEA, LATAM, Canada, USA, remote, senior, USD 220,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Performance Engineer at Aypa Power</title>
+<link>https://jobicy.com/jobs/173363-sr-performance-engineer</link>
+<guid isPermaLink="false">e26a0a08acf4d5b9</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Performance Strategist (Technical Account Manager) at Liftoff</title>
+<link>https://jobicy.com/jobs/173333-performance-strategist-technical-account-manager</link>
+<guid isPermaLink="false">9df1b79ce25f363a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, manager, USD 76,000-109,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, Infrastructure Security at Openai</title>
+<link>https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3</link>
+<guid isPermaLink="false">ea529e8d9672953f</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 266,000-445,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, Agent Security at Openai</title>
+<link>https://jobicy.com/jobs/173328-security-engineer-agent-security-2</link>
+<guid isPermaLink="false">790ac8810ca404e4</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 266,000-445,000, via jobicy</description>
+</item>
+<item>
+<title>ChatGPT Performance Engineer at Openai</title>
+<link>https://jobicy.com/jobs/173324-chatgpt-performance-engineer-2</link>
+<guid isPermaLink="false">9bc69e0305fbd60f</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 347,000-445,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer, Modeling and Simulation at Kairos Power</title>
+<link>https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation</link>
+<guid isPermaLink="false">b7391e38c3847581</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 106,322-125,085, via jobicy</description>
+</item>
+<item>
+<title>Senior Solutions Engineer - East at Obsidian Security</title>
+<link>https://jobicy.com/jobs/173303-senior-solutions-engineer-east-2</link>
+<guid isPermaLink="false">ccf3b6b76bc7bd5c</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 134,000-197,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, GRC at 1password</title>
+<link>https://jobicy.com/jobs/173300-security-engineer-grc</link>
+<guid isPermaLink="false">be96e83e122a8469</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Canada, USA, remote, unknown, USD 123,000-172,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Backend Engineer, Compliance Engineering at Reddit</title>
+<link>https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering</link>
+<guid isPermaLink="false">bee5fa3894a26f4e</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 190,800-267,100, via jobicy</description>
+</item>
+<item>
+<title>Senior Android Software Engineer, Consumer Engineering at Reddit</title>
+<link>https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering</link>
+<guid isPermaLink="false">47547aece2f5d5bc</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 190,800-267,100, via jobicy</description>
+</item>
+<item>
+<title>Senior Android Engineer, Android Platform at Reddit</title>
+<link>https://jobicy.com/jobs/173283-senior-android-engineer-android-platform</link>
+<guid isPermaLink="false">8820c31e383f36fb</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 190,800-267,100, via jobicy</description>
+</item>
+<item>
+<title>Frontend Engineer, Ads at Reddit</title>
+<link>https://jobicy.com/jobs/173277-frontend-engineer-ads-2</link>
+<guid isPermaLink="false">71fe2a91e85ff7c2</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 164,200-229,900, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer, AI-Native Systems at Wheel</title>
+<link>https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems</link>
+<guid isPermaLink="false">2b21eaae004f3a0a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, staff, USD 185,725-264,500, via jobicy</description>
+</item>
+<item>
+<title>Senior Platform Engineer at Wurl</title>
+<link>https://jobicy.com/jobs/173273-senior-platform-engineer</link>
+<guid isPermaLink="false">89afe32dc46f190a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 160,000-282,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Solutions Engineer (Digital Natives Business) at Neo4j</title>
+<link>https://jobicy.com/jobs/173259-sr-solutions-engineer-digital-natives-business</link>
+<guid isPermaLink="false">d013e614d27e8c4a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 200,000-260,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer - Central at Neo4j</title>
+<link>https://jobicy.com/jobs/173244-solutions-engineer-central</link>
+<guid isPermaLink="false">65fcfd66318a3bca</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 200,000-225,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Platform Engineer (Rails &amp; Database) at Fleetio</title>
+<link>https://jobicy.com/jobs/173241-senior-platform-engineer-rails-database</link>
+<guid isPermaLink="false">c492a2999da1cc87</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Implementation Engineer, SecOps (Exposure Management) at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5321995007</link>
+<guid isPermaLink="false">07d6c0e33d2ec7f8</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Bangalore, IND, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Manager, Implementation Engineering - SecOps &amp; Data Security at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5321993007</link>
+<guid isPermaLink="false">75ba29d369404242</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Bangalore, IND, onsite, manager, via greenhouse</description>
+</item>
+<item>
+<title>Systems Engineer II at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8245057003</link>
+<guid isPermaLink="false">36c98f4c2596017b</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Systems Engineer I at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8245055003</link>
+<guid isPermaLink="false">562d23acfd220de0</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>DevEx Engineering Manager at Prolific</title>
+<link>https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101</link>
+<guid isPermaLink="false">191bcc24d3b2711b</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Remote, UK, remote, manager, via greenhouse</description>
+</item>
+<item>
+<title>Solutions Architect at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002</link>
+<guid isPermaLink="false">df5599663b23ea33</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Mumbai, India, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Senior Data Scientist, Finance &amp; Strategy at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&amp;gh_jid=8506673</link>
+<guid isPermaLink="false">5b760faff135188d</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Menlo Park, CA, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Backend Software Engineer, Credit Cards &amp; Banking at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&amp;gh_jid=8486080</link>
+<guid isPermaLink="false">89c78f79bda8cf44</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Bellevue, WA; Menlo Park, CA; New York, NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Software Engineer, Access &amp; Identity Management at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002</link>
+<guid isPermaLink="false">5bb7c44c95b732a9</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>India, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors at Zscaler</title>
 <link>https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548</link>
@@ -41,6 +279,13 @@
 <guid isPermaLink="false">9a9e73113ef9dd88</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
 <description>Weave - Headquarters (Lehi, UT), onsite, staff, via ashby</description>
+</item>
+<item>
+<title>Solutions Engineer at Simple Ai</title>
+<link>https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c</link>
+<guid isPermaLink="false">50d0cbf90078641b</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 160,000-220,000, via ashby</description>
 </item>
 <item>
 <title>Security Engineer, Incident Response &amp; Detection at Prefect</title>
@@ -461,251 +706,6 @@
 <guid isPermaLink="false">cff2fabd31079f8b</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>San Francisco, CA, US; Remote, US, remote, manager, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Technical Program Manager at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8474066</link>
-<guid isPermaLink="false">a4b63c544855a577</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Palo Alto, CA, US; Remote, US, remote, manager, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Systems Engineer, Procurement Team at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8470928</link>
-<guid isPermaLink="false">26fcc0aa7deb89e6</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Staff Machine Learning Engineer, Growth Science at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8464429</link>
-<guid isPermaLink="false">7c43e5a520677a6c</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Staff Technical Program Manager, Infrastructure at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8458036</link>
-<guid isPermaLink="false">0ea64965b8aff496</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, manager, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer Intern, AI Enablement (USA) at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8443043</link>
-<guid isPermaLink="false">f5cd500af14d8425</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Seattle, WA, US, onsite, intern, via greenhouse</description>
-</item>
-<item>
-<title>Sr. Software Engineer, Big Data, tvScientific at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8402429</link>
-<guid isPermaLink="false">03b923673ddee734</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Content Team at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8400917</link>
-<guid isPermaLink="false">30c2334be263d6a4</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Chicago, IL, US, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager II, Observability at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8399949</link>
-<guid isPermaLink="false">3be4045e64d09e2e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, manager, via greenhouse</description>
-</item>
-<item>
-<title>Principal Machine Learning Engineer, Ads Quality at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8386360</link>
-<guid isPermaLink="false">9e6e1e4fddeaf20b</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Palo Alto, CA, US, onsite, principal, via greenhouse</description>
-</item>
-<item>
-<title>Staff Systems Engineer, People Data at Pinterest</title>
-<link>https://www.pinterestcareers.com/jobs/?gh_jid=8359577</link>
-<guid isPermaLink="false">6ef72683fd09b942</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, US; Remote, US, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Engineer, Okta at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8511390</link>
-<guid isPermaLink="false">fe6862d9b01a5eb3</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, United States; US Remote West Coast, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Technical Program Manager at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8508640</link>
-<guid isPermaLink="false">63460c9edacba169</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, United States, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Security Engineering at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8505874</link>
-<guid isPermaLink="false">a8f3bfa9ce3e9c76</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Engineering Technical Program Manager at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8505865</link>
-<guid isPermaLink="false">d12ee1b3b5624204</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Security at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8505863</link>
-<guid isPermaLink="false">62bbd4585fd18aae</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8505853</link>
-<guid isPermaLink="false">058e42b7b85991bb</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing) at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8499496</link>
-<guid isPermaLink="false">1fc82017d4f55f71</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487716</link>
-<guid isPermaLink="false">bcbf10a9644c83cf</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Dublin, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer - Windows at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487643</link>
-<guid isPermaLink="false">3af355f9cbebdeb5</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Site Reliability Engineer (Auth0) at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8486261</link>
-<guid isPermaLink="false">3e4fd83397cb5129</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Apple at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8484371</link>
-<guid isPermaLink="false">c7b981bfe4b89fd4</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Backend at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8484344</link>
-<guid isPermaLink="false">be4bcc2bde9eed62</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff Data Platform Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8472498</link>
-<guid isPermaLink="false">ac5d95731a2d642d</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Principal Data Platform Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8469682</link>
-<guid isPermaLink="false">bf19373e4883c82b</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, principal, via greenhouse</description>
-</item>
-<item>
-<title>Senior Site Reliability Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8469232</link>
-<guid isPermaLink="false">5b7f1bf8989b74c6</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Toronto, ON, Canada, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Principal Security Software Engineer, AI at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8469071</link>
-<guid isPermaLink="false">3aa93590ca3d3e8a</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, United States, onsite, principal, via greenhouse</description>
-</item>
-<item>
-<title>Staff Site Reliability Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8464418</link>
-<guid isPermaLink="false">6fc7c77d6c7e92ab</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Washington D.C., onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Sr Site Reliability Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8464073</link>
-<guid isPermaLink="false">34de3df614736c70</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Washington D.C., onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Core Service Interfaces at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8463503</link>
-<guid isPermaLink="false">4f2d879d600b9d35</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Canada Remote, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Site Reliability Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8458121</link>
-<guid isPermaLink="false">3baf869e9dcb8aea</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Maryland Remote, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Authn B2C Login - Social Connections (Auth0) at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8458119</link>
-<guid isPermaLink="false">ecc8f9d7e7d519d6</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Toronto, ON, Canada, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II, Streaming Foundations at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8447941</link>
-<guid isPermaLink="false">95568bc437b05953</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Toronto, ON, Canada, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Engineer, Auth0 at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8446246</link>
-<guid isPermaLink="false">c6e322d87c5e64a5</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>London, United Kingdom, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Authentication at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8443723</link>
-<guid isPermaLink="false">452156fdbe33fd85</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer - Authentication at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8443645</link>
-<guid isPermaLink="false">7c8e23ef8f46ae0e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Bengaluru, onsite, staff, via greenhouse</description>
 </item>
 </channel>
 </rss>
