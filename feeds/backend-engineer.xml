@@ -6,7 +6,14 @@
 <description>Newly seen roles matching backend engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/backend-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<item>
+<title>Backend Engineer at Complif</title>
+<link>https://jobs.ashbyhq.com/complif/b363c30b-91e2-40b4-89e3-51a4a42db259</link>
+<guid isPermaLink="false">b65030cbe5e40759</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Buenos Aires, hybrid, unknown, via ashby</description>
+</item>
 <item>
 <title>Senior Backend Engineer, Compliance Engineering at Reddit</title>
 <link>https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering</link>
@@ -139,13 +146,6 @@
 <guid isPermaLink="false">0c114583e5f9cbd3</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>New York, NY, onsite, senior, USD 175,000-240,000, via ashby</description>
-</item>
-<item>
-<title>Senior Backend Engineer - ClickPipes Platform at Clickhouse</title>
-<link>https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b</link>
-<guid isPermaLink="false">c5d431adb315ff8f</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Germany, remote, senior, USD 147,000-238,000, via ashby</description>
 </item>
 <item>
 <title>Senior Backend Engineer, Agent Infrastructure at Airbyte</title>
