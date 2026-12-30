@@ -6,13 +6,27 @@
 <description>Newly seen roles matching security engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/security-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 15:18:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
 <item>
-<title>Senior Security Engineer, Insider Trust at Robinhood</title>
-<link>https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264</link>
-<guid isPermaLink="false">378bb8e2d02ca73d</guid>
-<pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
-<description>Bellevue, WA; Denver, CO; Menlo Park, CA, onsite, senior, via greenhouse</description>
+<title>Security Engineer, Detection &amp; Response at Brain Co.</title>
+<link>https://jobicy.com/jobs/173564-security-engineer-detection-response-3</link>
+<guid isPermaLink="false">df2e68c1161c4cd2</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, USD 190,000-325,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Security Engineer at Rise8</title>
+<link>https://jobicy.com/jobs/173511-senior-security-engineer-2</link>
+<guid isPermaLink="false">53cf9bfea84c717d</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 143,824-179,780, via jobicy</description>
+</item>
+<item>
+<title>Senior Staff AI Security Engineer, AI Platform (AI Native) at Life360</title>
+<link>https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native</link>
+<guid isPermaLink="false">413caf643d44ac17</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, staff, USD 223,000-318,500, via jobicy</description>
 </item>
 <item>
 <title>Security Engineer, Infrastructure Security at Openai</title>
@@ -69,6 +83,13 @@
 <guid isPermaLink="false">06550ceda86e107d</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
 <description>EMEA, LATAM, Canada, USA, remote, senior, USD 230,000-230,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Security Engineer, Insider Trust at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264</link>
+<guid isPermaLink="false">378bb8e2d02ca73d</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>US, Remote, remote, senior, via greenhouse</description>
 </item>
 <item>
 <title>Staff Software Engineer, Security Engineering at Okta</title>
@@ -370,13 +391,6 @@
 <guid isPermaLink="false">e022639cb5938b41</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote, remote, unknown, USD 200,000-300,000, via ashby</description>
-</item>
-<item>
-<title>Senior Cloud Security Engineer at Anyscale</title>
-<link>https://jobs.ashbyhq.com/anyscale/cdc7becf-6d38-4e1d-8ff8-ba4f84d5accc</link>
-<guid isPermaLink="false">23ee2ee1072e839f</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, onsite, senior, USD 200,000-240,000, via ashby</description>
 </item>
 <item>
 <title>Application Security Engineer at Arq</title>
