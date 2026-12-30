@@ -6,7 +6,28 @@
 <description>Newly seen roles matching security engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/security-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Security Engineer, Infrastructure Security at Openai</title>
+<link>https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3</link>
+<guid isPermaLink="false">ea529e8d9672953f</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 266,000-445,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, Agent Security at Openai</title>
+<link>https://jobicy.com/jobs/173328-security-engineer-agent-security-2</link>
+<guid isPermaLink="false">790ac8810ca404e4</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 266,000-445,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, GRC at 1password</title>
+<link>https://jobicy.com/jobs/173300-security-engineer-grc</link>
+<guid isPermaLink="false">be96e83e122a8469</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Canada, USA, remote, unknown, USD 123,000-172,000, via jobicy</description>
+</item>
 <item>
 <title>Security Engineer, Incident Response &amp; Detection at Prefect</title>
 <link>https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f</link>
@@ -78,13 +99,6 @@
 <description>Remote - USA, remote, staff, via greenhouse</description>
 </item>
 <item>
-<title>Security Engineer Intern at Coinbase</title>
-<link>https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869</link>
-<guid isPermaLink="false">5830d565b6a3bf1f</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Hybrid - New York, NY, hybrid, intern, via greenhouse</description>
-</item>
-<item>
 <title>Security Engineer - Blue Team at Olo</title>
 <link>https://jobs.lever.co/olo/d36dec84-699c-4aab-ac78-b235426ad1cc</link>
 <guid isPermaLink="false">64efd72939e26d45</guid>
@@ -97,13 +111,6 @@
 <guid isPermaLink="false">7991e5a74c44ecf5</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>United States, remote, staff, via ashby</description>
-</item>
-<item>
-<title>Security Engineer, Corporate at Lovable</title>
-<link>https://jobs.ashbyhq.com/lovable/e826f9a8-e380-4c6b-a869-4b92e42d3f5a</link>
-<guid isPermaLink="false">39fe8510d7b61942</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Stockholm, onsite, unknown, via ashby</description>
 </item>
 <item>
 <title>Senior Security Engineer at Handshake</title>
@@ -300,13 +307,6 @@
 <guid isPermaLink="false">44fd5094b33fe692</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>United States (Remote), remote, senior, USD 144,000-229,500, via ashby</description>
-</item>
-<item>
-<title>Product Security Engineer at Supabase</title>
-<link>https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5</link>
-<guid isPermaLink="false">c7ae2773a71fe96f</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, Global, remote, unknown, via ashby</description>
 </item>
 <item>
 <title>Senior Application Security Engineer at Revenuecat</title>
