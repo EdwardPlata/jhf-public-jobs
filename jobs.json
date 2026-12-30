@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:09:09+00:00",
+ "generated_at": "2026-12-30T15:19:31+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -91,14 +91,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2589,
-  "companies": 489,
-  "posted_last_7_days": 384
+  "jobs": 2593,
+  "companies": 490,
+  "posted_last_7_days": 373
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 728
+   "jobs": 730
   },
   {
    "keyword": "solutions architect",
@@ -198,7 +198,7 @@
   },
   {
    "keyword": "operations engineer",
-   "jobs": 26
+   "jobs": 27
   },
   {
    "keyword": "test engineer",
@@ -245,6 +245,10 @@
    "jobs": 14
   },
   {
+   "keyword": "gtm engineer",
+   "jobs": 13
+  },
+  {
    "keyword": "mechanical engineer",
    "jobs": 13
   },
@@ -254,10 +258,6 @@
   },
   {
    "keyword": "data analyst",
-   "jobs": 12
-  },
-  {
-   "keyword": "gtm engineer",
    "jobs": 12
   },
   {
@@ -451,6 +451,57 @@
  ],
  "jobs": [
   {
+   "title": "Staff Software Engineer, Supplier",
+   "company": "Zip",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T15:18:24.235234+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/zip/5d2549ca-43dc-40e1-ab50-75ce30fa9169"
+  },
+  {
+   "title": "Software Engineer II, Risk Engineering",
+   "company": "Flex",
+   "location": "Anywhere",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 120000,
+   "salary_max": 175000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T15:18:24.235234+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering"
+  },
+  {
+   "title": "Senior Security Operations Engineer",
+   "company": "BetterUp",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 168000,
+   "salary_max": 190000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T15:18:24.235234+00:00",
+   "keywords": [
+    "operations engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173449-senior-security-operations-engineer-2"
+  },
+  {
    "title": "Senior Forward-Deployed Engineer - EMEA (France)",
    "company": "Clickhouse",
    "location": "France",
@@ -466,6 +517,23 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85"
+  },
+  {
+   "title": "Senior GTM Engineer",
+   "company": "Salesloft",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 87000,
+   "salary_max": 149000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T15:18:24.235234+00:00",
+   "keywords": [
+    "gtm engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173425-senior-gtm-engineer-2"
   },
   {
    "title": "Sr. Data Scientist II (Remote Eligible)",
@@ -1099,14 +1167,14 @@
   {
    "title": "Senior Security Engineer, Insider Trust",
    "company": "Robinhood",
-   "location": "US, Remote",
-   "workplace": "remote",
+   "location": "Bellevue, WA; Denver, CO; Menlo Park, CA",
+   "workplace": "onsite",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T15:18:24.235234+00:00",
    "keywords": [
     "security engineer"
    ],
@@ -34505,74 +34573,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/clickhouse/6ac48ac0-de03-4897-b956-b6567493d44b"
-  },
-  {
-   "title": "Senior IT Systems Engineer I",
-   "company": "Rocket Lab Corporation",
-   "location": "Long Beach, CA",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "systems engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8216726003"
-  },
-  {
-   "title": "Security Engineer",
-   "company": "Kalshi",
-   "location": "New York Office",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "security engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/kalshi/6effc9f0-068c-4cea-a255-35fcb801b10c"
-  },
-  {
-   "title": "Principal Technical Account Manager",
-   "company": "Snowflake",
-   "location": "US-NY-New York",
-   "workplace": "onsite",
-   "seniority": "manager",
-   "salary_min": 180000,
-   "salary_max": 236200,
-   "currency": "USD",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "technical account manager"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/2897a232-98d8-429b-85a9-4008aaaf7822"
-  },
-  {
-   "title": "Senior Developer Advocate, OpenTelemetry",
-   "company": "Datadog",
-   "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "developer advocate"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089"
   }
  ]
 }
