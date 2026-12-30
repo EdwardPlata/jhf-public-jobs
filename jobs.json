@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:19:31+00:00",
+ "generated_at": "2026-12-30T16:10:19+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -91,14 +91,14 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2593,
-  "companies": 490,
-  "posted_last_7_days": 373
+  "jobs": 2596,
+  "companies": 491,
+  "posted_last_7_days": 371
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 730
+   "jobs": 733
   },
   {
    "keyword": "solutions architect",
@@ -126,7 +126,7 @@
   },
   {
    "keyword": "systems engineer",
-   "jobs": 64
+   "jobs": 65
   },
   {
    "keyword": "support engineer",
@@ -1707,6 +1707,58 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241866003"
+  },
+  {
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "location": null,
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 150000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-30T16:09:05.602979+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+  },
+  {
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-30T16:09:05.602979+00:00",
+   "keywords": [
+    "software engineer",
+    "systems engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
+  },
+  {
+   "title": "System Software Engineer",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-30T16:09:05.602979+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
   },
   {
    "title": "Sales Engineering Director - Emerging Markets",
@@ -34522,57 +34574,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33"
-  },
-  {
-   "title": "Solutions Engineer, Federal – Department of State, Canada and Latin America",
-   "company": "Skydio",
-   "location": "US Remote",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c"
-  },
-  {
-   "title": "Solutions Engineer, Federal – Department of Homeland Security",
-   "company": "Skydio",
-   "location": "US Remote",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/skydio/60a46f73-4cde-4a78-b39e-650c31b3ff57"
-  },
-  {
-   "title": "Sr. Software Engineer - Control Plane Platform",
-   "company": "Clickhouse",
-   "location": "United States",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": 142000,
-   "salary_max": 250000,
-   "currency": "USD",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/clickhouse/6ac48ac0-de03-4897-b956-b6567493d44b"
   }
  ]
 }
