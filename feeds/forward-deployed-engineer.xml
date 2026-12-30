@@ -6,7 +6,14 @@
 <description>Newly seen roles matching forward deployed engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/forward-deployed-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Senior Forward-Deployed Engineer - EMEA (France) at Clickhouse</title>
+<link>https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85</link>
+<guid isPermaLink="false">8d697f98293a4e21</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>France, remote, senior, via ashby</description>
+</item>
 <item>
 <title>Senior Forward Deployed Engineer, Internal AI Systems at Insitro</title>
 <link>https://jobs.ashbyhq.com/insitro/4a51fc33-8153-408e-aa48-05fef4afd7b2</link>
@@ -34,13 +41,6 @@
 <guid isPermaLink="false">0d42dc7b7eea7af5</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>San Francisco, CA, onsite, unknown, USD 180,000-210,000, via ashby</description>
-</item>
-<item>
-<title>Senior Principal Forward Deployed Engineer at Docker</title>
-<link>https://jobs.ashbyhq.com/docker/370dbdf5-79f3-4885-beb4-dc3b16cfcd5b</link>
-<guid isPermaLink="false">ca585a2a6b9d301e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United States, remote, principal, via ashby</description>
 </item>
 <item>
 <title>Forward Deployed Engineer, Payments at Polygon Labs</title>
@@ -97,6 +97,13 @@
 <guid isPermaLink="false">9efd31ffdbb0b26b</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>San Francisco, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Forward Deployed Engineer at Simple Ai</title>
+<link>https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e</link>
+<guid isPermaLink="false">c0a91b511a2f6f48</guid>
+<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 120,000-200,000, via ashby</description>
 </item>
 <item>
 <title>Forward Deployed Engineer (Enterprise) at Nowadays</title>
