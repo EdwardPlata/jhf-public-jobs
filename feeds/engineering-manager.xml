@@ -6,7 +6,21 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager at Moderntreasury</title>
+<link>https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a</link>
+<guid isPermaLink="false">2469e861d9d57a37</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Francisco, hybrid, manager, USD 245,000-285,000, via ashby</description>
+</item>
+<item>
+<title>Cloud Field Engineering Manager at Canonical</title>
+<link>https://jobicy.com/jobs/173570-cloud-field-engineering-manager</link>
+<guid isPermaLink="false">c803de991bef8e97</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>EMEA, LATAM, Canada, USA, remote, manager, via jobicy</description>
+</item>
 <item>
 <title>DevEx Engineering Manager at Prolific</title>
 <link>https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101</link>
@@ -299,7 +313,7 @@
 <link>https://jobs.ashbyhq.com/mercor/cbff2229-0bf0-4ca4-a794-fb3ff358e8e6</link>
 <guid isPermaLink="false">1d1f11bbc51082d0</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York City, onsite, manager, USD 300,000-500,000, via ashby</description>
+<description>New York City, onsite, manager, USD 250,000-500,000, via ashby</description>
 </item>
 <item>
 <title>Software Engineering Manager, Enterprise Readiness &amp; Identity at Langchain</title>
@@ -692,20 +706,6 @@
 <guid isPermaLink="false">a0737ef3c84fb764</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, hybrid, manager, USD 401,000-445,000, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager, People Innovation Labs at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/1ebb467e-f9f9-40fd-8093-ae6572cbfb5f</link>
-<guid isPermaLink="false">413dda007b65e216</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>New York City, hybrid, manager, USD 347,000-445,000, via ashby</description>
-</item>
-<item>
-<title>Sales Engineering Manager at Sierra</title>
-<link>https://jobs.ashbyhq.com/Sierra/684fe45e-e8ab-40bc-8faa-c291646a48bb</link>
-<guid isPermaLink="false">b2706cc8effe50b4</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, CA, onsite, manager, USD 260,000-330,000, via ashby</description>
 </item>
 </channel>
 </rss>
