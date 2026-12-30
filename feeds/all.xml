@@ -6,7 +6,203 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 16:09:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Contract Orchestration at Zip</title>
+<link>https://jobs.ashbyhq.com/zip/5a90c6db-0891-416c-8121-219f6fc20f7d</link>
+<guid isPermaLink="false">8e12c1ca6f95b4a2</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Toronto, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>Senior Technical Account Manager at Snowflake</title>
+<link>https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1</link>
+<guid isPermaLink="false">eeab171633fe8ee8</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>US-CA-Menlo Park, onsite, manager, USD 131,000-172,200, via ashby</description>
+</item>
+<item>
+<title>Embedded Software Engineer Intern - Fall 2027 at Skydio</title>
+<link>https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260</link>
+<guid isPermaLink="false">55f295c71d9dd9fa</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Mateo, California, United States, hybrid, intern, via ashby</description>
+</item>
+<item>
+<title>Engineering Manager at Moderntreasury</title>
+<link>https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a</link>
+<guid isPermaLink="false">2469e861d9d57a37</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Francisco, hybrid, manager, USD 245,000-285,000, via ashby</description>
+</item>
+<item>
+<title>Data Engineer at Eightsleep</title>
+<link>https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159</link>
+<guid isPermaLink="false">678337617618041c</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Francisco, CA or New York, NY, onsite, unknown, via ashby</description>
+</item>
+<item>
+<title>Backend Engineer at Complif</title>
+<link>https://jobs.ashbyhq.com/complif/b363c30b-91e2-40b4-89e3-51a4a42db259</link>
+<guid isPermaLink="false">b65030cbe5e40759</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Buenos Aires, hybrid, unknown, via ashby</description>
+</item>
+<item>
+<title>Cloud Field Engineering Manager at Canonical</title>
+<link>https://jobicy.com/jobs/173570-cloud-field-engineering-manager</link>
+<guid isPermaLink="false">c803de991bef8e97</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>EMEA, LATAM, Canada, USA, remote, manager, via jobicy</description>
+</item>
+<item>
+<title>Senior Software Engineer at Cyware</title>
+<link>https://jobicy.com/jobs/173568-senior-software-engineer-2</link>
+<guid isPermaLink="false">94cada5e674accd7</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Senior Solutions Engineer - Central at Obsidian Security</title>
+<link>https://jobicy.com/jobs/173565-senior-solutions-engineer-central</link>
+<guid isPermaLink="false">5b56b9734bb9777c</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 140,000-150,000, via jobicy</description>
+</item>
+<item>
+<title>Security Engineer, Detection &amp; Response at Brain Co.</title>
+<link>https://jobicy.com/jobs/173564-security-engineer-detection-response-3</link>
+<guid isPermaLink="false">df2e68c1161c4cd2</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, USD 190,000-325,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer, Federal at Serval</title>
+<link>https://jobicy.com/jobs/173563-solutions-engineer-federal</link>
+<guid isPermaLink="false">edbb8acc9f1707aa</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, USD 300,000-300,000, via jobicy</description>
+</item>
+<item>
+<title>Cloud Field Engineer at Canonical</title>
+<link>https://jobicy.com/jobs/173561-cloud-field-engineer-2</link>
+<guid isPermaLink="false">6be33fc7e6a22949</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Anywhere, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>GTM Systems Engineer at Roboflow</title>
+<link>https://jobicy.com/jobs/173542-gtm-systems-engineer-2</link>
+<guid isPermaLink="false">43a2c03748fa3546</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Full Stack Engineer at Roboflow</title>
+<link>https://jobicy.com/jobs/173536-full-stack-engineer-4</link>
+<guid isPermaLink="false">182164c55a3b134e</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, USD 165,000-195,000, via jobicy</description>
+</item>
+<item>
+<title>Developer Advocate at Roboflow</title>
+<link>https://jobicy.com/jobs/173531-developer-advocate-2</link>
+<guid isPermaLink="false">37b36f1b67d274e6</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Enterprise Solutions Architect at TripActions</title>
+<link>https://jobicy.com/jobs/173530-enterprise-solutions-architect-2</link>
+<guid isPermaLink="false">04d876f2c8cae061</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, unknown, USD 172,800-216,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Site Reliability Engineer at Rise8</title>
+<link>https://jobicy.com/jobs/173514-senior-site-reliability-engineer</link>
+<guid isPermaLink="false">fc7f8265ed31addf</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 168,993-211,241, via jobicy</description>
+</item>
+<item>
+<title>Senior Security Engineer at Rise8</title>
+<link>https://jobicy.com/jobs/173511-senior-security-engineer-2</link>
+<guid isPermaLink="false">53cf9bfea84c717d</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 143,824-179,780, via jobicy</description>
+</item>
+<item>
+<title>Senior Staff AI Security Engineer, AI Platform (AI Native) at Life360</title>
+<link>https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native</link>
+<guid isPermaLink="false">413caf643d44ac17</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, staff, USD 223,000-318,500, via jobicy</description>
+</item>
+<item>
+<title>Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible</link>
+<guid isPermaLink="false">e5600facabe46922</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 175,000-245,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Software Engineer I, Agent Engineering (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible</link>
+<guid isPermaLink="false">0935b62a05a493b9</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>USA, remote, senior, USD 145,000-210,000, via jobicy</description>
+</item>
+<item>
+<title>Senior Manufacturing Engineer II – Factory &amp; Capital Equipment at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244070003</link>
+<guid isPermaLink="false">0923af8afcc8692d</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Tempe, AZ, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Manufacturing Engineer I - Electric Propulsion at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244068003</link>
+<guid isPermaLink="false">68deef711b22623a</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Tempe, AZ, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Senior Manufacturing Engineer I – Solar Array at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244066003</link>
+<guid isPermaLink="false">e1dafa9963819e34</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Tempe, AZ, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>Lead Manufacturing Engineer – Structures &amp; Mechanical at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244046003</link>
+<guid isPermaLink="false">341634ebdf430314</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Tempe, AZ, onsite, lead, via greenhouse</description>
+</item>
+<item>
+<title>Lead Manufacturing Engineer - Integration &amp; Test at Rocket Lab Corporation</title>
+<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244035003</link>
+<guid isPermaLink="false">c8cd5317e2710bb9</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Tempe, AZ, onsite, lead, via greenhouse</description>
+</item>
+<item>
+<title>AI FDE (Forward Deployed Engineer) - New Grad (2027) at Databricks</title>
+<link>https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002</link>
+<guid isPermaLink="false">6d02a91fa599f32d</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>New York City, New York; San Francisco, California, onsite, entry, via greenhouse</description>
+</item>
+<item>
+<title>Senior Staff Software Engineer, Machine Learning, Post Training at Waymo</title>
+<link>https://careers.withwaymo.com/jobs?gh_jid=8495501</link>
+<guid isPermaLink="false">0690f33d2108b162</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>Mountain View, California, onsite, staff, via greenhouse</description>
+</item>
 <item>
 <title>System Software Engineer at NVIDIA</title>
 <link>https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573</link>
@@ -55,13 +251,6 @@
 <guid isPermaLink="false">c352bdcd5df66907</guid>
 <pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
 <description>USA, remote, senior, USD 87,000-149,000, via jobicy</description>
-</item>
-<item>
-<title>Senior Security Engineer, Insider Trust at Robinhood</title>
-<link>https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264</link>
-<guid isPermaLink="false">378bb8e2d02ca73d</guid>
-<pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
-<description>Bellevue, WA; Denver, CO; Menlo Park, CA, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Senior Software Engineer, Database Reliability at Langchain</title>
@@ -484,41 +673,6 @@
 <description>Tempe, AZ, onsite, senior, via greenhouse</description>
 </item>
 <item>
-<title>Senior Manufacturing Engineer II – Factory &amp; Capital Equipment at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244070003</link>
-<guid isPermaLink="false">0923af8afcc8692d</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Phoenix, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Manufacturing Engineer I - Electric Propulsion at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244068003</link>
-<guid isPermaLink="false">68deef711b22623a</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Phoenix, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Manufacturing Engineer I – Solar Array at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244066003</link>
-<guid isPermaLink="false">e1dafa9963819e34</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Phoenix, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Lead Manufacturing Engineer – Structures &amp; Mechanical at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244046003</link>
-<guid isPermaLink="false">341634ebdf430314</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Phoenix, AZ, onsite, lead, via greenhouse</description>
-</item>
-<item>
-<title>Lead Manufacturing Engineer - Integration &amp; Test at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8244035003</link>
-<guid isPermaLink="false">c8cd5317e2710bb9</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Phoenix, AZ, onsite, lead, via greenhouse</description>
-</item>
-<item>
 <title>Senior Integration &amp; Test Engineer II at Rocket Lab Corporation</title>
 <link>https://job-boards.greenhouse.io/rocketlab/jobs/8244001003</link>
 <guid isPermaLink="false">542e37cd850e273b</guid>
@@ -552,160 +706,6 @@
 <guid isPermaLink="false">bec12acc5465b453</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
 <description>Tempe, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Electrical Engineer I at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8241866003</link>
-<guid isPermaLink="false">704230a5763d4567</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Electrical Engineer I - Responsible Engineer at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8241847003</link>
-<guid isPermaLink="false">55e28501253fb144</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Electrical Engineer II - Responsible Engineer at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240236003</link>
-<guid isPermaLink="false">607a9bc1190d2729</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Electrical Engineer I - Sustaining Engineer at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240230003</link>
-<guid isPermaLink="false">94215e41814416f0</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Electrical Engineer II at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240228003</link>
-<guid isPermaLink="false">7950667d998abdb6</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Electrical Engineer II - Sustaining Engineer at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240226003</link>
-<guid isPermaLink="false">ef350ec8d3f05fd4</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Electrical Engineer II - Responsible Engineer at Rocket Lab Corporation</title>
-<link>https://job-boards.greenhouse.io/rocketlab/jobs/8240224003</link>
-<guid isPermaLink="false">f797d97ea395b3f9</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Tempe, AZ, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Staff Software Engineer, Money Group at Gusto, Inc.</title>
-<link>https://job-boards.greenhouse.io/gusto/jobs/8243505</link>
-<guid isPermaLink="false">8f196bd76a7f74cc</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid, hybrid, staff, via greenhouse</description>
-</item>
-<item>
-<title>Staff Hardware Engineer, Energy Controls &amp; Site EMS at Waymo</title>
-<link>https://careers.withwaymo.com/jobs?gh_jid=8512480</link>
-<guid isPermaLink="false">d45679a920a071b9</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Mountain View, CA, US; San Francisco, CA, US, onsite, staff, via greenhouse</description>
-</item>
-<item>
-<title>Senior Mechanical Engineer, High Voltage Infrastructure Design at Waymo</title>
-<link>https://careers.withwaymo.com/jobs?gh_jid=8512457</link>
-<guid isPermaLink="false">74b84fb3879aab8f</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Mountain View, CA, US, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Data Infrastructure at Roblox</title>
-<link>https://careers.roblox.com/jobs/8042572?gh_jid=8042572</link>
-<guid isPermaLink="false">a983136d9f61eb26</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>San Mateo, CA, United States, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Support Engineer at Robinhood</title>
-<link>https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&amp;gh_jid=8521254</link>
-<guid isPermaLink="false">5dd68b85e1df8979</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>Menlo Park, CA, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>GTM AI Engineer at Faire</title>
-<link>https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002</link>
-<guid isPermaLink="false">ecf089bc584929f6</guid>
-<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
-<description>San Francisco, CA, onsite, unknown, USD 116,000-159,500, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer, Infrastructure at Stream</title>
-<link>https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b</link>
-<guid isPermaLink="false">c126bbe0f0502ce1</guid>
-<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
-<description>Amsterdam office, hybrid, staff, via ashby</description>
-</item>
-<item>
-<title>Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation) at Zscaler</title>
-<link>https://job-boards.greenhouse.io/zscaler/jobs/5324348007</link>
-<guid isPermaLink="false">de4e9d90529de1f9</guid>
-<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
-<description>Bangalore, IND, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Technical Writer at Zscaler</title>
-<link>https://job-boards.greenhouse.io/zscaler/jobs/5308662007</link>
-<guid isPermaLink="false">e869edc152051493</guid>
-<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
-<description>Zagreb, HRV, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Manufacturing Test Engineer at ŌURA</title>
-<link>https://job-boards.greenhouse.io/oura/jobs/4571074009</link>
-<guid isPermaLink="false">da1d589d08a03342</guid>
-<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
-<description>Hybrid - Oulu, North Ostrobothnia; On-site - Oulu, North Ostrobothnia, hybrid, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Platform Engineer at Prolific</title>
-<link>https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101</link>
-<guid isPermaLink="false">cb20d20a8d5f0ba6</guid>
-<pubDate>Tue, 29 Dec 2026 11:07:57 +0000</pubDate>
-<description>New York, Hybrid, hybrid, senior, USD 200,000-250,000, via greenhouse</description>
-</item>
-<item>
-<title>Director, Software Engineering, Advertiser Experiences and Business Applications at Roku</title>
-<link>https://www.weareroku.com/jobs/8506800?gh_jid=8506800</link>
-<guid isPermaLink="false">83f166d24a7f8690</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Boston, Massachusetts; San Jose, California, onsite, director, USD 500,000-650,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Hardware Engineer at Roku</title>
-<link>https://www.weareroku.com/jobs/8484207?gh_jid=8484207</link>
-<guid isPermaLink="false">982948d8c0a2e96e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Hsinchu, Taiwan, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>AI Software Engineer, Early Careers at Roku</title>
-<link>https://www.weareroku.com/jobs/8475677?gh_jid=8475677</link>
-<guid isPermaLink="false">c13aaf0f07692582</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Jose, California, onsite, unknown, USD 136,800-282,700, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform at Roku</title>
-<link>https://www.weareroku.com/jobs/8457752?gh_jid=8457752</link>
-<guid isPermaLink="false">ce56a0063ef1fd0c</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Jose, California, onsite, senior, USD 350,000-350,000, via greenhouse</description>
 </item>
 </channel>
 </rss>
