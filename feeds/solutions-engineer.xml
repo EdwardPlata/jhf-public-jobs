@@ -6,7 +6,35 @@
 <description>Newly seen roles matching solutions engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/solutions-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Senior Solutions Engineer - East at Obsidian Security</title>
+<link>https://jobicy.com/jobs/173303-senior-solutions-engineer-east-2</link>
+<guid isPermaLink="false">ccf3b6b76bc7bd5c</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 134,000-197,000, via jobicy</description>
+</item>
+<item>
+<title>Sr. Solutions Engineer (Digital Natives Business) at Neo4j</title>
+<link>https://jobicy.com/jobs/173259-sr-solutions-engineer-digital-natives-business</link>
+<guid isPermaLink="false">d013e614d27e8c4a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 200,000-260,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer - Central at Neo4j</title>
+<link>https://jobicy.com/jobs/173244-solutions-engineer-central</link>
+<guid isPermaLink="false">65fcfd66318a3bca</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 200,000-225,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer at Simple Ai</title>
+<link>https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c</link>
+<guid isPermaLink="false">50d0cbf90078641b</guid>
+<pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
+<description>San Francisco, onsite, unknown, USD 160,000-220,000, via ashby</description>
+</item>
 <item>
 <title>Solutions Engineer - Critical Infrastructure at Echodyne</title>
 <link>https://jobicy.com/jobs/173120-solutions-engineer-critical-infrastructure-2</link>
@@ -468,20 +496,6 @@
 <guid isPermaLink="false">7b559409409f3ff1</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>KR-Seoul, onsite, senior, via ashby</description>
-</item>
-<item>
-<title>Commercial Solutions Engineer - Expansion at Snowflake</title>
-<link>https://jobs.ashbyhq.com/snowflake/3d9f787e-d37f-44e6-8a0b-e7350ad7e323</link>
-<guid isPermaLink="false">1fdacec652fd5771</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>DE-Berlin-Das Center, onsite, unknown, via ashby</description>
-</item>
-<item>
-<title>Solutions Engineer, Ads Solutions - NYC at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb</link>
-<guid isPermaLink="false">9f2d65ff997b709b</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, onsite, unknown, USD 234,000-260,000, via ashby</description>
 </item>
 <item>
 <title>Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco at Openai</title>
