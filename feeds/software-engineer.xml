@@ -6,7 +6,28 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 15:18:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:09:05 +0000</lastBuildDate>
+<item>
+<title>System Software Engineer at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573</link>
+<guid isPermaLink="false">7d135be7738cdeed</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576</link>
+<guid isPermaLink="false">cf98507e7e3cb838</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Founding Software Engineer at Neuroscale AI</title>
+<link>https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578</link>
+<guid isPermaLink="false">e28dd14b7faeb33c</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>remote, unknown, USD 150,000-200,000, via remoteok</description>
+</item>
 <item>
 <title>Staff Software Engineer, Supplier at Zip</title>
 <link>https://jobs.ashbyhq.com/zip/5d2549ca-43dc-40e1-ab50-75ce30fa9169</link>
@@ -685,27 +706,6 @@
 <guid isPermaLink="false">14bf375f9a63298e</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Greece, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Agent Framework at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8495038&amp;gh_jid=8495038</link>
-<guid isPermaLink="false">75cddffcc6f7f549</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, AI Observability at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8494028&amp;gh_jid=8494028</link>
-<guid isPermaLink="false">f6c692fec572e99b</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United Kingdom, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Backend Software Engineer - Response Ops (Application Experience) at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8493942&amp;gh_jid=8493942</link>
-<guid isPermaLink="false">926de1b36b586680</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
