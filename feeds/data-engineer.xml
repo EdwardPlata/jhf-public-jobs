@@ -6,7 +6,14 @@
 <description>Newly seen roles matching data engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<item>
+<title>Data Engineer at Eightsleep</title>
+<link>https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159</link>
+<guid isPermaLink="false">678337617618041c</guid>
+<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
+<description>San Francisco, CA or New York, NY, onsite, unknown, via ashby</description>
+</item>
 <item>
 <title>Senior Director of Data Engineering at Arcadia</title>
 <link>https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06</link>
@@ -132,13 +139,6 @@
 <guid isPermaLink="false">950dbf95e624caa4</guid>
 <pubDate>Tue, 22 Dec 2026 08:04:08 +0000</pubDate>
 <description>Hong Kong, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Data Engineer at Discord</title>
-<link>https://job-boards.greenhouse.io/discord/jobs/8942144002</link>
-<guid isPermaLink="false">a1c49ff9fe73175c</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco Bay Area, onsite, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Async-first Python / Data Engineer &amp; Technical DACH Localization / AI QA Specialist (10+ yrs). at SEEKING WORK</title>
