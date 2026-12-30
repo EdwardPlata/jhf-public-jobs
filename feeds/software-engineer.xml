@@ -6,7 +6,63 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Senior Software Engineer, Database Reliability at Langchain</title>
+<link>https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3</link>
+<guid isPermaLink="false">d56cc575f308376f</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>San Francisco, CA, onsite, senior, USD 185,000-250,000, via ashby</description>
+</item>
+<item>
+<title>Software Engineer I (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2</link>
+<guid isPermaLink="false">f5433ad7f6065862</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 107,500-147,500, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
+<link>https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible</link>
+<guid isPermaLink="false">bba0dc4964cc02d9</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 125,000-175,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer, Modeling and Simulation at Kairos Power</title>
+<link>https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation</link>
+<guid isPermaLink="false">b7391e38c3847581</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 106,322-125,085, via jobicy</description>
+</item>
+<item>
+<title>Senior Android Software Engineer, Consumer Engineering at Reddit</title>
+<link>https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering</link>
+<guid isPermaLink="false">47547aece2f5d5bc</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, senior, USD 190,800-267,100, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer, AI-Native Systems at Wheel</title>
+<link>https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems</link>
+<guid isPermaLink="false">2b21eaae004f3a0a</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, staff, USD 185,725-264,500, via jobicy</description>
+</item>
+<item>
+<title>Backend Software Engineer, Credit Cards &amp; Banking at Robinhood</title>
+<link>https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&amp;gh_jid=8486080</link>
+<guid isPermaLink="false">89c78f79bda8cf44</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>Bellevue, WA; Menlo Park, CA; New York, NY, onsite, unknown, via greenhouse</description>
+</item>
+<item>
+<title>Software Engineer, Access &amp; Identity Management at Point72</title>
+<link>https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002</link>
+<guid isPermaLink="false">5bb7c44c95b732a9</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>India, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Cloud Services Software Engineer at NVIDIA</title>
 <link>https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558</link>
@@ -358,13 +414,6 @@
 <description>Gurugram, onsite, unknown, via greenhouse</description>
 </item>
 <item>
-<title>Software Engineer 3, Identity and Access Management at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=8414057</link>
-<guid isPermaLink="false">c1efa51d0f17551e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Dublin, Ireland, onsite, unknown, via greenhouse</description>
-</item>
-<item>
 <title>Software Engineer 2, Atlas Growth Partner Integrations at MongoDB</title>
 <link>https://www.mongodb.com/careers/job/?gh_jid=8383896</link>
 <guid isPermaLink="false">a9ff6609cb47df72</guid>
@@ -398,13 +447,6 @@
 <guid isPermaLink="false">cb9e09b172f9714f</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Dublin, Ireland, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer at MongoDB</title>
-<link>https://www.mongodb.com/careers/job/?gh_jid=7870848</link>
-<guid isPermaLink="false">d0f1a026a199953f</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>New York City, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Senior Software Engineer, Native Mobile at Coinbase</title>
@@ -664,48 +706,6 @@
 <guid isPermaLink="false">ec5302a98f7877f0</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom, onsite, principal, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Search Engineering - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8476465&amp;gh_jid=8476465</link>
-<guid isPermaLink="false">3b7847fc28416561</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer - Agent Framework at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8468932&amp;gh_jid=8468932</link>
-<guid isPermaLink="false">9878dca6c89f1b78</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, AI Observability at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8468926&amp;gh_jid=8468926</link>
-<guid isPermaLink="false">a7037e3a31f9faa2</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineering Manager - Search Relevance - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8468827&amp;gh_jid=8468827</link>
-<guid isPermaLink="false">50e2f7fc2b75a619</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II - AI Observability at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8446124&amp;gh_jid=8446124</link>
-<guid isPermaLink="false">2e8035b2d1fd7360</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Portugal, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II - AI Observability at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8446123&amp;gh_jid=8446123</link>
-<guid isPermaLink="false">b3737173c4eba250</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
