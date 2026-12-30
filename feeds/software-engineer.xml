@@ -6,7 +6,21 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:18:24 +0000</lastBuildDate>
+<item>
+<title>Staff Software Engineer, Supplier at Zip</title>
+<link>https://jobs.ashbyhq.com/zip/5d2549ca-43dc-40e1-ab50-75ce30fa9169</link>
+<guid isPermaLink="false">a03a00c69a8dcd6c</guid>
+<pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
+<description>San Francisco, hybrid, staff, via ashby</description>
+</item>
+<item>
+<title>Software Engineer II, Risk Engineering at Flex</title>
+<link>https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering</link>
+<guid isPermaLink="false">28830b5da6fe3e57</guid>
+<pubDate>Wed, 30 Dec 2026 15:18:24 +0000</pubDate>
+<description>Anywhere, remote, unknown, USD 120,000-175,000, via jobicy</description>
+</item>
 <item>
 <title>Senior Software Engineer, Database Reliability at Langchain</title>
 <link>https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3</link>
@@ -692,20 +706,6 @@
 <guid isPermaLink="false">926de1b36b586680</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Spain, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer II - Kibana Platform Security at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8493938&amp;gh_jid=8493938</link>
-<guid isPermaLink="false">913d6fae5afdbe01</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Spain, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Principal Software Engineer - Search Infra - Elasticsearch at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8487295&amp;gh_jid=8487295</link>
-<guid isPermaLink="false">ec5302a98f7877f0</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom, onsite, principal, via greenhouse</description>
 </item>
 </channel>
 </rss>
