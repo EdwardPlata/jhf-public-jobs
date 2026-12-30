@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:10:19+00:00",
+ "generated_at": "2026-12-30T23:10:43+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -91,26 +91,26 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2596,
-  "companies": 491,
-  "posted_last_7_days": 371
+  "jobs": 2617,
+  "companies": 493,
+  "posted_last_7_days": 338
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 733
+   "jobs": 738
   },
   {
    "keyword": "solutions architect",
-   "jobs": 201
+   "jobs": 202
   },
   {
    "keyword": "engineering manager",
-   "jobs": 135
+   "jobs": 137
   },
   {
    "keyword": "security engineer",
-   "jobs": 126
+   "jobs": 129
   },
   {
    "keyword": "forward deployed engineer",
@@ -118,7 +118,7 @@
   },
   {
    "keyword": "solutions engineer",
-   "jobs": 87
+   "jobs": 89
   },
   {
    "keyword": "sales engineer",
@@ -126,7 +126,7 @@
   },
   {
    "keyword": "systems engineer",
-   "jobs": 65
+   "jobs": 66
   },
   {
    "keyword": "support engineer",
@@ -138,7 +138,7 @@
   },
   {
    "keyword": "backend engineer",
-   "jobs": 53
+   "jobs": 54
   },
   {
    "keyword": "ai engineer",
@@ -153,11 +153,11 @@
    "jobs": 51
   },
   {
-   "keyword": "platform engineer",
-   "jobs": 46
+   "keyword": "reliability engineer",
+   "jobs": 47
   },
   {
-   "keyword": "reliability engineer",
+   "keyword": "platform engineer",
    "jobs": 46
   },
   {
@@ -182,19 +182,19 @@
   },
   {
    "keyword": "site reliability engineer",
-   "jobs": 36
+   "jobs": 37
+  },
+  {
+   "keyword": "data engineer",
+   "jobs": 32
   },
   {
    "keyword": "member of technical staff",
    "jobs": 32
   },
   {
-   "keyword": "data engineer",
-   "jobs": 31
-  },
-  {
    "keyword": "technical account manager",
-   "jobs": 29
+   "jobs": 30
   },
   {
    "keyword": "operations engineer",
@@ -206,7 +206,11 @@
   },
   {
    "keyword": "full stack engineer",
-   "jobs": 23
+   "jobs": 24
+  },
+  {
+   "keyword": "field engineer",
+   "jobs": 22
   },
   {
    "keyword": "research scientist",
@@ -215,10 +219,6 @@
   {
    "keyword": "electrical engineer",
    "jobs": 21
-  },
-  {
-   "keyword": "field engineer",
-   "jobs": 20
   },
   {
    "keyword": "network engineer",
@@ -301,16 +301,16 @@
    "jobs": 7
   },
   {
+   "keyword": "developer advocate",
+   "jobs": 6
+  },
+  {
    "keyword": "ml engineer",
    "jobs": 6
   },
   {
    "keyword": "technical architect",
    "jobs": 6
-  },
-  {
-   "keyword": "developer advocate",
-   "jobs": 5
   },
   {
    "keyword": "developer relations",
@@ -450,6 +450,382 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Engineering Manager",
+   "company": "Moderntreasury",
+   "location": "San Francisco",
+   "workplace": "hybrid",
+   "seniority": "manager",
+   "salary_min": 245000,
+   "salary_max": 285000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a"
+  },
+  {
+   "title": "Senior Staff Software Engineer, Machine Learning, Post Training",
+   "company": "Waymo",
+   "location": "Mountain View, California",
+   "workplace": "onsite",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8495501"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Eightsleep",
+   "location": "San Francisco, CA or New York, NY",
+   "workplace": "onsite",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159"
+  },
+  {
+   "title": "Staff Software Engineer, Contract Orchestration",
+   "company": "Zip",
+   "location": "Toronto",
+   "workplace": "hybrid",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/zip/5a90c6db-0891-416c-8121-219f6fc20f7d"
+  },
+  {
+   "title": "Cloud Field Engineering Manager",
+   "company": "Canonical",
+   "location": "EMEA, LATAM, Canada, USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "engineering manager",
+    "field engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173570-cloud-field-engineering-manager"
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Cyware",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173568-senior-software-engineer-2"
+  },
+  {
+   "title": "Senior Solutions Engineer - Central",
+   "company": "Obsidian Security",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 140000,
+   "salary_max": 150000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "solutions engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173565-senior-solutions-engineer-central"
+  },
+  {
+   "title": "Security Engineer, Detection & Response",
+   "company": "Brain Co.",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 190000,
+   "salary_max": 325000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173564-security-engineer-detection-response-3"
+  },
+  {
+   "title": "Solutions Engineer, Federal",
+   "company": "Serval",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 300000,
+   "salary_max": 300000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "solutions engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173563-solutions-engineer-federal"
+  },
+  {
+   "title": "Cloud Field Engineer",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "field engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Complif",
+   "location": "Buenos Aires",
+   "workplace": "hybrid",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "backend engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/complif/b363c30b-91e2-40b4-89e3-51a4a42db259"
+  },
+  {
+   "title": "Senior Technical Account Manager",
+   "company": "Snowflake",
+   "location": "US-CA-Menlo Park",
+   "workplace": "onsite",
+   "seniority": "manager",
+   "salary_min": 131000,
+   "salary_max": 172200,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "technical account manager"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1"
+  },
+  {
+   "title": "Embedded Software Engineer Intern - Fall 2027",
+   "company": "Skydio",
+   "location": "San Mateo, California, United States",
+   "workplace": "hybrid",
+   "seniority": "intern",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260"
+  },
+  {
+   "title": "GTM Systems Engineer",
+   "company": "Roboflow",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "systems engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173542-gtm-systems-engineer-2"
+  },
+  {
+   "title": "Full Stack Engineer",
+   "company": "Roboflow",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 165000,
+   "salary_max": 195000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "full stack engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173536-full-stack-engineer-4"
+  },
+  {
+   "title": "Developer Advocate",
+   "company": "Roboflow",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "developer advocate"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173531-developer-advocate-2"
+  },
+  {
+   "title": "Enterprise Solutions Architect",
+   "company": "TripActions",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 172800,
+   "salary_max": 216000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "solutions architect"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173530-enterprise-solutions-architect-2"
+  },
+  {
+   "title": "Senior Site Reliability Engineer",
+   "company": "Rise8",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 168993,
+   "salary_max": 211241,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "reliability engineer",
+    "site reliability engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173514-senior-site-reliability-engineer"
+  },
+  {
+   "title": "Senior Security Engineer",
+   "company": "Rise8",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 143824,
+   "salary_max": 179780,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173511-senior-security-engineer-2"
+  },
+  {
+   "title": "Senior Staff AI Security Engineer, AI Platform (AI Native)",
+   "company": "Life360",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": 223000,
+   "salary_max": 318500,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native"
+  },
+  {
+   "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+   "company": "Smartsheet",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 175000,
+   "salary_max": 245000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible"
+  },
+  {
+   "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+   "company": "Smartsheet",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 145000,
+   "salary_max": 210000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible"
+  },
   {
    "title": "Staff Software Engineer, Supplier",
    "company": "Zip",
@@ -1167,14 +1543,14 @@
   {
    "title": "Senior Security Engineer, Insider Trust",
    "company": "Robinhood",
-   "location": "Bellevue, WA; Denver, CO; Menlo Park, CA",
-   "workplace": "onsite",
+   "location": "US, Remote",
+   "workplace": "remote",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-30T15:18:24.235234+00:00",
+   "first_seen": "2026-12-29T23:08:02.659121+00:00",
    "keywords": [
     "security engineer"
    ],
@@ -1337,14 +1713,14 @@
   {
    "title": "Senior Manufacturing Engineer I – Solar Array",
    "company": "Rocket Lab Corporation",
-   "location": "Phoenix, AZ",
+   "location": "Tempe, AZ",
    "workplace": "onsite",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "manufacturing engineer"
    ],
@@ -1354,14 +1730,14 @@
   {
    "title": "Senior Manufacturing Engineer II – Factory & Capital Equipment",
    "company": "Rocket Lab Corporation",
-   "location": "Phoenix, AZ",
+   "location": "Tempe, AZ",
    "workplace": "onsite",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "manufacturing engineer"
    ],
@@ -1371,14 +1747,14 @@
   {
    "title": "Senior Manufacturing Engineer I - Electric Propulsion",
    "company": "Rocket Lab Corporation",
-   "location": "Phoenix, AZ",
+   "location": "Tempe, AZ",
    "workplace": "onsite",
    "seniority": "senior",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "manufacturing engineer"
    ],
@@ -1388,14 +1764,14 @@
   {
    "title": "Lead Manufacturing Engineer – Structures & Mechanical",
    "company": "Rocket Lab Corporation",
-   "location": "Phoenix, AZ",
+   "location": "Tempe, AZ",
    "workplace": "onsite",
    "seniority": "lead",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "manufacturing engineer"
    ],
@@ -1405,14 +1781,14 @@
   {
    "title": "Lead Manufacturing Engineer - Integration & Test",
    "company": "Rocket Lab Corporation",
-   "location": "Phoenix, AZ",
+   "location": "Tempe, AZ",
    "workplace": "onsite",
    "seniority": "lead",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29T23:08:02.659121+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "manufacturing engineer"
    ],
@@ -6315,7 +6691,7 @@
    "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5"
   },
   {
-   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+   "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
    "company": "Databricks",
    "location": "New York City, New York; San Francisco, California",
    "workplace": "onsite",
@@ -6324,7 +6700,7 @@
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-23",
-   "first_seen": "2026-12-23T20:04:04.627477+00:00",
+   "first_seen": "2026-12-30T23:09:27.209840+00:00",
    "keywords": [
     "forward deployed engineer"
    ],
@@ -31631,7 +32007,7 @@
    "location": "New York City",
    "workplace": "onsite",
    "seniority": "manager",
-   "salary_min": 300000,
+   "salary_min": 250000,
    "salary_max": 500000,
    "currency": "USD",
    "posted": "2026-12-01",
@@ -34199,381 +34575,6 @@
    ],
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8199161003"
-  },
-  {
-   "title": "Software Engineer - Data",
-   "company": "IMC",
-   "location": "Mumbai, India",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5049643101"
-  },
-  {
-   "title": "Manager, Delivery Solutions Architects",
-   "company": "Databricks",
-   "location": "Munich, Germany",
-   "workplace": "onsite",
-   "seniority": "manager",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-27",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002"
-  },
-  {
-   "title": "Principal Security Software Engineer - Identity Access Management (IAM)",
-   "company": "Roblox",
-   "location": "San Mateo, CA, United States",
-   "workplace": "onsite",
-   "seniority": "principal",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.roblox.com/jobs/8283619?gh_jid=8283619"
-  },
-  {
-   "title": "Senior Product Engineer - Brand",
-   "company": "Faire",
-   "location": "Kitchener-Waterloo, ON; Toronto, ON",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": 160000,
-   "salary_max": 220000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "product engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/faire/jobs/8959279002?gh_jid=8959279002"
-  },
-  {
-   "title": "Senior Backend Engineer - ClickPipes Platform",
-   "company": "Clickhouse",
-   "location": "Germany",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": 147000,
-   "salary_max": 238000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "backend engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b"
-  },
-  {
-   "title": "Senior Data Analyst",
-   "company": "Handoff",
-   "location": "São Paulo",
-   "workplace": "hybrid",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "data analyst"
-   ],
-   "source": "lever",
-   "url": "https://jobs.lever.co/handoff/9fbbd2b0-83cc-492d-b2a7-2b56563e61cb"
-  },
-  {
-   "title": "Product Engineer",
-   "company": "Zeit Ai",
-   "location": "London",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 85000,
-   "salary_max": 125000,
-   "currency": "GBP",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "product engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
-  },
-  {
-   "title": "Staff Forward Deployed AI Engineer",
-   "company": "MongoDB",
-   "location": "Bengaluru",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "ai engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154"
-  },
-  {
-   "title": "Senior Solution Engineer - Acquisition",
-   "company": "Snowflake",
-   "location": "DE-Germany-Remote",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "solution engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/357d22a5-666d-476d-9f39-a5d5c120dbab"
-  },
-  {
-   "title": "Solutions Architect",
-   "company": "MongoDB",
-   "location": "Mumbai",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8418729"
-  },
-  {
-   "title": "Platform Engineer - Database",
-   "company": "Supabase",
-   "location": "Remote, EMEA",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "platform engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9"
-  },
-  {
-   "title": "Enterprise Sales Engineer - Germany",
-   "company": "Datadog",
-   "location": "Germany, Remote",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "sales engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434"
-  },
-  {
-   "title": "Solutions Engineer - Milan",
-   "company": "Legora",
-   "location": "Milan",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 72000,
-   "salary_max": 105000,
-   "currency": "EUR",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/legora/5a51ffc6-f780-4c55-b130-5fc9ad51c31f"
-  },
-  {
-   "title": "Site Reliability Engineer (US - Pacific/mountain time)",
-   "company": "Posthog",
-   "location": "Remote (US)",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "reliability engineer",
-    "site reliability engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4"
-  },
-  {
-   "title": "Solutions Architect, Pre-Sales (Migrations & AI)",
-   "company": "Snowflake",
-   "location": "AE-Dubai",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/440ec976-a307-4575-abab-554aef8151a4"
-  },
-  {
-   "title": "Software Engineer - Security",
-   "company": "Speak",
-   "location": "San Francisco",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 150000,
-   "salary_max": 280000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/speak/72f49e30-a0bc-4081-bcfe-16bdd7181ccc"
-  },
-  {
-   "title": "Software Engineer - Activation",
-   "company": "Speak",
-   "location": "San Francisco",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 150000,
-   "salary_max": 280000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/speak/48c5fa3d-d335-4efa-8b3b-2a0d5f30c70a"
-  },
-  {
-   "title": "Data Engineer",
-   "company": "Discord",
-   "location": "San Francisco Bay Area",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "data engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002"
-  },
-  {
-   "title": "Senior Software Engineer, Enterprise Platform",
-   "company": "Discord",
-   "location": "San Francisco Bay Area",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8958889002"
-  },
-  {
-   "title": "GTM Engineer",
-   "company": "Llamaindex",
-   "location": "San Francisco",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": 120000,
-   "salary_max": 180000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "gtm engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/llamaindex/3e7dfcda-dd8d-47d2-ba6b-7ab5479bfddd"
-  },
-  {
-   "title": "Senior Cloud Security Engineer",
-   "company": "Anyscale",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": 200000,
-   "salary_max": 240000,
-   "currency": "USD",
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "security engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/anyscale/cdc7becf-6d38-4e1d-8ff8-ba4f84d5accc"
-  },
-  {
-   "title": "Solutions Engineer, Federal – U.S. Air Force",
-   "company": "Skydio",
-   "location": "US Remote",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33"
   }
  ]
 }
