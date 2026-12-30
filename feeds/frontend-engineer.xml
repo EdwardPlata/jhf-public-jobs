@@ -6,7 +6,14 @@
 <description>Newly seen roles matching frontend engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/frontend-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 04:35:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<item>
+<title>Frontend Engineer, Ads at Reddit</title>
+<link>https://jobicy.com/jobs/173277-frontend-engineer-ads-2</link>
+<guid isPermaLink="false">71fe2a91e85ff7c2</guid>
+<pubDate>Wed, 30 Dec 2026 11:08:01 +0000</pubDate>
+<description>USA, remote, unknown, USD 164,200-229,900, via jobicy</description>
+</item>
 <item>
 <title>Senior Frontend Engineer, Enterprise Readiness &amp; Identity at Langchain</title>
 <link>https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208</link>
