@@ -6,7 +6,28 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 15:18:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:09:05 +0000</lastBuildDate>
+<item>
+<title>System Software Engineer at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573</link>
+<guid isPermaLink="false">7d135be7738cdeed</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>US Only, remote, unknown, via remoteok</description>
+</item>
+<item>
+<title>Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576</link>
+<guid isPermaLink="false">cf98507e7e3cb838</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Founding Software Engineer at Neuroscale AI</title>
+<link>https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578</link>
+<guid isPermaLink="false">e28dd14b7faeb33c</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:05 +0000</pubDate>
+<description>remote, unknown, USD 150,000-200,000, via remoteok</description>
+</item>
 <item>
 <title>Staff Software Engineer, Supplier at Zip</title>
 <link>https://jobs.ashbyhq.com/zip/5d2549ca-43dc-40e1-ab50-75ce30fa9169</link>
@@ -685,27 +706,6 @@
 <guid isPermaLink="false">ce56a0063ef1fd0c</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>San Jose, California, onsite, senior, USD 350,000-350,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Research Data Scientist at Roku</title>
-<link>https://www.weareroku.com/jobs/8457411?gh_jid=8457411</link>
-<guid isPermaLink="false">d2f49a650219b4af</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Cambridge, United Kingdom, onsite, senior, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Roku Streaming Apps at Roku</title>
-<link>https://www.weareroku.com/jobs/8431636?gh_jid=8431636</link>
-<guid isPermaLink="false">868471e6eeb2ae7e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Jose, California, onsite, senior, USD 141,300-360,700, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Search &amp; Recommendations Platform at Roku</title>
-<link>https://www.weareroku.com/jobs/8417253?gh_jid=8417253</link>
-<guid isPermaLink="false">936e2f51848ddc85</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Aarhus, Denmark, onsite, senior, via greenhouse</description>
 </item>
 </channel>
 </rss>
