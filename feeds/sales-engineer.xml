@@ -6,7 +6,21 @@
 <description>Newly seen roles matching sales engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sales-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Sales Engineering Director - Emerging Markets at Zscaler</title>
+<link>https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589</link>
+<guid isPermaLink="false">29678c829b1bc27f</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>EMEA, remote, director, via remoteok</description>
+</item>
+<item>
+<title>Enterprise Sales Engineer - Benelux at Datadog</title>
+<link>https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478</link>
+<guid isPermaLink="false">983cf459ccea893b</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>Amsterdam, The Netherlands, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors at Zscaler</title>
 <link>https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548</link>
@@ -391,13 +405,6 @@
 <guid isPermaLink="false">b283edeadbce3726</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>Ontario, Canada, Remote, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Enterprise Sales Engineer - Benelux at Datadog</title>
-<link>https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478</link>
-<guid isPermaLink="false">983cf459ccea893b</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>The Netherlands, Remote, remote, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Regional Manager, Sales Engineering - Major Accounts (Central) at Datadog</title>
