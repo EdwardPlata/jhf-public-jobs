@@ -6,7 +6,56 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Senior Software Engineer - DevOps Big Data at Roku</title>
+<link>https://www.weareroku.com/jobs/8484520?gh_jid=8484520</link>
+<guid isPermaLink="false">0c9764331af66d31</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>Bengaluru, India, onsite, senior, via greenhouse</description>
+</item>
+<item>
+<title>2027 Summer Intern, Embedded Software Engineer at Nuro</title>
+<link>https://nuro.ai/careersitem?gh_jid=8470421</link>
+<guid isPermaLink="false">69f78bee43d7f425</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>Mountain View, California (HQ), onsite, intern, USD 11,500-11,500, via greenhouse</description>
+</item>
+<item>
+<title>Principal Software Engineer at NetDocuments</title>
+<link>https://jobicy.com/jobs/173698-principal-software-engineer-2</link>
+<guid isPermaLink="false">2632def7e724ca7e</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, principal, USD 200,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer at webAI</title>
+<link>https://jobicy.com/jobs/173648-software-engineer</link>
+<guid isPermaLink="false">d10c9c43509cac8b</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer at Signifyd</title>
+<link>https://jobicy.com/jobs/173608-staff-software-engineer-2</link>
+<guid isPermaLink="false">396a1722706a5f31</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, staff, via jobicy</description>
+</item>
+<item>
+<title>Senior Software Engineer, Back-End Focus at Kin Insurance</title>
+<link>https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus</link>
+<guid isPermaLink="false">334e3d85ca5710ee</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, senior, USD 122,000-153,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineer, Back-End Focus at Kin Insurance</title>
+<link>https://jobicy.com/jobs/173599-software-engineer-back-end-focus</link>
+<guid isPermaLink="false">7af9c2e246163fe7</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>Canada, USA, remote, unknown, USD 110,000-127,000, via jobicy</description>
+</item>
 <item>
 <title>Staff Software Engineer, Contract Orchestration at Zip</title>
 <link>https://jobs.ashbyhq.com/zip/5a90c6db-0891-416c-8121-219f6fc20f7d</link>
@@ -657,55 +706,6 @@
 <guid isPermaLink="false">0b3c2032c6b46ce1</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Foster City, CA, onsite, staff, USD 254,000-350,000, via lever</description>
-</item>
-<item>
-<title>Software Engineer - Perception Metrics Platform at Zoox</title>
-<link>https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452</link>
-<guid isPermaLink="false">5fefc06977103b39</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, hybrid, unknown, USD 150,000-220,000, via lever</description>
-</item>
-<item>
-<title>Senior/Staff Embedded Software Engineer at Zoox</title>
-<link>https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4</link>
-<guid isPermaLink="false">496f7d3e2add081b</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, onsite, staff, USD 195,000-301,000, via lever</description>
-</item>
-<item>
-<title>Senior Software Engineer - Data Offload at Zoox</title>
-<link>https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0</link>
-<guid isPermaLink="false">9d4bdbf1f09849d4</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, hybrid, senior, USD 219,000-315,000, via lever</description>
-</item>
-<item>
-<title>Senior Software Engineer - Software Core Tools at Zoox</title>
-<link>https://jobs.lever.co/zoox/894881b8-3b4d-405b-bb77-d11fd0ce4583</link>
-<guid isPermaLink="false">9a63bc24b449324a</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Diego, CA, hybrid, senior, USD 191,000-240,000, via lever</description>
-</item>
-<item>
-<title>Staff Software Engineer – Cloud &amp; Embedded Systems Configuration at Zoox</title>
-<link>https://jobs.lever.co/zoox/4c616be1-4d0c-42fc-9413-cc78b2f8df20</link>
-<guid isPermaLink="false">88f46b0da1837b4e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, hybrid, staff, USD 250,000-315,000, via lever</description>
-</item>
-<item>
-<title>Senior Software Engineer - Simulation Data Platform at Zoox</title>
-<link>https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265</link>
-<guid isPermaLink="false">4f6648d74383b4f8</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, hybrid, senior, USD 230,000-277,000, via lever</description>
-</item>
-<item>
-<title>Software Engineer II - Kibana Platform Security at Elastic</title>
-<link>https://jobs.elastic.co/jobs?gh_jid=8501891&amp;gh_jid=8501891</link>
-<guid isPermaLink="false">5d1dafa76f77e944</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United Kingdom, onsite, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
