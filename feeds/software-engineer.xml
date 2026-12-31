@@ -6,7 +6,49 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:09:34 +0000</lastBuildDate>
+<item>
+<title>Infrastructure Software Engineer, Fleet Automation at Dropbox</title>
+<link>https://jobs.dropbox.com/listing/8522670?gh_jid=8522670</link>
+<guid isPermaLink="false">919cb971124da7d9</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>Remote - US: Select locations, remote, unknown, USD 183,600-183,600, via greenhouse</description>
+</item>
+<item>
+<title>Senior Software Engineer, Data Governance (US) at Trm Labs</title>
+<link>https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90</link>
+<guid isPermaLink="false">32ad298335df600e</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>United States, remote, senior, via ashby</description>
+</item>
+<item>
+<title>Staff Software Engineer, Data Governance (US) at Trm Labs</title>
+<link>https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae</link>
+<guid isPermaLink="false">bed3163232369272</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>United States, remote, staff, via ashby</description>
+</item>
+<item>
+<title>Senior Software Engineer, Ad Platform at Wurl</title>
+<link>https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform</link>
+<guid isPermaLink="false">655b283ca6625385</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>USA, remote, senior, USD 160,000-282,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer, Tech Lead - NetBox Core at NetBox Labs</title>
+<link>https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2</link>
+<guid isPermaLink="false">07875a2b2de3dbf8</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>USA, remote, staff, USD 220,000-240,000, via jobicy</description>
+</item>
+<item>
+<title>Principal Software Engineer – Telemetry &amp; Distributed Systems at Zscaler</title>
+<link>https://job-boards.greenhouse.io/zscaler/jobs/5324366007</link>
+<guid isPermaLink="false">a8b8f7f15b98e383</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>Santa Clara, California, USA, onsite, principal, via greenhouse</description>
+</item>
 <item>
 <title>Senior Software Engineer - DevOps Big Data at Roku</title>
 <link>https://www.weareroku.com/jobs/8484520?gh_jid=8484520</link>
@@ -300,13 +342,6 @@
 <guid isPermaLink="false">868471e6eeb2ae7e</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>San Jose, California, onsite, senior, USD 141,300-360,700, via greenhouse</description>
-</item>
-<item>
-<title>Senior Software Engineer, Search &amp; Recommendations Platform at Roku</title>
-<link>https://www.weareroku.com/jobs/8417253?gh_jid=8417253</link>
-<guid isPermaLink="false">936e2f51848ddc85</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Aarhus, Denmark, onsite, senior, via greenhouse</description>
 </item>
 <item>
 <title>Software Engineer at Salesloft</title>
@@ -671,41 +706,6 @@
 <guid isPermaLink="false">96ac6cfb4835509c</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>United States, onsite, staff, USD 232,000-232,000, via greenhouse</description>
-</item>
-<item>
-<title>Staff Software Engineer at BILL</title>
-<link>https://www.bill.com/job?6251823004&amp;gh_jid=6251823004</link>
-<guid isPermaLink="false">b332b4fa9e3f0c70</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>United States, onsite, staff, USD 184,000-184,000, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer - Python, Agentic Systems at Akuna Capital</title>
-<link>https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931</link>
-<guid isPermaLink="false">374995d6ea083ad1</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Chicago, IL, onsite, unknown, USD 150,000-150,000, via greenhouse</description>
-</item>
-<item>
-<title>Senior Staff Software Engineer, Perception Sensors at Agility Robotics</title>
-<link>https://www.agilityrobotics.com/about/job-post?gh_jid=6236599004</link>
-<guid isPermaLink="false">87ac7de3f8bfd25e</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Remote, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer, AI Perception at Agility Robotics</title>
-<link>https://www.agilityrobotics.com/about/job-post?gh_jid=6236372004</link>
-<guid isPermaLink="false">48376646021a6353</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA), hybrid, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Senior/Staff Software Engineer, ML Performance Optimization at Zoox</title>
-<link>https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b</link>
-<guid isPermaLink="false">0b3c2032c6b46ce1</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Foster City, CA, onsite, staff, USD 254,000-350,000, via lever</description>
 </item>
 </channel>
 </rss>
