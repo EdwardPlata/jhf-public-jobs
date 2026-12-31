@@ -6,7 +6,14 @@
 <description>Newly seen roles matching support engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/support-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Web Integrations Support Engineer at Smartling</title>
+<link>https://jobicy.com/jobs/173774-web-integrations-support-engineer-2</link>
+<guid isPermaLink="false">806415dd5e893e3a</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, unknown, USD 90,000-110,000, via jobicy</description>
+</item>
 <item>
 <title>Support Engineer at Robinhood</title>
 <link>https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&amp;gh_jid=8521254</link>
@@ -104,13 +111,6 @@
 <guid isPermaLink="false">897eb7fd7e57041a</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>APAC | Remote: Australia, remote, senior, via ashby</description>
-</item>
-<item>
-<title>Technical Support Engineer at Permitflow</title>
-<link>https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd</link>
-<guid isPermaLink="false">1c588c49edfe1b93</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>New York City, NY, hybrid, unknown, USD 130,000-150,000, via ashby</description>
 </item>
 <item>
 <title>Senior Support Engineer, EMEA and APAC at Litellm</title>
