@@ -6,7 +6,14 @@
 <description>Newly seen roles matching solutions architect, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/solutions-architect.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Account Solutions Architect I at Tekion</title>
+<link>https://jobicy.com/jobs/173735-account-solutions-architect-i</link>
+<guid isPermaLink="false">f5d45e50356e17fd</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, unknown, USD 66,000-110,000, via jobicy</description>
+</item>
 <item>
 <title>Enterprise Solutions Architect at TripActions</title>
 <link>https://jobicy.com/jobs/173530-enterprise-solutions-architect-2</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">e818491441c4cd36</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote, Germany, remote, senior, via greenhouse</description>
-</item>
-<item>
-<title>Solutions Architect at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</link>
-<guid isPermaLink="false">eb0c4df04cf66ac8</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, remote, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
