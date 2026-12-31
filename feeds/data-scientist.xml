@@ -6,7 +6,21 @@
 <description>Newly seen roles matching data scientist, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/data-scientist.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 11:08:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Lead Data Scientist at ParetoHealth</title>
+<link>https://jobicy.com/jobs/173605-lead-data-scientist</link>
+<guid isPermaLink="false">5a0712c8918e4500</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, lead, via jobicy</description>
+</item>
+<item>
+<title>Business Data Scientist 5 at Waymo</title>
+<link>https://careers.withwaymo.com/jobs?gh_jid=8472130</link>
+<guid isPermaLink="false">138152b8c1201f07</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>PERM - N/A, onsite, unknown, via greenhouse</description>
+</item>
 <item>
 <title>Sr. Data Scientist II (Remote Eligible) at Smartsheet</title>
 <link>https://jobicy.com/jobs/173403-sr-data-scientist-ii-remote-eligible</link>
@@ -118,13 +132,6 @@
 <guid isPermaLink="false">be247ee10201c55e</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid, hybrid, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Data Scientist, Enterprise Analytics at GitLab</title>
-<link>https://job-boards.greenhouse.io/gitlab/jobs/8963786002</link>
-<guid isPermaLink="false">ddf0462a90253f40</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, United Kingdom, remote, unknown, via greenhouse</description>
 </item>
 <item>
 <title>Sr Data Scientist at Dataiku</title>
