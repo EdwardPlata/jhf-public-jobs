@@ -6,7 +6,14 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:09:34 +0000</lastBuildDate>
+<item>
+<title>Senior Engineering Manager, Infrastructure at Maven Clinic</title>
+<link>https://jobicy.com/jobs/173869-senior-engineering-manager-infrastructure-2</link>
+<guid isPermaLink="false">dd4b714a1abad0bb</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>USA, remote, manager, USD 242,000, via jobicy</description>
+</item>
 <item>
 <title>Engineering Manager - Mission Critical Systems Integration at Upchurch</title>
 <link>https://jobicy.com/jobs/173733-engineering-manager-mission-critical-systems-integration</link>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">7d3cc6521f17d2b9</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>Seattle, hybrid, manager, USD 401,000-445,000, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager, AI for Law at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5</link>
-<guid isPermaLink="false">610bbbb680636338</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, manager, USD 401,000-445,000, via ashby</description>
 </item>
 </channel>
 </rss>
