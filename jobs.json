@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:10:52+00:00",
+ "generated_at": "2026-12-31T23:10:50+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -92,38 +92,38 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2634,
-  "companies": 502,
-  "posted_last_7_days": 318
+  "jobs": 2593,
+  "companies": 504,
+  "posted_last_7_days": 309
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 743
+   "jobs": 731
   },
   {
    "keyword": "solutions architect",
-   "jobs": 202
+   "jobs": 196
   },
   {
    "keyword": "engineering manager",
-   "jobs": 139
+   "jobs": 132
   },
   {
    "keyword": "security engineer",
-   "jobs": 130
+   "jobs": 127
   },
   {
    "keyword": "forward deployed engineer",
-   "jobs": 89
-  },
-  {
-   "keyword": "solutions engineer",
    "jobs": 88
   },
   {
+   "keyword": "solutions engineer",
+   "jobs": 87
+  },
+  {
    "keyword": "sales engineer",
-   "jobs": 77
+   "jobs": 76
   },
   {
    "keyword": "systems engineer",
@@ -143,10 +143,6 @@
   },
   {
    "keyword": "data scientist",
-   "jobs": 53
-  },
-  {
-   "keyword": "ai engineer",
    "jobs": 51
   },
   {
@@ -154,19 +150,23 @@
    "jobs": 51
   },
   {
-   "keyword": "reliability engineer",
+   "keyword": "ai engineer",
    "jobs": 50
   },
   {
-   "keyword": "platform engineer",
-   "jobs": 46
+   "keyword": "reliability engineer",
+   "jobs": 49
   },
   {
-   "keyword": "machine learning engineer",
-   "jobs": 44
+   "keyword": "platform engineer",
+   "jobs": 45
   },
   {
    "keyword": "design engineer",
+   "jobs": 43
+  },
+  {
+   "keyword": "machine learning engineer",
    "jobs": 43
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "keyword": "ai architect",
-   "jobs": 37
+   "jobs": 36
   },
   {
    "keyword": "data engineer",
@@ -191,11 +191,11 @@
   },
   {
    "keyword": "member of technical staff",
-   "jobs": 31
+   "jobs": 30
   },
   {
    "keyword": "technical account manager",
-   "jobs": 30
+   "jobs": 28
   },
   {
    "keyword": "operations engineer",
@@ -218,12 +218,12 @@
    "jobs": 21
   },
   {
-   "keyword": "field engineer",
+   "keyword": "integration engineer",
    "jobs": 21
   },
   {
-   "keyword": "integration engineer",
-   "jobs": 21
+   "keyword": "field engineer",
+   "jobs": 20
   },
   {
    "keyword": "network engineer",
@@ -246,10 +246,6 @@
    "jobs": 14
   },
   {
-   "keyword": "gtm engineer",
-   "jobs": 13
-  },
-  {
    "keyword": "mechanical engineer",
    "jobs": 13
   },
@@ -259,6 +255,10 @@
   },
   {
    "keyword": "data analyst",
+   "jobs": 12
+  },
+  {
+   "keyword": "gtm engineer",
    "jobs": 12
   },
   {
@@ -455,6 +455,193 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Infrastructure Software Engineer, Fleet Automation",
+   "company": "Dropbox",
+   "location": "Remote - US: Select locations",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 183600,
+   "salary_max": 183600,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "greenhouse",
+   "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670"
+  },
+  {
+   "title": "Technical Program Manager",
+   "company": "Scout Space",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": 140000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "technical program manager"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173971-technical-program-manager"
+  },
+  {
+   "title": "Senior Parts and Reliability Engineer",
+   "company": "Scout Space",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 120000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "reliability engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173969-senior-parts-and-reliability-engineer"
+  },
+  {
+   "title": "Senior Mission Systems Engineer",
+   "company": "Scout Space",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 120000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "systems engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173966-senior-mission-systems-engineer"
+  },
+  {
+   "title": "Staff Software Engineer, Data Governance (US)",
+   "company": "Trm Labs",
+   "location": "United States",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae"
+  },
+  {
+   "title": "Senior Software Engineer, Data Governance (US)",
+   "company": "Trm Labs",
+   "location": "United States",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90"
+  },
+  {
+   "title": "Senior Engineering Manager, Infrastructure",
+   "company": "Maven Clinic",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": 242000,
+   "salary_max": null,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173869-senior-engineering-manager-infrastructure-2"
+  },
+  {
+   "title": "Security Engineer, Threat Intelligence",
+   "company": "1password",
+   "location": "Canada, USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 123000,
+   "salary_max": 172000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173828-security-engineer-threat-intelligence"
+  },
+  {
+   "title": "Senior Software Engineer, Ad Platform",
+   "company": "Wurl",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 160000,
+   "salary_max": 282000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform"
+  },
+  {
+   "title": "Staff Software Engineer, Tech Lead - NetBox Core",
+   "company": "NetBox Labs",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": 220000,
+   "salary_max": 240000,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2"
+  },
+  {
+   "title": "Security Engineer (Pre-Sales) DFW Area",
+   "company": "Tenable",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 114500,
+   "salary_max": 152500,
+   "currency": "USD",
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "security engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2"
+  },
   {
    "title": "Senior Software Engineer - DevOps Big Data",
    "company": "Roku",
@@ -1139,6 +1326,40 @@
    ],
    "source": "jobicy",
    "url": "https://jobicy.com/jobs/173530-enterprise-solutions-architect-2"
+  },
+  {
+   "title": "DevOps Engineer (US Remote)",
+   "company": "Motorola Solutions",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "devops engineer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601"
+  },
+  {
+   "title": "Technical Writer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 65000,
+   "salary_max": 75000,
+   "currency": "USD",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
+   "keywords": [
+    "technical writer"
+   ],
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600"
   },
   {
    "title": "Senior Site Reliability Engineer",
@@ -3153,7 +3374,7 @@
    "url": "https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007"
   },
   {
-   "title": "Principal Software Engineer – Platform Intelligence",
+   "title": "Principal Software Engineer – Telemetry & Distributed Systems",
    "company": "Zscaler",
    "location": "Santa Clara, California, USA",
    "workplace": "onsite",
@@ -3162,7 +3383,7 @@
    "salary_max": null,
    "currency": null,
    "posted": "2026-12-28",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
    "keywords": [
     "software engineer"
    ],
@@ -9035,7 +9256,7 @@
    "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053"
   },
   {
-   "title": "Technical Program Manager (TPM), Open Benchmarks",
+   "title": "Research Technical Program Manager (TPM), Open Benchmarks",
    "company": "Snorkel AI",
    "location": "San Francisco, CA (Hybrid)",
    "workplace": "hybrid",
@@ -9044,7 +9265,7 @@
    "salary_max": 192000,
    "currency": "USD",
    "posted": "2026-12-22",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
+   "first_seen": "2026-12-31T23:09:34.800180+00:00",
    "keywords": [
     "technical program manager"
    ],
@@ -34362,227 +34583,6 @@
    ],
    "source": "greenhouse",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8418985"
-  },
-  {
-   "title": "Senior Manager, Solution Engineering - Public Sector",
-   "company": "Snowflake",
-   "location": "GB-London",
-   "workplace": "onsite",
-   "seniority": "manager",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "solution engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/5008c8de-ee9b-48d0-bede-b0ed77c67af3"
-  },
-  {
-   "title": "Sales Engineer 3 (Customer Success)",
-   "company": "Datadog",
-   "location": "Denver, Colorado, USA; San Francisco, California, USA",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "sales engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://careers.datadoghq.com/detail/8386438/?gh_jid=8386438"
-  },
-  {
-   "title": "Staff Software Engineer - Product Security",
-   "company": "Faire",
-   "location": "San Francisco, CA",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": 231000,
-   "salary_max": 318000,
-   "currency": "USD",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002"
-  },
-  {
-   "title": "Staff Software Engineer - Product Security",
-   "company": "Faire",
-   "location": "Toronto, ON",
-   "workplace": "onsite",
-   "seniority": "staff",
-   "salary_min": 190500,
-   "salary_max": 262000,
-   "currency": "USD",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002"
-  },
-  {
-   "title": "Senior Software Engineer - Cloud Infrastructure",
-   "company": "Clickhouse",
-   "location": "United States",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": 150000,
-   "salary_max": 230000,
-   "currency": "USD",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da"
-  },
-  {
-   "title": "Solutions Architect - NYC",
-   "company": "Legora",
-   "location": "New York City",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 190000,
-   "salary_max": 240000,
-   "currency": "USD",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/legora/e87743c2-d68f-4217-ac2c-093845076b1d"
-  },
-  {
-   "title": "Senior Software Engineer, Business Systems",
-   "company": "Squarespace",
-   "location": "Dublin",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": "EUR",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "http://www.squarespace.com/about/careers?gh_jid=8378691"
-  },
-  {
-   "title": "Senior Software Engineer - Node - Search Inference - Platform",
-   "company": "Elastic",
-   "location": "Greece; Israel; Spain; United Kingdom",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110"
-  },
-  {
-   "title": "Senior Software Engineer, Search & Recommendations Platform",
-   "company": "Roku",
-   "location": "Aarhus, Denmark",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://www.weareroku.com/jobs/8417253?gh_jid=8417253"
-  },
-  {
-   "title": "Sr. Solutions Engineer (Pre-sales) - Digital Native Business (DNB)",
-   "company": "Databricks",
-   "location": "Tokyo, Japan",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785041002"
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "company": "Snowflake",
-   "location": "AU-Sydney",
-   "workplace": "hybrid",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "forward deployed engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e"
-  },
-  {
-   "title": "Solutions Architect (Pre-sales) - Retail & Consumer Goods",
-   "company": "Databricks",
-   "location": "Tokyo, Japan",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785059002"
-  },
-  {
-   "title": "Solutions Architect (Pre-sales) - Utilities/ Energy",
-   "company": "Databricks",
-   "location": "Tokyo, Japan",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002"
   }
  ]
 }
