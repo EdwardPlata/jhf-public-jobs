@@ -6,7 +6,21 @@
 <description>Newly seen roles matching technical program manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/technical-program-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:09:34 +0000</lastBuildDate>
+<item>
+<title>Technical Program Manager at Scout Space</title>
+<link>https://jobicy.com/jobs/173971-technical-program-manager</link>
+<guid isPermaLink="false">1c8e3c32b97aa7ad</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>USA, remote, manager, USD 140,000-200,000, via jobicy</description>
+</item>
+<item>
+<title>Research Technical Program Manager (TPM), Open Benchmarks at Snorkel AI</title>
+<link>https://job-boards.greenhouse.io/snorkelai/jobs/6304233004?gh_jid=6304233004</link>
+<guid isPermaLink="false">78fa319d02fec95d</guid>
+<pubDate>Thu, 31 Dec 2026 23:09:34 +0000</pubDate>
+<description>San Francisco, CA (Hybrid), hybrid, manager, USD 192,000-192,000, via greenhouse</description>
+</item>
 <item>
 <title>Senior Technical Program Manager at Signifyd</title>
 <link>https://jobicy.com/jobs/173597-senior-technical-program-manager-4</link>
@@ -209,13 +223,6 @@
 <guid isPermaLink="false">e0771320338e003a</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Boston, MA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Technical Program Manager (TPM), Open Benchmarks at Snorkel AI</title>
-<link>https://job-boards.greenhouse.io/snorkelai/jobs/6304233004?gh_jid=6304233004</link>
-<guid isPermaLink="false">78fa319d02fec95d</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco, CA (Hybrid), hybrid, manager, USD 192,000-192,000, via greenhouse</description>
 </item>
 <item>
 <title>Principal Technical Program Manager at Roblox</title>
