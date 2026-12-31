@@ -6,7 +6,21 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:09:36 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager - Mission Critical Systems Integration at Upchurch</title>
+<link>https://jobicy.com/jobs/173733-engineering-manager-mission-critical-systems-integration</link>
+<guid isPermaLink="false">561a1969a5bff9ac</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, manager, via jobicy</description>
+</item>
+<item>
+<title>Engineering Manager, Experimentation at LaunchDarkly</title>
+<link>https://jobicy.com/jobs/173596-engineering-manager-experimentation-3</link>
+<guid isPermaLink="false">b97709c2223c6591</guid>
+<pubDate>Thu, 31 Dec 2026 11:09:36 +0000</pubDate>
+<description>USA, remote, manager, USD 172,600-263,670, via jobicy</description>
+</item>
 <item>
 <title>Engineering Manager at Moderntreasury</title>
 <link>https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a</link>
@@ -335,13 +349,6 @@
 <guid isPermaLink="false">a81f038ff186fb40</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Seattle, hybrid, manager, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager (BR based only) at Double</title>
-<link>https://jobs.ashbyhq.com/double/0ace607e-5930-4733-81a7-e5ec88a10346</link>
-<guid isPermaLink="false">b735f65a45ba8387</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>São Paulo/Belo Horizonte (Remote), remote, manager, USD 90,000-160,000, via ashby</description>
 </item>
 <item>
 <title>Sales Engineering Manager, Central (Strategic) at Cribl</title>
@@ -697,13 +704,6 @@
 <title>Engineering Manager, AI for Law at Openai</title>
 <link>https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5</link>
 <guid isPermaLink="false">610bbbb680636338</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>San Francisco, hybrid, manager, USD 401,000-445,000, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager, Model Experimentation Platform at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/37ee9010-079f-4932-9fc9-45cd9372b6dd</link>
-<guid isPermaLink="false">a0737ef3c84fb764</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco, hybrid, manager, USD 401,000-445,000, via ashby</description>
 </item>
