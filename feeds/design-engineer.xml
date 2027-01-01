@@ -6,7 +6,14 @@
 <description>Newly seen roles matching design engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/design-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<item>
+<title>Staff Design Engineer - Americas at Ashby</title>
+<link>https://jobicy.com/jobs/174352-staff-design-engineer-americas-2</link>
+<guid isPermaLink="false">0c6965e3bf057e65</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>USA, remote, staff, USD 250,000-295,000, via jobicy</description>
+</item>
 <item>
 <title>Mechanical Design Engineer at Nebius</title>
 <link>https://jobicy.com/jobs/172083-mechanical-design-engineer</link>
@@ -111,27 +118,6 @@
 <guid isPermaLink="false">a6729c6fc0cc861b</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>New York City, NY; San Francisco, CA, onsite, unknown, USD 216,000-297,000, via greenhouse</description>
-</item>
-<item>
-<title>Staff Design Engineer, Design Infrastructure at Brex</title>
-<link>https://www.brex.com/careers/8966312002?gh_jid=8966312002</link>
-<guid isPermaLink="false">e5b243733f0706b9</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>Seattle, Washington, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
-</item>
-<item>
-<title>Staff Design Engineer, Design Infrastructure at Brex</title>
-<link>https://www.brex.com/careers/8966308002?gh_jid=8966308002</link>
-<guid isPermaLink="false">56401b7f2f6f762e</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>New York, New York, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
-</item>
-<item>
-<title>Staff Design Engineer, Design Infrastructure at Brex</title>
-<link>https://www.brex.com/careers/8965883002?gh_jid=8965883002</link>
-<guid isPermaLink="false">7ccf81896cb1383d</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, California, United States, onsite, staff, USD 240,000-300,000, via greenhouse</description>
 </item>
 <item>
 <title>Design Engineer, Design AI at Stripe</title>
