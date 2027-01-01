@@ -6,7 +6,21 @@
 <description>Newly seen roles matching software engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/software-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<item>
+<title>Senior Perception Software Engineer at NVIDIA</title>
+<link>https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621</link>
+<guid isPermaLink="false">b0609dbe525039a0</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>US Only, remote, senior, via remoteok</description>
+</item>
+<item>
+<title>Senior Software Engineer, Internally Deployed Products at ClickUp</title>
+<link>https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2</link>
+<guid isPermaLink="false">03a9fab3bea78b85</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>USA, remote, senior, USD 160,000-210,000, via jobicy</description>
+</item>
 <item>
 <title>Backend Software Engineer — Secure Mission Systems at Rackner</title>
 <link>https://jobicy.com/jobs/174098-backend-software-engineer-secure-mission-systems-2</link>
@@ -330,7 +344,7 @@
 <description>USA, remote, staff, via jobicy</description>
 </item>
 <item>
-<title>Software Engineering Manager, Managed Gateways SREs at Kong</title>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
 <link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
 <guid isPermaLink="false">045197b1ccfc90dc</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
@@ -533,13 +547,6 @@
 <description>Washington, District of Columbia, United States, onsite, staff, USD 202,000-202,000, via greenhouse</description>
 </item>
 <item>
-<title>Senior Software Engineer at Okta</title>
-<link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359949</link>
-<guid isPermaLink="false">f4979ef38fb255fe</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>San Francisco, CA, United States, onsite, senior, via greenhouse</description>
-</item>
-<item>
 <title>Staff Software Engineer at Okta</title>
 <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359934</link>
 <guid isPermaLink="false">cf5f474bd9c27bd5</guid>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">549b57f753dd44d6</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Remote - USA, remote, staff, via greenhouse</description>
-</item>
-<item>
-<title>Software Engineer at Coinbase</title>
-<link>https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792</link>
-<guid isPermaLink="false">e4bd5558607c73a8</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Remote - USA, remote, unknown, via greenhouse</description>
 </item>
 </channel>
 </rss>
