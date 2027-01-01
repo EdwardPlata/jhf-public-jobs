@@ -6,7 +6,14 @@
 <description>Newly seen roles matching forward deployed engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/forward-deployed-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<item>
+<title>Staff Forward Deployed Engineer at hims &amp; hers</title>
+<link>https://jobicy.com/jobs/174365-staff-forward-deployed-engineer-2</link>
+<guid isPermaLink="false">40f2173df32c5753</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>USA, remote, staff, USD 195,000-240,000, via jobicy</description>
+</item>
 <item>
 <title>Principal Applied AI Engineer / Forward-Deployed Engineer at Qualified Digital</title>
 <link>https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2</link>
@@ -78,6 +85,13 @@
 <description>Canada, UK, USA, remote, senior, USD 181,000-226,000, via jobicy</description>
 </item>
 <item>
+<title>Staff Forward Deployed Engineer at Turing</title>
+<link>https://job-boards.greenhouse.io/turing/jobs/6306840004</link>
+<guid isPermaLink="false">a7ab8c21c6f52598</guid>
+<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
+<description>New York, New York, United States, onsite, staff, USD 220,000-265,000, via greenhouse</description>
+</item>
+<item>
 <title>Forward Deployed Engineer at Turing</title>
 <link>https://job-boards.greenhouse.io/turing/jobs/6301666004</link>
 <guid isPermaLink="false">87e01950c9657676</guid>
@@ -90,13 +104,6 @@
 <guid isPermaLink="false">7b60274b36df70d6</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>Gurugram, Haryana, India, onsite, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Staff Forward Deployed Engineer at Turing</title>
-<link>https://job-boards.greenhouse.io/turing/jobs/6299525004</link>
-<guid isPermaLink="false">193bce766afa7c22</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>New York, New York, United States, onsite, staff, USD 220,000-250,000, via greenhouse</description>
 </item>
 <item>
 <title>Senior Forward Deployed Engineer, Partners at Webflow</title>
