@@ -6,7 +6,14 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 23:09:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
+<item>
+<title>Software Engineering Manager, Insurance (Hands-On) at NerdWallet</title>
+<link>https://jobicy.com/jobs/174055-software-engineering-manager-insurance-hands-on</link>
+<guid isPermaLink="false">37b63c3b94cbf2e6</guid>
+<pubDate>Fri, 01 Jan 2027 11:09:32 +0000</pubDate>
+<description>USA, remote, manager, USD 160,000-294,000, via jobicy</description>
+</item>
 <item>
 <title>Senior Engineering Manager, Infrastructure at Maven Clinic</title>
 <link>https://jobicy.com/jobs/173869-senior-engineering-manager-infrastructure-2</link>
@@ -57,7 +64,7 @@
 <description>USA, remote, manager, USD 180,000-200,000, via jobicy</description>
 </item>
 <item>
-<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong</title>
 <link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
 <guid isPermaLink="false">045197b1ccfc90dc</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
@@ -124,7 +131,7 @@
 <link>https://jobs.dropbox.com/listing/8328491?gh_jid=8328491</link>
 <guid isPermaLink="false">592cd6dfae62143d</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Remote - US: Select locations, remote, manager, USD 167,500-167,500, via greenhouse</description>
+<description>Remote - US: Select locations, remote, manager, USD 173,700-173,700, via greenhouse</description>
 </item>
 <item>
 <title>FDE &amp; AI Platform Engineering Manager, Corp IT at Dropbox</title>
@@ -412,13 +419,6 @@
 <guid isPermaLink="false">487c62b432bb45c2</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote, remote, manager, via ashby</description>
-</item>
-<item>
-<title>Solution Engineering Manager at Lambda</title>
-<link>https://jobs.ashbyhq.com/Lambda/891ce8c8-3803-4f8b-b8f3-1d133b3f315d</link>
-<guid isPermaLink="false">9d10305b46ffdf25</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>San Francisco Office (Second St), hybrid, manager, USD 361,000-535,000, via ashby</description>
 </item>
 <item>
 <title>Engineering Manager, Backend API at Snorkel AI</title>
