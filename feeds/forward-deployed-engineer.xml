@@ -6,7 +6,21 @@
 <description>Newly seen roles matching forward deployed engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/forward-deployed-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 23:09:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
+<item>
+<title>Principal Applied AI Engineer / Forward-Deployed Engineer at Qualified Digital</title>
+<link>https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2</link>
+<guid isPermaLink="false">00a42261d6ee54ec</guid>
+<pubDate>Fri, 01 Jan 2027 11:09:32 +0000</pubDate>
+<description>USA, remote, principal, USD 175,000-210,000, via jobicy</description>
+</item>
+<item>
+<title>Forward Deployed Engineer - DevOps/SRE at Harness</title>
+<link>https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2</link>
+<guid isPermaLink="false">3f953f8200c7bc7f</guid>
+<pubDate>Fri, 01 Jan 2027 11:09:32 +0000</pubDate>
+<description>USA, remote, unknown, USD 180,000-202,000, via jobicy</description>
+</item>
 <item>
 <title>AI FDE (Forward Deployed Engineer) - New Grad (2027) at Databricks</title>
 <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002</link>
@@ -216,13 +230,6 @@
 <guid isPermaLink="false">0f4e1a51de11ee06</guid>
 <pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
 <description>Remote - United Kingdom, remote, unknown, via greenhouse</description>
-</item>
-<item>
-<title>Forward Deployed Engineer at Honeycomb.io</title>
-<link>https://job-boards.greenhouse.io/honeycomb/jobs/5492289008</link>
-<guid isPermaLink="false">68603bba79e749ea</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote - United States, remote, unknown, USD 112,000-112,000, via greenhouse</description>
 </item>
 <item>
 <title>Forward Deployed Engineer, Onboarding at AssemblyAI</title>
