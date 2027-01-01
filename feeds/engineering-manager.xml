@@ -6,7 +6,21 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager - Americas at Ashby</title>
+<link>https://jobicy.com/jobs/174346-engineering-manager-americas-2</link>
+<guid isPermaLink="false">2d3cb1a9c3cf6bf1</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>USA, remote, manager, USD 225,000-325,000, via jobicy</description>
+</item>
+<item>
+<title>Engineering Manager at Kin Insurance</title>
+<link>https://jobicy.com/jobs/174317-engineering-manager-3</link>
+<guid isPermaLink="false">ddb1bfae9ce122d8</guid>
+<pubDate>Fri, 01 Jan 2027 23:09:29 +0000</pubDate>
+<description>USA, remote, manager, USD 140,000-190,000, via jobicy</description>
+</item>
 <item>
 <title>Software Engineering Manager, Insurance (Hands-On) at NerdWallet</title>
 <link>https://jobicy.com/jobs/174055-software-engineering-manager-insurance-hands-on</link>
@@ -64,7 +78,7 @@
 <description>USA, remote, manager, USD 180,000-200,000, via jobicy</description>
 </item>
 <item>
-<title>Software Engineering Manager, Managed Gateways SREs at Kong</title>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
 <link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
 <guid isPermaLink="false">045197b1ccfc90dc</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
@@ -414,13 +428,6 @@
 <description>New York, hybrid, manager, USD 260,000-380,000, via ashby</description>
 </item>
 <item>
-<title>Senior Engineering Manager at Vetcove</title>
-<link>https://jobs.ashbyhq.com/Vetcove/6325f8a5-7d24-4f44-bf8e-e94e2c12af72</link>
-<guid isPermaLink="false">487c62b432bb45c2</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Remote, remote, manager, via ashby</description>
-</item>
-<item>
 <title>Engineering Manager, Backend API at Snorkel AI</title>
 <link>https://job-boards.greenhouse.io/snorkelai/jobs/6300799004?gh_jid=6300799004</link>
 <guid isPermaLink="false">bc4b78d83b5e9119</guid>
@@ -594,13 +601,6 @@
 <guid isPermaLink="false">646d88b32fb2a0fb</guid>
 <pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
 <description>New York City, NY; San Francisco, CA; Seattle, WA, onsite, manager, via greenhouse</description>
-</item>
-<item>
-<title>Engineering Manager, Engineering Trust at Anthropic</title>
-<link>https://job-boards.greenhouse.io/anthropic/jobs/5492812008</link>
-<guid isPermaLink="false">df94b7f1962607d3</guid>
-<pubDate>Sat, 19 Dec 2026 03:00:54 +0000</pubDate>
-<description>San Francisco, CA | New York City, NY, onsite, manager, via greenhouse</description>
 </item>
 <item>
 <title>Senior Engineering Manager - Managed Tables at Databricks</title>
