@@ -6,9 +6,16 @@
 <description>Newly seen roles matching sre, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/sre.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 23:08:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:09:32 +0000</lastBuildDate>
 <item>
-<title>Software Engineering Manager, Managed Gateways SREs at Kong Inc.</title>
+<title>Forward Deployed Engineer - DevOps/SRE at Harness</title>
+<link>https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2</link>
+<guid isPermaLink="false">3f953f8200c7bc7f</guid>
+<pubDate>Fri, 01 Jan 2027 11:09:32 +0000</pubDate>
+<description>USA, remote, unknown, USD 180,000-202,000, via jobicy</description>
+</item>
+<item>
+<title>Software Engineering Manager, Managed Gateways SREs at Kong</title>
 <link>https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres</link>
 <guid isPermaLink="false">045197b1ccfc90dc</guid>
 <pubDate>Tue, 29 Dec 2026 23:08:02 +0000</pubDate>
