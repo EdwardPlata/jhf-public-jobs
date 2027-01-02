@@ -6,7 +6,133 @@
 <description>Newly seen roles matching all tracked roles, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:09:39 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager at Hudl</title>
+<link>https://jobicy.com/jobs/174551-engineering-manager-4</link>
+<guid isPermaLink="false">c525960c0db5696d</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, manager, USD 132,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Founding Product Engineer - Listen Labs at Pear VC</title>
+<link>https://jobicy.com/jobs/174508-founding-product-engineer-listen-labs</link>
+<guid isPermaLink="false">0b0c1943a7be926a</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, USD 150,000-200,000, via jobicy</description>
+</item>
+<item>
+<title>Head of Platform &amp; Infrastructure Engineering at Ashby</title>
+<link>https://jobicy.com/jobs/174492-head-of-platform-infrastructure-engineering</link>
+<guid isPermaLink="false">6b8160c5fc47eaba</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>Canada, UK, USA, remote, executive, USD 340,000-400,000, via jobicy</description>
+</item>
+<item>
+<title>Staff MLOps Engineer at Quilter</title>
+<link>https://jobicy.com/jobs/174490-staff-mlops-engineer</link>
+<guid isPermaLink="false">3170e6687b9eaea2</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, staff, USD 180,000-200,000, via jobicy</description>
+</item>
+<item>
+<title>L1 Support Engineer - Spanish Bilingual at Instructure</title>
+<link>https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2</link>
+<guid isPermaLink="false">aa5c0eb6ec30860d</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Product Engineer at GovSignals</title>
+<link>https://jobicy.com/jobs/174485-product-engineer-5</link>
+<guid isPermaLink="false">dad04d2c84c632f9</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, USD 160,000-230,000, via jobicy</description>
+</item>
+<item>
+<title>Senior ML Engineer at Quilter</title>
+<link>https://jobicy.com/jobs/174483-senior-ml-engineer-2</link>
+<guid isPermaLink="false">cb32c0e0076e0ac7</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, USD 180,000-200,000, via jobicy</description>
+</item>
+<item>
+<title>Staff Software Engineer, Test Systems &amp; Tooling at Temporal Technologies</title>
+<link>https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling</link>
+<guid isPermaLink="false">cea2cda24a150ee7</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, staff, USD 212,000-278,250, via jobicy</description>
+</item>
+<item>
+<title>Senior Software Engineer, Reliability at Temporal Technologies</title>
+<link>https://jobicy.com/jobs/174460-senior-software-engineer-reliability</link>
+<guid isPermaLink="false">d5e2f7abdd4e80c0</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, USD 176,000-231,000, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer, Cyber Security at DeleteMe</title>
+<link>https://jobicy.com/jobs/174455-solutions-engineer-cyber-security</link>
+<guid isPermaLink="false">4d501536a2570ac5</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>Solutions Engineer, SLED at Serval</title>
+<link>https://jobicy.com/jobs/174444-solutions-engineer-sled</link>
+<guid isPermaLink="false">560555c7f40beea7</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, via jobicy</description>
+</item>
+<item>
+<title>AWS Data Engineer (Senior) at Mactores</title>
+<link>https://jobicy.com/jobs/174437-aws-data-engineer-senior-2</link>
+<guid isPermaLink="false">0d28739b46f1e8ab</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Senior PCBA Design Engineer at Apptronik</title>
+<link>https://jobicy.com/jobs/174434-senior-pcba-design-engineer</link>
+<guid isPermaLink="false">eecf3b0794b783f7</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>AWS Data Engineer (Associate) at Mactores</title>
+<link>https://jobicy.com/jobs/174431-aws-data-engineer-associate-2</link>
+<guid isPermaLink="false">ff84d4f03a052c88</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, entry, via jobicy</description>
+</item>
+<item>
+<title>Sr. DevOps Engineer at Cyware</title>
+<link>https://jobicy.com/jobs/174412-sr-devops-engineer-2</link>
+<guid isPermaLink="false">ae4d6dcfbf5b9b4a</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
+<item>
+<title>Principal Engineering Manager, AI Care at Pair Team</title>
+<link>https://jobicy.com/jobs/174404-principal-engineering-manager-ai-care-2</link>
+<guid isPermaLink="false">1404c275db102b63</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, manager, USD 225,000-250,000, via jobicy</description>
+</item>
+<item>
+<title>GTM Engineer at Walker Sands</title>
+<link>https://jobicy.com/jobs/174394-gtm-engineer</link>
+<guid isPermaLink="false">afe478f47cefee74</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, unknown, USD 80,000-100,000, via jobicy</description>
+</item>
+<item>
+<title>Technical Account Manager at Veriff</title>
+<link>https://jobicy.com/jobs/174393-technical-account-manager-2</link>
+<guid isPermaLink="false">5600ffb0e4c322b3</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, manager, via jobicy</description>
+</item>
 <item>
 <title>Senior Perception Software Engineer at NVIDIA</title>
 <link>https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621</link>
@@ -580,132 +706,6 @@
 <guid isPermaLink="false">eeab171633fe8ee8</guid>
 <pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
 <description>US-CA-Menlo Park, onsite, manager, USD 131,000-172,200, via ashby</description>
-</item>
-<item>
-<title>Embedded Software Engineer Intern - Fall 2027 at Skydio</title>
-<link>https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260</link>
-<guid isPermaLink="false">55f295c71d9dd9fa</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>San Mateo, California, United States, hybrid, intern, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager at Moderntreasury</title>
-<link>https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a</link>
-<guid isPermaLink="false">2469e861d9d57a37</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>San Francisco, hybrid, manager, USD 245,000-285,000, via ashby</description>
-</item>
-<item>
-<title>Data Engineer at Eightsleep</title>
-<link>https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159</link>
-<guid isPermaLink="false">678337617618041c</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>San Francisco, CA or New York, NY, onsite, unknown, via ashby</description>
-</item>
-<item>
-<title>Backend Engineer at Complif</title>
-<link>https://jobs.ashbyhq.com/complif/b363c30b-91e2-40b4-89e3-51a4a42db259</link>
-<guid isPermaLink="false">b65030cbe5e40759</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>Buenos Aires, hybrid, unknown, via ashby</description>
-</item>
-<item>
-<title>Cloud Field Engineering Manager at Canonical</title>
-<link>https://jobicy.com/jobs/173570-cloud-field-engineering-manager</link>
-<guid isPermaLink="false">c803de991bef8e97</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>EMEA, LATAM, Canada, USA, remote, manager, via jobicy</description>
-</item>
-<item>
-<title>Senior Software Engineer at Cyware</title>
-<link>https://jobicy.com/jobs/173568-senior-software-engineer-2</link>
-<guid isPermaLink="false">94cada5e674accd7</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, senior, via jobicy</description>
-</item>
-<item>
-<title>Senior Solutions Engineer - Central at Obsidian Security</title>
-<link>https://jobicy.com/jobs/173565-senior-solutions-engineer-central</link>
-<guid isPermaLink="false">5b56b9734bb9777c</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, senior, USD 140,000-150,000, via jobicy</description>
-</item>
-<item>
-<title>Security Engineer, Detection &amp; Response at Brain Co.</title>
-<link>https://jobicy.com/jobs/173564-security-engineer-detection-response-3</link>
-<guid isPermaLink="false">df2e68c1161c4cd2</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, USD 190,000-325,000, via jobicy</description>
-</item>
-<item>
-<title>Solutions Engineer, Federal at Serval</title>
-<link>https://jobicy.com/jobs/173563-solutions-engineer-federal</link>
-<guid isPermaLink="false">edbb8acc9f1707aa</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, USD 300,000-300,000, via jobicy</description>
-</item>
-<item>
-<title>Cloud Field Engineer at Canonical</title>
-<link>https://jobicy.com/jobs/173561-cloud-field-engineer-2</link>
-<guid isPermaLink="false">6be33fc7e6a22949</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>Anywhere, remote, unknown, via jobicy</description>
-</item>
-<item>
-<title>GTM Systems Engineer at Roboflow</title>
-<link>https://jobicy.com/jobs/173542-gtm-systems-engineer-2</link>
-<guid isPermaLink="false">43a2c03748fa3546</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, via jobicy</description>
-</item>
-<item>
-<title>Full Stack Engineer at Roboflow</title>
-<link>https://jobicy.com/jobs/173536-full-stack-engineer-4</link>
-<guid isPermaLink="false">182164c55a3b134e</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, USD 165,000-195,000, via jobicy</description>
-</item>
-<item>
-<title>Developer Advocate at Roboflow</title>
-<link>https://jobicy.com/jobs/173531-developer-advocate-2</link>
-<guid isPermaLink="false">37b36f1b67d274e6</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, via jobicy</description>
-</item>
-<item>
-<title>Enterprise Solutions Architect at TripActions</title>
-<link>https://jobicy.com/jobs/173530-enterprise-solutions-architect-2</link>
-<guid isPermaLink="false">04d876f2c8cae061</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, unknown, USD 172,800-216,000, via jobicy</description>
-</item>
-<item>
-<title>Senior Site Reliability Engineer at Rise8</title>
-<link>https://jobicy.com/jobs/173514-senior-site-reliability-engineer</link>
-<guid isPermaLink="false">fc7f8265ed31addf</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, senior, USD 168,993-211,241, via jobicy</description>
-</item>
-<item>
-<title>Senior Security Engineer at Rise8</title>
-<link>https://jobicy.com/jobs/173511-senior-security-engineer-2</link>
-<guid isPermaLink="false">53cf9bfea84c717d</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, senior, USD 143,824-179,780, via jobicy</description>
-</item>
-<item>
-<title>Senior Staff AI Security Engineer, AI Platform (AI Native) at Life360</title>
-<link>https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native</link>
-<guid isPermaLink="false">413caf643d44ac17</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, staff, USD 223,000-318,500, via jobicy</description>
-</item>
-<item>
-<title>Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
-<link>https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible</link>
-<guid isPermaLink="false">e5600facabe46922</guid>
-<pubDate>Wed, 30 Dec 2026 23:09:27 +0000</pubDate>
-<description>USA, remote, senior, USD 175,000-245,000, via jobicy</description>
 </item>
 </channel>
 </rss>
