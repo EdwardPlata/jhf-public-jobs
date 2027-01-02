@@ -6,7 +6,21 @@
 <description>Newly seen roles matching engineering manager, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/engineering-manager.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 23:09:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:09:39 +0000</lastBuildDate>
+<item>
+<title>Engineering Manager at Hudl</title>
+<link>https://jobicy.com/jobs/174551-engineering-manager-4</link>
+<guid isPermaLink="false">c525960c0db5696d</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, manager, USD 132,000-220,000, via jobicy</description>
+</item>
+<item>
+<title>Principal Engineering Manager, AI Care at Pair Team</title>
+<link>https://jobicy.com/jobs/174404-principal-engineering-manager-ai-care-2</link>
+<guid isPermaLink="false">1404c275db102b63</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, manager, USD 225,000-250,000, via jobicy</description>
+</item>
 <item>
 <title>Engineering Manager - Americas at Ashby</title>
 <link>https://jobicy.com/jobs/174346-engineering-manager-americas-2</link>
@@ -442,13 +456,6 @@
 <description>New York, NY, onsite, manager, via greenhouse</description>
 </item>
 <item>
-<title>Senior Engineering Manager, Agent and Partner Experiences at Gusto, Inc.</title>
-<link>https://job-boards.greenhouse.io/gusto/jobs/8394496</link>
-<guid isPermaLink="false">12507ab7f4292d6b</guid>
-<pubDate>Mon, 28 Dec 2026 04:35:50 +0000</pubDate>
-<description>Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid, hybrid, manager, via greenhouse</description>
-</item>
-<item>
 <title>Engineering Manager, GitLab Ecosystem at GitLab</title>
 <link>https://job-boards.greenhouse.io/gitlab/jobs/8976624002</link>
 <guid isPermaLink="false">920cea4143f33b2a</guid>
@@ -699,13 +706,6 @@
 <guid isPermaLink="false">3c98727f25f6c216</guid>
 <pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
 <description>San Francisco HQ, hybrid, manager, USD 216,000-291,000, via ashby</description>
-</item>
-<item>
-<title>Engineering Manager, Infrastructure - Core Experimentation at Openai</title>
-<link>https://jobs.ashbyhq.com/openai/ffabb49d-c6cd-42c0-829f-d058ff314d47</link>
-<guid isPermaLink="false">7d3cc6521f17d2b9</guid>
-<pubDate>Fri, 18 Dec 2026 03:56:35 +0000</pubDate>
-<description>Seattle, hybrid, manager, USD 401,000-445,000, via ashby</description>
 </item>
 </channel>
 </rss>
