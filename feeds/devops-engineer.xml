@@ -6,7 +6,14 @@
 <description>Newly seen roles matching devops engineer, read from public job boards.</description>
 <language>en</language>
 <atom:link href="https://edwardplata.com/jobs/feeds/devops-engineer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 23:09:34 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:09:39 +0000</lastBuildDate>
+<item>
+<title>Sr. DevOps Engineer at Cyware</title>
+<link>https://jobicy.com/jobs/174412-sr-devops-engineer-2</link>
+<guid isPermaLink="false">ae4d6dcfbf5b9b4a</guid>
+<pubDate>Sat, 02 Jan 2027 11:09:39 +0000</pubDate>
+<description>USA, remote, senior, via jobicy</description>
+</item>
 <item>
 <title>DevOps Engineer (US Remote) at Motorola Solutions</title>
 <link>https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601</link>
@@ -27,13 +34,6 @@
 <guid isPermaLink="false">2397051419f810b0</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
 <description>USA, remote, manager, USD 210,000-250,000, via jobicy</description>
-</item>
-<item>
-<title>Staff DevOps Engineer - Platform Engineering (AI Security) at Zscaler</title>
-<link>https://job-boards.greenhouse.io/zscaler/jobs/5298629007</link>
-<guid isPermaLink="false">b8ebabbcfef4dfb7</guid>
-<pubDate>Tue, 29 Dec 2026 07:02:10 +0000</pubDate>
-<description>Remote - USA; Santa Clara, California, USA, remote, staff, via greenhouse</description>
 </item>
 <item>
 <title>Principal DevOps Engineer at Zscaler</title>
