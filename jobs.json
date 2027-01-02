@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:10:45+00:00",
+ "generated_at": "2027-01-02T11:10:56+00:00",
  "keywords": [
   "ai architect",
   "ai engineer",
@@ -51,6 +51,7 @@
   "mechanical engineer",
   "member of technical staff",
   "ml engineer",
+  "mlops engineer",
   "mobile engineer",
   "network engineer",
   "operations engineer",
@@ -92,22 +93,22 @@
   "test engineer"
  ],
  "counts": {
-  "jobs": 2552,
-  "companies": 515,
-  "posted_last_7_days": 316
+  "jobs": 2542,
+  "companies": 521,
+  "posted_last_7_days": 319
  },
  "by_keyword": [
   {
    "keyword": "software engineer",
-   "jobs": 709
+   "jobs": 702
   },
   {
    "keyword": "solutions architect",
-   "jobs": 195
+   "jobs": 194
   },
   {
    "keyword": "engineering manager",
-   "jobs": 132
+   "jobs": 134
   },
   {
    "keyword": "security engineer",
@@ -115,11 +116,11 @@
   },
   {
    "keyword": "forward deployed engineer",
-   "jobs": 90
+   "jobs": 88
   },
   {
    "keyword": "solutions engineer",
-   "jobs": 87
+   "jobs": 88
   },
   {
    "keyword": "sales engineer",
@@ -138,12 +139,12 @@
    "jobs": 54
   },
   {
-   "keyword": "ai engineer",
+   "keyword": "technical program manager",
    "jobs": 52
   },
   {
-   "keyword": "technical program manager",
-   "jobs": 52
+   "keyword": "ai engineer",
+   "jobs": 50
   },
   {
    "keyword": "data scientist",
@@ -151,11 +152,11 @@
   },
   {
    "keyword": "solution engineer",
-   "jobs": 49
+   "jobs": 48
   },
   {
    "keyword": "reliability engineer",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "keyword": "platform engineer",
@@ -163,11 +164,11 @@
   },
   {
    "keyword": "design engineer",
-   "jobs": 43
+   "jobs": 44
   },
   {
    "keyword": "product engineer",
-   "jobs": 42
+   "jobs": 44
   },
   {
    "keyword": "machine learning engineer",
@@ -179,39 +180,35 @@
   },
   {
    "keyword": "site reliability engineer",
-   "jobs": 39
+   "jobs": 38
   },
   {
    "keyword": "ai architect",
-   "jobs": 35
+   "jobs": 34
   },
   {
    "keyword": "data engineer",
-   "jobs": 32
-  },
-  {
-   "keyword": "member of technical staff",
-   "jobs": 28
+   "jobs": 34
   },
   {
    "keyword": "technical account manager",
-   "jobs": 28
-  },
-  {
-   "keyword": "operations engineer",
-   "jobs": 27
+   "jobs": 29
   },
   {
    "keyword": "test engineer",
    "jobs": 27
   },
   {
+   "keyword": "operations engineer",
+   "jobs": 26
+  },
+  {
    "keyword": "full stack engineer",
    "jobs": 24
   },
   {
-   "keyword": "electrical engineer",
-   "jobs": 20
+   "keyword": "member of technical staff",
+   "jobs": 23
   },
   {
    "keyword": "integration engineer",
@@ -230,12 +227,16 @@
    "jobs": 19
   },
   {
-   "keyword": "field engineer",
+   "keyword": "network engineer",
    "jobs": 19
   },
   {
-   "keyword": "network engineer",
-   "jobs": 19
+   "keyword": "electrical engineer",
+   "jobs": 18
+  },
+  {
+   "keyword": "field engineer",
+   "jobs": 18
   },
   {
    "keyword": "quality engineer",
@@ -243,6 +244,10 @@
   },
   {
    "keyword": "infrastructure engineer",
+   "jobs": 14
+  },
+  {
+   "keyword": "gtm engineer",
    "jobs": 13
   },
   {
@@ -255,10 +260,6 @@
   },
   {
    "keyword": "data analyst",
-   "jobs": 12
-  },
-  {
-   "keyword": "gtm engineer",
    "jobs": 12
   },
   {
@@ -287,7 +288,7 @@
   },
   {
    "keyword": "devops engineer",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "keyword": "frontend engineer",
@@ -298,19 +299,15 @@
    "jobs": 7
   },
   {
+   "keyword": "ml engineer",
+   "jobs": 7
+  },
+  {
    "keyword": "production engineer",
    "jobs": 7
   },
   {
    "keyword": "developer advocate",
-   "jobs": 6
-  },
-  {
-   "keyword": "ml engineer",
-   "jobs": 6
-  },
-  {
-   "keyword": "developer relations",
    "jobs": 5
   },
   {
@@ -339,6 +336,10 @@
   },
   {
    "keyword": "data platform engineer",
+   "jobs": 4
+  },
+  {
+   "keyword": "developer relations",
    "jobs": 4
   },
   {
@@ -446,6 +447,10 @@
    "jobs": 1
   },
   {
+   "keyword": "mlops engineer",
+   "jobs": 1
+  },
+  {
    "keyword": "penetration tester",
    "jobs": 1
   },
@@ -455,6 +460,312 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Engineering Manager",
+   "company": "Hudl",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": 132000,
+   "salary_max": 220000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174551-engineering-manager-4"
+  },
+  {
+   "title": "Founding Product Engineer - Listen Labs",
+   "company": "Pear VC",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 150000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174508-founding-product-engineer-listen-labs"
+  },
+  {
+   "title": "Head of Platform & Infrastructure Engineering",
+   "company": "Ashby",
+   "location": "Canada, UK, USA",
+   "workplace": "remote",
+   "seniority": "executive",
+   "salary_min": 340000,
+   "salary_max": 400000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "infrastructure engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174492-head-of-platform-infrastructure-engineering"
+  },
+  {
+   "title": "Staff MLOps Engineer",
+   "company": "Quilter",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": 180000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "mlops engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174490-staff-mlops-engineer"
+  },
+  {
+   "title": "L1 Support Engineer - Spanish Bilingual",
+   "company": "Instructure",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "support engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2"
+  },
+  {
+   "title": "Product Engineer",
+   "company": "GovSignals",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 160000,
+   "salary_max": 230000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "product engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174485-product-engineer-5"
+  },
+  {
+   "title": "Senior ML Engineer",
+   "company": "Quilter",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 180000,
+   "salary_max": 200000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "ml engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174483-senior-ml-engineer-2"
+  },
+  {
+   "title": "Staff Software Engineer, Test Systems & Tooling",
+   "company": "Temporal Technologies",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "staff",
+   "salary_min": 212000,
+   "salary_max": 278250,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling"
+  },
+  {
+   "title": "Senior Software Engineer, Reliability",
+   "company": "Temporal Technologies",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": 176000,
+   "salary_max": 231000,
+   "currency": "USD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "software engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174460-senior-software-engineer-reliability"
+  },
+  {
+   "title": "Solutions Engineer, Cyber Security",
+   "company": "DeleteMe",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "solutions engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174455-solutions-engineer-cyber-security"
+  },
+  {
+   "title": "Solutions Engineer, SLED",
+   "company": "Serval",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "solutions engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174444-solutions-engineer-sled"
+  },
+  {
+   "title": "AWS Data Engineer (Senior)",
+   "company": "Mactores",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174437-aws-data-engineer-senior-2"
+  },
+  {
+   "title": "Senior PCBA Design Engineer",
+   "company": "Apptronik",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "design engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174434-senior-pcba-design-engineer"
+  },
+  {
+   "title": "AWS Data Engineer (Associate)",
+   "company": "Mactores",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "entry",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "data engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174431-aws-data-engineer-associate-2"
+  },
+  {
+   "title": "Sr. DevOps Engineer",
+   "company": "Cyware",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "senior",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "devops engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174412-sr-devops-engineer-2"
+  },
+  {
+   "title": "Principal Engineering Manager, AI Care",
+   "company": "Pair Team",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": 225000,
+   "salary_max": 250000,
+   "currency": "USD",
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "engineering manager"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174404-principal-engineering-manager-ai-care-2"
+  },
+  {
+   "title": "GTM Engineer",
+   "company": "Walker Sands",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "unknown",
+   "salary_min": 80000,
+   "salary_max": 100000,
+   "currency": "USD",
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "gtm engineer"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174394-gtm-engineer"
+  },
+  {
+   "title": "Technical Account Manager",
+   "company": "Veriff",
+   "location": "USA",
+   "workplace": "remote",
+   "seniority": "manager",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-02T11:09:39.651425+00:00",
+   "keywords": [
+    "technical account manager"
+   ],
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/174393-technical-account-manager-2"
+  },
   {
    "title": "Senior Machine Learning Engineer",
    "company": "SeatGeek",
@@ -34277,313 +34588,6 @@
    ],
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43"
-  },
-  {
-   "title": "Senior Product Support Engineer",
-   "company": "Zscaler",
-   "location": "Tokyo, JPN",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "support engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5312563007"
-  },
-  {
-   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-   "company": "GitLab",
-   "location": "Remote, United Kingdom",
-   "workplace": "remote",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "backend engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002"
-  },
-  {
-   "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
-   "company": "Clickhouse",
-   "location": "Germany",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6"
-  },
-  {
-   "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
-   "company": "Clickhouse",
-   "location": "Canada",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/clickhouse/a5f52613-9ad7-4536-a0eb-649cf7cd21e2"
-  },
-  {
-   "title": "Solutions Architect",
-   "company": "MongoDB",
-   "location": "Bengaluru",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484523"
-  },
-  {
-   "title": "Solutions Architect",
-   "company": "MongoDB",
-   "location": "Gurugram",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "solutions architect"
-   ],
-   "source": "greenhouse",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8443331"
-  },
-  {
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "company": "Robinhood",
-   "location": "Menlo Park, CA",
-   "workplace": "onsite",
-   "seniority": "intern",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
-  },
-  {
-   "title": "Senior Designated Support Engineer",
-   "company": "Snowflake",
-   "location": "AU-Melbourne",
-   "workplace": "onsite",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-18T03:56:35.251413+00:00",
-   "keywords": [
-    "support engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/snowflake/bb25fd01-e979-492a-89c0-ed99cc008e36"
-  },
-  {
-   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-   "company": "Dropbox",
-   "location": "Remote - Canada: Select locations",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": 140300,
-   "salary_max": 140300,
-   "currency": "USD",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "cloud engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
-  },
-  {
-   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-   "company": "Dropbox",
-   "location": "Remote - US: Select locations",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": 166800,
-   "salary_max": 166800,
-   "currency": "USD",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "cloud engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
-  },
-  {
-   "title": "Senior Engineering Manager, Agent and Partner Experiences",
-   "company": "Gusto, Inc.",
-   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-   "workplace": "hybrid",
-   "seniority": "manager",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "engineering manager"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/gusto/jobs/8394496"
-  },
-  {
-   "title": "Technical Support Engineer (Inference)",
-   "company": "Together AI",
-   "location": "San Francisco",
-   "workplace": "onsite",
-   "seniority": "unknown",
-   "salary_min": 160000,
-   "salary_max": 230000,
-   "currency": "USD",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-19T03:00:54.254139+00:00",
-   "keywords": [
-    "support engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007"
-  },
-  {
-   "title": "Principal Machine Learning Engineer",
-   "company": "Zscaler",
-   "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
-   "workplace": "onsite",
-   "seniority": "principal",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "machine learning engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007"
-  },
-  {
-   "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
-   "company": "Zscaler",
-   "location": "Remote - USA; Santa Clara, California, USA",
-   "workplace": "remote",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-29T07:02:10.984947+00:00",
-   "keywords": [
-    "devops engineer",
-    "platform engineer"
-   ],
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007"
-  },
-  {
-   "title": "Senior Backend Engineer, Forge (10yrs+)",
-   "company": "Twelve Labs",
-   "location": "Seoul, South Korea",
-   "workplace": "hybrid",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "backend engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/twelve-labs/35f906b1-904c-4399-a8df-42791f161c74"
-  },
-  {
-   "title": "Staff Software Engineer",
-   "company": "Vetcove",
-   "location": "Remote",
-   "workplace": "remote",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Vetcove/7a4b35a8-79bc-4e3c-87f8-c4279f1bac61"
-  },
-  {
-   "title": "Staff Frontend Engineer",
-   "company": "Vetcove",
-   "location": "Remote",
-   "workplace": "remote",
-   "seniority": "staff",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "frontend engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Vetcove/a013ad28-07b8-42e1-adb8-3e3d4b53840c"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Vetcove",
-   "location": "Remote",
-   "workplace": "remote",
-   "seniority": "senior",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-28T04:35:50.106907+00:00",
-   "keywords": [
-    "software engineer"
-   ],
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Vetcove/b631d839-da76-4d02-962b-54f8f3555d6a"
   }
  ]
 }
